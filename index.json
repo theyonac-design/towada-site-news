@@ -1,0 +1,219 @@
+{
+  "news": [
+    {
+      "slug": "towada-snow-disposal-2026",
+      "category": "暮らし",
+      "title": "十和田市が今冬の雪捨て場5カ所を案内　赤沼下平と東十五番町は家庭専用",
+      "summary": "十和田市は今冬の除雪計画と、雪を持ち込める場所の地図を公開しました。赤沼下平と東十五番町の雪捨て場は家庭から出た雪に限り、午前8時30分から午後5時まで利用できます。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "announced": "2026-12-28",
+      "sources": [
+        {
+          "name": "十和田市の雪捨て場・雪寄せ場案内図（PDF）",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/files/02_R8yukisuteba.pdf"
+        },
+        {
+          "name": "十和田市の除雪計画と冬季閉鎖路線図",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/towadasizyosetuzigyounituite.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-childcare-april-2027",
+      "category": "子育て",
+      "title": "十和田市の保育所など、4月の新規入所は1月7日から29日まで受け付け",
+      "summary": "2027年4月に十和田市の保育所や認定こども園の保育部分を利用したい家庭は、1月7日（木）から29日（金）までに申請します。申し込みの前に希望する施設の見学が必要です。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "announced": "2026-12-28",
+      "sources": [
+        {
+          "name": "十和田市の令和9年度利用案内（PDF・3ページ）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9riyouannai.pdf#page=3"
+        },
+        {
+          "name": "十和田市の保育所・認定こども園の利用手続きと申請様式",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/hoiku_riyou.html"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-onsen-temperature-december-2026",
+      "category": "観光",
+      "title": "奥入瀬渓流温泉の湯温がおおむね安定　十和田市が日ごとの公表を終了",
+      "summary": "十和田市は12月28日、焼山地区の奥入瀬渓流温泉に供給する湯の温度がおおむね例年並みに戻ったとして、日ごとの測定値の公表を終えました。今後、湯温が急に変わった場合は改めて知らせます。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "announced": "2026-12-28",
+      "sources": [
+        {
+          "name": "十和田市による奥入瀬渓流温泉の湯温の推移と今後の対応",
+          "url": "https://www.city.towada.lg.jp/kanko/spot/2026-12-oirasekeiryu-onsen.html"
+        },
+        {
+          "name": "十和田市市民の家の開館時間と休館日",
+          "url": "https://www.city.towada.lg.jp/kanko/spot/shiminnoie.html"
+        }
+      ]
+    },
+    {
+      "slug": "nishi-sanbancho-traffic-signal-2027",
+      "category": "交通",
+      "title": "十和田市西三番町付近の信号、1月中に常時点滅へ　南北は黄、東西は赤",
+      "summary": "十和田警察署は2027年1月中に、十和田市西三番町付近の交差点1カ所で信号を常時点滅に切り替える予定です。信号機の撤去を検討している交差点で、先に運用を変えます。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "announced": "2026-12-25",
+      "sources": [
+        {
+          "name": "十和田市が掲載した十和田警察署の信号変更案内",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/kotsuanzen_bohan/2026-1225-1105-100.html"
+        },
+        {
+          "name": "十和田市西三番町付近の対象交差点と点滅方向の地図（PDF）",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/kotsuanzen_bohan/files/senkouunnyounisi3.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-water-treatment-contract-2027",
+      "category": "産業",
+      "title": "十和田市が芳川原浄水場などの維持管理事業者を公募　参加表明は1月29日まで",
+      "summary": "十和田市は12月24日、芳川原浄水場などの維持管理を担う事業者の募集を始めました。委託期間は2027年4月から5年間で、質問票は1月12日、参加表明書は1月29日が提出期限です。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "announced": "2026-12-25",
+      "sources": [
+        {
+          "name": "十和田市の芳川原浄水場ほか維持管理業務の公募日程と提出様式",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/suidou/jousuijou_proposal.html"
+        },
+        {
+          "name": "十和田市の公募型プロポーザル実施要領（PDF）",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/suidou/files/02jissiyouryou.pdf"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "steve-bishop-towada-2026",
+      "category": "企画展",
+      "title": "スティーヴ・ビショップ 建物をめぐる3つのフィルム",
+      "summary": "人が去った後の建物に何が残るのか。十和田市現代美術館で、英国の廃村を舞台にした世界初公開の新作など、スティーヴ・ビショップの映像3作品を展示します。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "start": "2026-12-05",
+      "end": "2027-03-31",
+      "hours": "9:00～17:00（最終入館16:30）。月曜休館（祝日の場合は翌日）。12月28日～1月1日、1月12～15日も休館",
+      "venue": "十和田市現代美術館",
+      "sources": [
+        {
+          "name": "十和田市現代美術館の企画展と関連イベント",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        },
+        {
+          "name": "十和田市現代美術館の冬季休館と1月の開館予定",
+          "url": "https://towadaartcenter.com/news/86028/"
+        },
+        {
+          "name": "十和田市現代美術館の観覧料とチケット購入方法",
+          "url": "https://towadaartcenter.com/overview/"
+        }
+      ]
+    },
+    {
+      "slug": "frozen-oirase-tour-2026-2027",
+      "category": "自然体験",
+      "title": "冬の奥入瀬氷瀑ツアー2026-2027",
+      "summary": "冬の奥入瀬渓流をガイドとバスで巡り、凍った滝や岩肌の氷柱を間近に見られます。昼の車窓を楽しむコースと、夜の氷をライトで照らすコースで乗り場が異なります。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "start": "2026-12-25",
+      "end": "2027-02-28",
+      "hours": "期間中の週末を中心に運行。出発日と時刻はコース・乗り場ごとに公式予約ページで確認",
+      "venue": "奥入瀬渓流（十和田市街地、奥入瀬渓流温泉、十和田湖畔などから出発）",
+      "sources": [
+        {
+          "name": "十和田奥入瀬観光機構の氷瀑ツアー予約・よくある質問",
+          "url": "https://frozen-oirase.com/"
+        },
+        {
+          "name": "十和田奥入瀬観光機構のツアー日程と参加料",
+          "url": "https://www.towada.travel/events/frosen-oirase-2026-2027"
+        }
+      ]
+    },
+    {
+      "slug": "genbi-sanpo-wall-painting-20270110",
+      "category": "鑑賞会",
+      "title": "《ウォール・ペインティング》で げんびさんぽ",
+      "summary": "十和田市現代美術館の階段に広がるフェデリコ・エレーロの作品を、参加者同士で話しながら1時間かけて鑑賞します。1月10日は常設展の市民無料デーです。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "hours": "11:00～12:00",
+      "venue": "十和田市現代美術館（チケットカウンター集合）",
+      "sources": [
+        {
+          "name": "十和田市現代美術館のげんびさんぽ案内・申込先",
+          "url": "https://towadaartcenter.com/events/wallpainting_genbisanpo_270110/"
+        },
+        {
+          "name": "十和田市現代美術館の1月10日常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0110/"
+        }
+      ]
+    },
+    {
+      "slug": "lake-towada-winter-festival-2027",
+      "category": "冬まつり",
+      "title": "第29回 十和田湖冬物語2027",
+      "summary": "十和田湖畔の休屋で、昼の雪遊びから夕暮れのイルミネーション、夜の花火まで楽しめる9日間です。花火を目当てに訪れる方は、2月8日と9日の休止日にご注意ください。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "start": "2027-02-06",
+      "end": "2027-02-14",
+      "hours": "11:00～20:30。冬花火は20:00から（2月8日・9日は花火休止）",
+      "venue": "十和田湖畔・休屋周辺（多目的広場、十和田神社ほか）",
+      "sources": [
+        {
+          "name": "十和田湖冬物語実行委員会のプログラムと交通案内",
+          "url": "https://towadako-fes.com/winter/"
+        },
+        {
+          "name": "十和田奥入瀬観光機構の第29回十和田湖冬物語開催概要",
+          "url": "https://www.towada.travel/events/lake-towada-winter2027"
+        }
+      ]
+    },
+    {
+      "slug": "towada-yukimi-rally-2027",
+      "category": "食・まち歩き",
+      "title": "2027 とわだ雪見ラリー",
+      "summary": "十和田市街地の飲食店4軒を巡り、各店の確認印を集める夜のイベントです。十和田商工会館で17時から受付を開始し、20時までにゴールすると抽選に参加できます。",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "hours": "17:00受付開始、18:00スタート、20:00ゴール締切",
+      "venue": "十和田商工会館（受付・抽選）と市街地の指定飲食店4軒",
+      "sources": [
+        {
+          "name": "十和田商工会議所の開催案内と参加券販売窓口",
+          "url": "https://www.towada.or.jp/news/event-seminar/4888"
+        },
+        {
+          "name": "十和田奥入瀬観光機構のとわだ雪見ラリー参加ルール",
+          "url": "https://www.towada.travel/events/towada-snowrally2027"
+        }
+      ]
+    }
+  ]
+}
