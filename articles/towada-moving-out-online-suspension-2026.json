@@ -1,0 +1,37 @@
+{
+  "slug": "towada-moving-out-online-suspension-2026",
+  "category": "行政手続き",
+  "title": "十和田市外への転出届、オンライン申請の一時停止を市が案内　窓口と郵送の手続きは",
+  "summary": "十和田市は12月25日、マイナポータルの一部申請が止まっていると案内しました。市外へ引っ越す人の転出手続きも対象です。市役所は12月29日から1月3日まで閉庁します。",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "announced": "2026-12-25",
+  "sections": [
+    {
+      "heading": "申請済みで期限が迫っている場合",
+      "text": "市の発表によると、停止は12月19日午後11時30分ごろからで、発表時点で再開日は未定です。停止前に送信した申請でも市が内容を確認できない場合があります。期限が近い方は、担当部署に受け付け状況を確認してください。"
+    },
+    {
+      "heading": "窓口は市役所本館1階の市民課へ",
+      "text": "転出届は引っ越す日の14日前から出せます。受付は祝日と年末年始を除く平日の午前8時30分から午後5時15分まで。住民異動届出書と本人確認書類を用意し、マイナンバーカードをお持ちの方は持参してください。代理人の場合は委任状と代理人の本人確認書類が必要です。"
+    },
+    {
+      "heading": "郵送で転出証明書を請求するには",
+      "text": "市民課宛てに、新旧の住所、旧住所の世帯主、転出した人の氏名・生年月日、転出日と日中の連絡先を記した用紙を送ります。本人確認書類のコピーと切手を貼った返信用封筒を同封します。証明書の発行は無料です。登録証などの返却が必要な場合もあるため、市の郵送案内で同封物を確認してください。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "十和田市「マイナポータルを利用したオンライン申請の一時停止について」",
+      "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/jyumintoroku/mainapotal.html"
+    },
+    {
+      "name": "十和田市の転出届の受付期間・必要書類",
+      "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/jyumintoroku/tensyutu.html"
+    },
+    {
+      "name": "十和田市の転出証明書の郵便請求と送付先",
+      "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/kakusyusyomeisyo/yuubinseikyuu.html"
+    }
+  ]
+}

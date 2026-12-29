@@ -1,6 +1,48 @@
 {
   "news": [
     {
+      "slug": "towada-emergency-contact-sheet-2026",
+      "category": "暮らし",
+      "title": "救急隊に普段の体調を伝える「救急連絡シート」　十和田市が様式を公開、お薬手帳と一緒に保管を",
+      "summary": "十和田市は12月28日、救急搬送の際に家族などが救急隊員に渡せる用紙を案内しました。医療的ケアを受けている子どもや大人を想定した様式で、それ以外の方も使えます。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "announced": "2026-12-28",
+      "sources": [
+        {
+          "name": "十和田市「救急連絡シート」の使い方と様式（PDF・Excel）",
+          "url": "https://www.city.towada.lg.jp/fukushi/shougaisha/2026-1116-1705-102.html"
+        },
+        {
+          "name": "十和田市「救急連絡シート」記入用紙（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/shougaisha/files/qq2026.12.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-moving-out-online-suspension-2026",
+      "category": "行政手続き",
+      "title": "十和田市外への転出届、オンライン申請の一時停止を市が案内　窓口と郵送の手続きは",
+      "summary": "十和田市は12月25日、マイナポータルの一部申請が止まっていると案内しました。市外へ引っ越す人の転出手続きも対象です。市役所は12月29日から1月3日まで閉庁します。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "announced": "2026-12-25",
+      "sources": [
+        {
+          "name": "十和田市「マイナポータルを利用したオンライン申請の一時停止について」",
+          "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/jyumintoroku/mainapotal.html"
+        },
+        {
+          "name": "十和田市の転出届の受付期間・必要書類",
+          "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/jyumintoroku/tensyutu.html"
+        },
+        {
+          "name": "十和田市の転出証明書の郵便請求と送付先",
+          "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/kakusyusyomeisyo/yuubinseikyuu.html"
+        }
+      ]
+    },
+    {
       "slug": "towada-snow-disposal-2026",
       "category": "暮らし",
       "title": "十和田市が今冬の雪捨て場5カ所を案内　赤沼下平と東十五番町は家庭専用",
@@ -98,6 +140,24 @@
   ],
   "events": [
     {
+      "slug": "lake-towada-photo-contest-2026",
+      "category": "写真募集",
+      "title": "十和田湖の四季写真コンテストは12月31日必着　39歳以下はオンライン応募も",
+      "summary": "第40回の募集は十和田市全域が撮影対象に含まれます。一般部門はプリントの到着が必要ですが、応募時に39歳以下なら、U39部門にデジタル作品を送れます。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "start": "2026-11-18",
+      "end": "2026-12-31",
+      "hours": "12月31日（木）必着。締切時刻の記載なし",
+      "venue": "十和田奥入瀬観光機構（一般部門の送付先）・オンライン（U39部門）",
+      "sources": [
+        {
+          "name": "十和田奥入瀬観光機構「第40回 十和田湖の四季写真コンテスト」応募要項・応募票・U39応募窓口",
+          "url": "https://www.towada.travel/events/photo-compe2026"
+        }
+      ]
+    },
+    {
       "slug": "steve-bishop-towada-2026",
       "category": "企画展",
       "title": "スティーヴ・ビショップ 建物をめぐる3つのフィルム",
@@ -170,6 +230,117 @@
       ]
     },
     {
+      "slug": "towada-mini-volleyball-20270117",
+      "category": "スポーツ",
+      "title": "十和田市のミニバレー大会、選手4～6人で参加無料　1月13日17時必着",
+      "summary": "1月17日（日）、十和田市総合体育センターで初心者も参加できるミニバレー大会が開かれます。年齢制限はなく、監督は選手を兼ねられます。参加申込書には帯同審判を1人以上記入してください。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "09:15",
+      "hours": "8:30受付、9:00監督会議、9:15開会式。終了は13:00予定",
+      "venue": "十和田市総合体育センター メインアリーナ",
+      "sources": [
+        {
+          "name": "十和田市いきいき健康づくり事業「ミニバレー大会」開催案内",
+          "url": "https://www.city.towada.lg.jp/bunka/sports/R8keisupo-tukyousitu.html"
+        },
+        {
+          "name": "開催要項・競技規定（PDF）",
+          "url": "https://www.city.towada.lg.jp/bunka/sports/files/R8minibare-taikai_youkou.pdf"
+        },
+        {
+          "name": "ミニバレー大会参加申込書（PDF）",
+          "url": "https://www.city.towada.lg.jp/bunka/sports/files/R8minibare-taikai_mousikomisyo.pdf"
+        },
+        {
+          "name": "十和田市スポーツ協会「総合体育センター」所在地・施設案内",
+          "url": "https://www.towada-sport.or.jp/facilities/general-sports-center/"
+        }
+      ]
+    },
+    {
+      "slug": "genbi-open-stage-20270123",
+      "category": "音楽",
+      "title": "美術館カフェでウクレレと笛の無料公演　1月23日のげんびオープンステージは予約不要",
+      "summary": "十和田市現代美術館のカフェで、午前10時30分からタッカミン（仮）、11時30分から「ふたつの笛 アリオーソ」が出演します。各公演は30分で、次の公演まで30分あります。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "第3回 10:30～11:00、第4回 11:30～12:00",
+      "venue": "十和田市現代美術館カフェ",
+      "sources": [
+        {
+          "name": "十和田市現代美術館「げんびオープンステージ2026 第3回 タッカミン（仮）」",
+          "url": "https://towadaartcenter.com/events/genbi-open-stage-2026-3/"
+        },
+        {
+          "name": "十和田市現代美術館「げんびオープンステージ2026 第4回 ふたつの笛 アリオーソ」",
+          "url": "https://towadaartcenter.com/events/genbi-open-stage-2026-4/"
+        }
+      ]
+    },
+    {
+      "slug": "towada-adballoon-lecture-20270126",
+      "category": "講演会",
+      "title": "あどばるーんが十和田商工会館で新春講演　無料・先着100人、1月18日まで受付",
+      "summary": "十和田商工会議所と同女性会が1月26日（火）、お笑いコンビ「あどばるーん」を迎えます。申し込みは商工会議所の案内ページからでき、電話やFAXでも受け付けます。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "hours": "14:00～15:30",
+      "venue": "十和田商工会館 1階大ホール",
+      "sources": [
+        {
+          "name": "十和田商工会議所「2027年新春講演会」開催案内・申込フォーム",
+          "url": "https://www.towada.or.jp/news/event-seminar/4894"
+        },
+        {
+          "name": "十和田商工会議所の新春講演会チラシ・受講申込書（PDF）",
+          "url": "https://www.towada.or.jp/wp/wp-content/uploads/2026/12/%E5%8D%81%E5%92%8C%E7%94%B0%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AD%B0%E6%89%80%EF%BC%8F%E6%96%B0%E6%98%A5%E8%AC%9B%E6%BC%94%E4%BC%9A%E3%83%81%E3%83%A9%E3%82%B7.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "komakkoland-winter-festival-2027",
+      "category": "雪遊び",
+      "title": "駒っこランド冬まつりは1月30・31日　そりすべりと宝さがしは当日先着順",
+      "summary": "十和田市馬事公苑で、雪像に投票したり、雪上バナナボートを楽しんだりできる2日間です。入苑は無料。運営ボランティアは1月6日、雪像制作の一般参加は1月12日が申込期限です。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "hours": "両日10:00～15:00。雪上ゲームの受付時刻は公式ページで確認",
+      "venue": "十和田市馬事公苑（駒っこランド）",
+      "sources": [
+        {
+          "name": "駒っこランド冬まつりの当日受付と募集案内",
+          "url": "https://komakkoland.jp/ibent/r8/huyu2026.html"
+        },
+        {
+          "name": "駒っこランド冬まつり・第14回雪像コンテスト公式ポスター",
+          "url": "https://komakkoland.jp/images/ibent/r8/huyu-1.jpg"
+        },
+        {
+          "name": "第14回駒っこランド雪像コンテスト一般参加者募集要項（PDF）",
+          "url": "https://komakkoland.jp/ibent/r8/pdf/setuzou_bosyu.pdf"
+        },
+        {
+          "name": "冬まつりボランティアスタッフ募集要項・参加申込書（PDF）",
+          "url": "https://komakkoland.jp/ibent/r8/pdf/borantia_huyu.pdf"
+        }
+      ]
+    },
+    {
       "slug": "lake-towada-winter-festival-2027",
       "category": "冬まつり",
       "title": "第29回 十和田湖冬物語2027",
@@ -212,6 +383,28 @@
         {
           "name": "十和田奥入瀬観光機構のとわだ雪見ラリー参加ルール",
           "url": "https://www.towada.travel/events/towada-snowrally2027"
+        }
+      ]
+    },
+    {
+      "slug": "nhk-nodojiman-towada-20270307",
+      "category": "音楽",
+      "title": "十和田市で3月7日に「NHKのど自慢」　出場は1月20日、観覧は2月4日までに応募",
+      "summary": "十和田市民文化センターの開館40周年を記念し、大ホールに吉幾三さんと高橋洋子さんを迎えます。本番の観覧は事前応募が必要で、前日3月6日の予選会は自由に観覧できます。",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "hours": "3月7日（日）11:00開場。前日の予選会は3月6日（土）12:00開始",
+      "venue": "十和田市民文化センター 大ホール",
+      "sources": [
+        {
+          "name": "十和田市民文化センター開館40周年記念「NHKのど自慢」出場者・観覧者募集",
+          "url": "https://www.city.towada.lg.jp/bunka/bunka/nodojiman2026.html"
+        },
+        {
+          "name": "十和田市民文化センターの交通・駐車場案内",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
         }
       ]
     }
