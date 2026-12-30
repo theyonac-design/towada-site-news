@@ -1,6 +1,63 @@
 {
   "news": [
     {
+      "slug": "towada-childcare-april-2027",
+      "category": "子育て",
+      "title": "十和田市の保育所など、4月の新規入所は1月7日から29日まで受け付け",
+      "summary": "2027年4月に十和田市の保育所や認定こども園の保育部分を利用したい家庭は、1月7日（木）から29日（金）までに申請します。申し込みの前に希望する施設の見学が必要です。",
+      "published": "2026-12-29",
+      "updated": "2026-12-31",
+      "announced": "2026-12-28",
+      "sources": [
+        {
+          "name": "十和田市の令和9年度利用案内（PDF・3ページ）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9riyouannai.pdf#page=3"
+        },
+        {
+          "name": "十和田市の保育所・認定こども園の利用手続きと申請様式",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/hoiku_riyou.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-koho-ads-spring-2027",
+      "category": "事業者向け",
+      "title": "「広報とわだ」3・4月号の広告を追加募集　3月号の一般申込は1月12日から",
+      "summary": "十和田市は紙の広報誌に掲載する広告の空き枠を公表しました。12月24日時点で、2号広告に換算して3月号に1枠、4月号に2枠あります。登録事業者の先行申込で埋まると一般募集はありません。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "announced": "2026-12-25",
+      "sources": [
+        {
+          "name": "十和田市「令和8年度広報とわだの有料広告について」",
+          "url": "https://www.city.towada.lg.jp/sangyo/koukoku/kouhou-koukoku.html"
+        },
+        {
+          "name": "十和田市有料広告掲載申込書（PDF）",
+          "url": "https://www.city.towada.lg.jp/sangyo/koukoku/files/koukoku01_f.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-sc-festa-report-202612",
+      "category": "地域の話題",
+      "title": "十和田市の安全安心フェスタに1,038人　市が親子向けの体験ブースを写真で紹介",
+      "summary": "十和田市は12月25日、「とわだSCだより」第2号を市のホームページに掲載しました。12月5日にイオンスーパーセンター十和田店で開いた安全安心フェスタの様子を、ステージと体験コーナーに分けて紹介しています。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "announced": "2026-12-25",
+      "sources": [
+        {
+          "name": "十和田市「とわだSCだより」掲載一覧",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/safecommunity/2026-1224-0803-100.html"
+        },
+        {
+          "name": "十和田市防災安全課「とわだSCだより」第2号（PDF）",
+          "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/safecommunity/files/SCletter2_2612.pdf"
+        }
+      ]
+    },
+    {
       "slug": "towada-emergency-contact-sheet-2026",
       "category": "暮らし",
       "title": "救急隊に普段の体調を伝える「救急連絡シート」　十和田市が様式を公開、お薬手帳と一緒に保管を",
@@ -58,25 +115,6 @@
         {
           "name": "十和田市の除雪計画と冬季閉鎖路線図",
           "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/towadasizyosetuzigyounituite.html"
-        }
-      ]
-    },
-    {
-      "slug": "towada-childcare-april-2027",
-      "category": "子育て",
-      "title": "十和田市の保育所など、4月の新規入所は1月7日から29日まで受け付け",
-      "summary": "2027年4月に十和田市の保育所や認定こども園の保育部分を利用したい家庭は、1月7日（木）から29日（金）までに申請します。申し込みの前に希望する施設の見学が必要です。",
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "announced": "2026-12-28",
-      "sources": [
-        {
-          "name": "十和田市の令和9年度利用案内（PDF・3ページ）",
-          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9riyouannai.pdf#page=3"
-        },
-        {
-          "name": "十和田市の保育所・認定こども園の利用手続きと申請様式",
-          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/hoiku_riyou.html"
         }
       ]
     },
@@ -140,6 +178,44 @@
   ],
   "events": [
     {
+      "slug": "komakko-horse-name-vote-2027",
+      "category": "動物・体験",
+      "title": "駒っこランドの新しい馬に名前を　3月14日まで苑内3カ所で投票",
+      "summary": "十和田市馬事公苑の駒っこ牧場に、2024年7月7日生まれの北海道和種馬のオスが仲間入りしました。名前の候補は6つ。来苑者は1人1回、駒っこ牧場、交流館、称徳館のいずれかで投票できます。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2026-11-14",
+      "end": "2027-03-14",
+      "hours": "冬季は交流館9:00～16:30、駒っこ牧場10:00～15:00、称徳館9:00～16:30（最終入館16:00）。月曜休苑（休日の場合は翌平日）。年末年始は12月28日～1月4日休苑",
+      "venue": "十和田市馬事公苑 駒っこランド",
+      "sources": [
+        {
+          "name": "駒っこランド「新しく仲間入りした馬の名前投票」と命名式の案内",
+          "url": "https://komakkoland.jp/ibent/r8/namaetouhyou2026.html"
+        },
+        {
+          "name": "駒っこ牧場の名前候補と投票時の注意事項（ポスター）",
+          "url": "https://komakkoland.jp/images/ibent/r8/touhyou2.jpg"
+        },
+        {
+          "name": "十和田市馬事公苑の休苑情報と所在地",
+          "url": "https://komakkoland.jp/"
+        },
+        {
+          "name": "駒っこランドの施設別開館時間と休苑日",
+          "url": "https://komakkoland.jp/images/goriyou.jpg"
+        },
+        {
+          "name": "交流館の設備と軽食の営業期間",
+          "url": "https://komakkoland.jp/koryukan.html"
+        },
+        {
+          "name": "称徳館の開館時間と観覧料",
+          "url": "https://komakkoland.jp/syotokukan.html"
+        }
+      ]
+    },
+    {
       "slug": "lake-towada-photo-contest-2026",
       "category": "写真募集",
       "title": "十和田湖の四季写真コンテストは12月31日必着　39歳以下はオンライン応募も",
@@ -163,7 +239,7 @@
       "title": "スティーヴ・ビショップ 建物をめぐる3つのフィルム",
       "summary": "人が去った後の建物に何が残るのか。十和田市現代美術館で、英国の廃村を舞台にした世界初公開の新作など、スティーヴ・ビショップの映像3作品を展示します。",
       "published": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "start": "2026-12-05",
       "end": "2027-03-31",
       "hours": "9:00～17:00（最終入館16:30）。月曜休館（祝日の場合は翌日）。12月28日～1月1日、1月12～15日も休館",
@@ -180,6 +256,18 @@
         {
           "name": "十和田市現代美術館の観覧料とチケット購入方法",
           "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館「担当学芸員による企画展ギャラリートーク」（1月23日）",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270123/"
+        },
+        {
+          "name": "十和田市現代美術館「担当学芸員による企画展ギャラリートーク」（2月13日）",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270213/"
+        },
+        {
+          "name": "十和田市現代美術館「担当学芸員による企画展ギャラリートーク」（3月20日・手話通訳付き）",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270320/"
         }
       ]
     },
@@ -230,6 +318,38 @@
       ]
     },
     {
+      "slug": "umahanashitei-rakugo-20270116",
+      "category": "落語",
+      "title": "馬はなし亭一門の新春初笑い落語会　1月16日、十和田市民文化センターで入場無料",
+      "summary": "1月16日（土）午後2時から4時まで、馬はなし亭一門が新春の高座に上がります。会場は十和田市民文化センター・生涯学習センターの第2研修室です。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "hours": "14:00開演、16:00終演",
+      "venue": "十和田市民文化センター・十和田市生涯学習センター 第2研修室",
+      "sources": [
+        {
+          "name": "十和田市民文化センター「馬はなし亭一門 新春初笑い 落語会」",
+          "url": "https://twdccc.com/?p=3195"
+        },
+        {
+          "name": "新春初笑い落語会の出演者と開演・終演時刻（チラシ）",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img105-scaled-e1796698803104-712x1024.webp"
+        },
+        {
+          "name": "十和田市生涯学習センターの研修室案内",
+          "url": "https://twdccc.com/?page_id=197"
+        },
+        {
+          "name": "十和田市「十和田市民文化センターのアクセス」",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        }
+      ]
+    },
+    {
       "slug": "towada-mini-volleyball-20270117",
       "category": "スポーツ",
       "title": "十和田市のミニバレー大会、選手4～6人で参加無料　1月13日17時必着",
@@ -257,6 +377,37 @@
         {
           "name": "十和田市スポーツ協会「総合体育センター」所在地・施設案内",
           "url": "https://www.towada-sport.or.jp/facilities/general-sports-center/"
+        }
+      ]
+    },
+    {
+      "slug": "junior-orchestra-towada-20270117",
+      "category": "音楽",
+      "title": "ジュニアオーケストラ十和田の無料コンサート　1月17日は楽器体験も",
+      "summary": "ジュニアオーケストラ十和田と十和田市教育委員会が、生涯学習ホールでニューイヤーコンサートを開きます。団員のソロ演奏のほか、映画音楽や「きらきら星」などが演奏される予定です。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "14:00",
+      "hours": "13:30開場、14:00開演",
+      "venue": "十和田市民文化センター・十和田市生涯学習センター 生涯学習ホール",
+      "sources": [
+        {
+          "name": "十和田市民文化センター「ジュニアオーケストラ十和田 ニューイヤーコンサート」",
+          "url": "https://twdccc.com/?p=3191"
+        },
+        {
+          "name": "ニューイヤーコンサートの演奏曲と楽器体験（チラシ）",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img104-721x1024.webp"
+        },
+        {
+          "name": "十和田市民文化センター・生涯学習センターの駐車場",
+          "url": "https://twdccc.com/?page_id=204"
+        },
+        {
+          "name": "十和田市「十和田市民文化センターのアクセス」",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
         }
       ]
     },
@@ -341,12 +492,63 @@
       ]
     },
     {
+      "slug": "taps-tea-towada-20270130",
+      "category": "お茶会",
+      "title": "美術館カフェで新春呈茶会　1月30日は予約不要、抹茶とお菓子は150人分",
+      "summary": "十和田市現代美術館で1月30日（土）、美術館を支援するTAPSのメンバーが抹茶をたてます。呈茶券はお菓子付きで500円。茶席ごとにミュージアムグッズが当たるくじ引きもあります。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "10:00",
+      "endTime": "14:00",
+      "hours": "10:00～14:00。お菓子がなくなり次第終了",
+      "venue": "十和田市現代美術館 カフェ",
+      "sources": [
+        {
+          "name": "十和田市現代美術館「アートと抹茶で始まる〇△□の新春呈茶会」",
+          "url": "https://towadaartcenter.com/events/taps_tea_0130_2027/"
+        },
+        {
+          "name": "十和田市現代美術館の所在地と利用案内",
+          "url": "https://towadaartcenter.com/overview/"
+        }
+      ]
+    },
+    {
+      "slug": "aomori-pride-towada-20270130",
+      "category": "民俗芸能",
+      "title": "洞内南部駒踊と晴山獅子舞が出演　1月30日、十和田市で「あおもりプライド」無料公開収録",
+      "summary": "青森県教育委員会が十和田市民文化センターで第6回「あおもりプライド 未来へつなぐ民俗芸能」を開きます。十和田市、三沢市、南部町の5団体が出演し、会場でテレビ番組を収録します。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "13:00",
+      "hours": "12:40開場、13:00開演・公開収録開始予定。開演時刻は前後する場合があります",
+      "venue": "十和田市民文化センター 大ホール",
+      "sources": [
+        {
+          "name": "十和田市民文化センター「あおもりプライド 未来へつなぐ民俗芸能」",
+          "url": "https://twdccc.com/?p=3288"
+        },
+        {
+          "name": "青森県教育委員会「第6回あおもりプライド」出演団体・観覧案内（チラシ）",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img108-724x1024-1.webp"
+        },
+        {
+          "name": "十和田市民文化センターへのアクセス",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        }
+      ]
+    },
+    {
       "slug": "lake-towada-winter-festival-2027",
       "category": "冬まつり",
       "title": "第29回 十和田湖冬物語2027",
       "summary": "十和田湖畔の休屋で、昼の雪遊びから夕暮れのイルミネーション、夜の花火まで楽しめる9日間です。花火を目当てに訪れる方は、2月8日と9日の休止日にご注意ください。",
       "published": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "start": "2027-02-06",
       "end": "2027-02-14",
       "hours": "11:00～20:30。冬花火は20:00から（2月8日・9日は花火休止）",
@@ -383,6 +585,29 @@
         {
           "name": "十和田奥入瀬観光機構のとわだ雪見ラリー参加ルール",
           "url": "https://www.towada.travel/events/towada-snowrally2027"
+        }
+      ]
+    },
+    {
+      "slug": "earth-on-towada-winter-2027",
+      "category": "宿泊ツアー",
+      "title": "美術館長と冬の奥入瀬へ　「EARTH on Towada」2月27日出発の1泊ツアーは1月24日締切",
+      "summary": "十和田市現代美術館の四方幸子館長と作品を鑑賞し、ネイチャーガイドと冬の渓流を巡ります。2月27日（土）の集合は美術館、宿泊は奥入瀬渓流ホテルです。翌28日（日）は朝食後に各自でチェックアウトします。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "startTime": "11:00",
+      "hours": "2月27日10:50集合、11:00鑑賞開始、17:00に案内終了。28日は朝食後に各自チェックアウト",
+      "venue": "十和田市現代美術館集合、奥入瀬渓流・奥入瀬渓流ホテルへ",
+      "sources": [
+        {
+          "name": "十和田奥入瀬観光機構「EARTH on Towada2027冬深し」行程・旅行代金・予約案内",
+          "url": "https://www.towada.travel/events/eot2027winter"
+        },
+        {
+          "name": "十和田市現代美術館の所在地と利用案内",
+          "url": "https://towadaartcenter.com/overview/"
         }
       ]
     },
