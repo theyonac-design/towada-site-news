@@ -1,6 +1,29 @@
 {
   "news": [
     {
+      "slug": "towada-welfare-new-year-2027",
+      "category": "暮らし",
+      "title": "十和田市の生活保護の相談、1月3日まで急ぎの場合は市役所へ電話を",
+      "summary": "十和田市は年末年始の閉庁中、生活保護について緊急の相談を市役所の代表電話（0176-23-5111）で受け付けています。生活福祉課では1月3日（日）までメールを確認できません。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "announced": "2026-12-25",
+      "sources": [
+        {
+          "name": "十和田市「生活保護について」年末年始の緊急相談と通常の窓口",
+          "url": "https://www.city.towada.lg.jp/fukushi/hogo/seikatuhogo_02.html"
+        },
+        {
+          "name": "十和田市福祉事務所「生活保護のしおり」（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/hogo/files/hogonosiori.pdf"
+        },
+        {
+          "name": "十和田市公式サイト「新着情報」2026年12月25日掲載分",
+          "url": "https://www.city.towada.lg.jp/"
+        }
+      ]
+    },
+    {
       "slug": "towada-childcare-april-2027",
       "category": "子育て",
       "title": "十和田市の保育所など、4月の新規入所は1月7日から29日まで受け付け",
@@ -234,6 +257,32 @@
       ]
     },
     {
+      "slug": "towada-planetarium-calendar-winter-2027",
+      "category": "プラネタリウム",
+      "title": "十和田のプラネタリウムで「カレンダーのお話」　年明けは1月5日から、平日投影は14日まで",
+      "summary": "十和田市生涯学習センターで、今のカレンダーに至る暦の歴史を紹介します。冬休み中は平日にも11時と15時の回があり、土日祝日は午前と午後に各2回。冬の番組は2月21日（日）までです。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2026-12-01",
+      "end": "2027-02-21",
+      "hours": "土日祝は9:30、11:00、13:30、15:00。12月24日～1月14日の平日は11:00、15:00。12月28日～1月4日は休み",
+      "venue": "十和田市生涯学習センター プラネタリウム",
+      "sources": [
+        {
+          "name": "十和田市生涯学習センター「プラネタリウム 2026年12月～2027年2月 冬」",
+          "url": "https://twdccc.com/?p=3155"
+        },
+        {
+          "name": "冬の番組と平日投影期間「あまのがわ」第161号",
+          "url": "https://twdccc.com/wp-content/uploads/2026/11/665257a3b865ce672e405c1808174cd4.webp"
+        },
+        {
+          "name": "十和田市生涯学習センター「プラネタリウムのご利用」",
+          "url": "https://twdccc.com/?page_id=201"
+        }
+      ]
+    },
+    {
       "slug": "steve-bishop-towada-2026",
       "category": "企画展",
       "title": "スティーヴ・ビショップ 建物をめぐる3つのフィルム",
@@ -314,6 +363,62 @@
         {
           "name": "十和田市現代美術館の1月10日常設展市民無料デー",
           "url": "https://towadaartcenter.com/events/towada_residents_day0110/"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-special-day-20270112",
+      "category": "子育て",
+      "title": "初めての園開放を個別に予約　十和田市の「どろんこ」で1月12日にスペシャルデー",
+      "summary": "小さな森こども園の子育て支援センター「どろんこ」が、親子でゆっくり過ごせる予約制の時間を設けます。初めてで大勢の中に入りにくい方や、個別に話をしたい方も利用できます。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "hours": "1月12日（火）9:30～11:30",
+      "venue": "子育て支援センターどろんこ（小さな森こども園分室）",
+      "sources": [
+        {
+          "name": "小さな森こども園「どろんこ通信」2027年1月号、行事予定と予約制園開放（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市「地域子育て支援センター」",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/kosodate_shien_center.html"
+        },
+        {
+          "name": "十和田市「子育て支援センター案内」（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-baby-food-20270114",
+      "category": "子育て",
+      "title": "生後7～8カ月ごろの離乳食を試食　白菊かねざき保育園で1月14日、予約は7組まで",
+      "summary": "十和田市の白菊かねざき保育園で、園の離乳食のうち中期食を試せます。食材をどれくらいの大きさに切り、どの程度の硬さに仕上げているかを確かめたい方に向けた試食会です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "1月14日（木）10:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園 子育て支援センター通信 令和9年1月号（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市「地域子育て支援センター」",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/kosodate_shien_center.html"
+        },
+        {
+          "name": "十和田市「子育て支援センター案内」（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
         }
       ]
     },
@@ -412,12 +517,40 @@
       ]
     },
     {
+      "slug": "toyogaoka-photo-frame-20270122",
+      "category": "子育て",
+      "title": "豊ヶ岡保育所で写真立てを飾る無料講座　1月22日開催、申し込みは15日まで",
+      "summary": "十和田市の豊ヶ岡保育所で、切り抜いた紙でフォトフレームを飾るデコパージュを体験できます。0歳から就学前までの子どもと保護者が対象で、母親だけの参加も受け付けています。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "hours": "1月22日（金）9:50までに集合、10:00～11:00",
+      "venue": "豊ヶ岡保育所ホール",
+      "sources": [
+        {
+          "name": "豊ヶ岡保育所「ひまわり通信」令和9年1月号、育児講座と案内図（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_toyogaoka.pdf"
+        },
+        {
+          "name": "十和田市「地域子育て支援センター」",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/kosodate_shien_center.html"
+        },
+        {
+          "name": "十和田市「子育て支援センター案内」（PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
       "slug": "genbi-open-stage-20270123",
       "category": "音楽",
       "title": "美術館カフェでウクレレと笛の無料公演　1月23日のげんびオープンステージは予約不要",
       "summary": "十和田市現代美術館のカフェで、午前10時30分からタッカミン（仮）、11時30分から「ふたつの笛 アリオーソ」が出演します。各公演は30分で、次の公演まで30分あります。",
       "published": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "start": "2027-01-23",
       "end": "2027-01-23",
       "startTime": "10:30",
@@ -432,6 +565,10 @@
         {
           "name": "十和田市現代美術館「げんびオープンステージ2026 第4回 ふたつの笛 アリオーソ」",
           "url": "https://towadaartcenter.com/events/genbi-open-stage-2026-4/"
+        },
+        {
+          "name": "十和田市現代美術館「2026年12月1日～2027年3月31日の美術館駐車場について」",
+          "url": "https://towadaartcenter.com/news/86043/"
         }
       ]
     },
@@ -465,7 +602,7 @@
       "title": "駒っこランド冬まつりは1月30・31日　そりすべりと宝さがしは当日先着順",
       "summary": "十和田市馬事公苑で、雪像に投票したり、雪上バナナボートを楽しんだりできる2日間です。入苑は無料。運営ボランティアは1月6日、雪像制作の一般参加は1月12日が申込期限です。",
       "published": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "start": "2027-01-30",
       "end": "2027-01-31",
       "startTime": "10:00",
@@ -565,6 +702,41 @@
       ]
     },
     {
+      "slug": "towada-traditional-arts-20270207",
+      "category": "民俗芸能",
+      "title": "十和田市伝統芸能まつりは2月7日正午から　神楽や駒踊など6団体の舞台を無料で観覧",
+      "summary": "第35回十和田市伝統芸能まつりが十和田市民文化センターで開かれます。米田、立崎、相坂の3団体が駒踊で出演するほか、切田の神楽、六日町の鶏舞、藤島の獅子舞を一つの会場で楽しめます。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "12:00",
+      "hours": "2月7日（日）11:30開場、12:00開演",
+      "venue": "十和田市民文化センター 大ホール",
+      "sources": [
+        {
+          "name": "十和田市民文化センター「第35回十和田市伝統芸能まつり」",
+          "url": "https://twdccc.com/?p=3249"
+        },
+        {
+          "name": "第35回十和田市伝統芸能まつり チラシ表面",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img106-722x1024.webp"
+        },
+        {
+          "name": "出演予定6団体の紹介と地域での公開場所（チラシ裏面）",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img107-723x1024.webp"
+        },
+        {
+          "name": "十和田市「十和田市民文化センターのアクセス」",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        },
+        {
+          "name": "十和田市民文化センター「駐車場」",
+          "url": "https://twdccc.com/?page_id=204"
+        }
+      ]
+    },
+    {
       "slug": "towada-yukimi-rally-2027",
       "category": "食・まち歩き",
       "title": "2027 とわだ雪見ラリー",
@@ -585,6 +757,38 @@
         {
           "name": "十和田奥入瀬観光機構のとわだ雪見ラリー参加ルール",
           "url": "https://www.towada.travel/events/towada-snowrally2027"
+        }
+      ]
+    },
+    {
+      "slug": "genbi-open-stage-20270220",
+      "category": "ダンス・音楽",
+      "title": "2月20日のげんびオープンステージはビバップダンスと管楽器の演奏　予約不要で各回無料",
+      "summary": "十和田市現代美術館のカフェで、10時30分から十和田 bebop dance school、11時30分から黒かもめアンサンブルが出演します。各回30分で、公演用の席はそれぞれ約50席です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "2月20日（土）第5回10:30～11:00、第6回11:30～12:00",
+      "venue": "十和田市現代美術館カフェ",
+      "sources": [
+        {
+          "name": "十和田市現代美術館「げんびオープンステージ2026 第5回 十和田 bebop dance school」",
+          "url": "https://towadaartcenter.com/events/genbi-open-stage-2026-5/"
+        },
+        {
+          "name": "十和田市現代美術館「げんびオープンステージ2026 第6回 黒かもめアンサンブル」",
+          "url": "https://towadaartcenter.com/events/genbi-open-stage-2026-6/"
+        },
+        {
+          "name": "十和田市現代美術館の利用案内",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館「2026年12月1日～2027年3月31日の美術館駐車場について」",
+          "url": "https://towadaartcenter.com/news/86043/"
         }
       ]
     },
