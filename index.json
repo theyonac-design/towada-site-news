@@ -288,7 +288,7 @@
       "title": "スティーヴ・ビショップ 建物をめぐる3つのフィルム",
       "summary": "人が去った後の建物に何が残るのか。十和田市現代美術館で、英国の廃村を舞台にした世界初公開の新作など、スティーヴ・ビショップの映像3作品を展示します。",
       "published": "2026-12-29",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "start": "2026-12-05",
       "end": "2027-03-31",
       "hours": "9:00～17:00（最終入館16:30）。月曜休館（祝日の場合は翌日）。12月28日～1月1日、1月12～15日も休館",
@@ -317,6 +317,36 @@
         {
           "name": "十和田市現代美術館「担当学芸員による企画展ギャラリートーク」（3月20日・手話通訳付き）",
           "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270320/"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/steve-bishop/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "arts-towada-winter-illumination-2026-2027",
+      "category": "イルミネーション",
+      "title": "アーツ・トワダ ウインターイルミネーション　2月21日までアート広場を彩る",
+      "summary": "十和田市現代美術館のアート広場が青い光に包まれる冬の風物詩。通常は21時まで、1月5日までは23時まで観覧できます。",
+      "start": "2026-12-18",
+      "end": "2027-02-21",
+      "hours": "16:30～21:00（1月5日までは23:00まで）",
+      "venue": "十和田市現代美術館 アート広場",
+      "sources": [
+        {
+          "name": "十和田市観光課・公式開催案内",
+          "url": "https://www.city.towada.lg.jp/kanko/event/arts-towada-winter-illumination.html"
+        },
+        {
+          "name": "十和田市現代美術館・イルミネーションの案内",
+          "url": "https://towadaartcenter.com/news/85851/"
+        },
+        {
+          "name": "とわこみゅ「アーツ・トワダ ウインターイルミネーション」",
+          "url": "https://towakomyu.com/events/arts-towada-winter-illumination/"
         }
       ]
     },
@@ -343,6 +373,30 @@
       ]
     },
     {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270103",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　1月3日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。1月3日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
+        }
+      ]
+    },
+    {
       "slug": "genbi-sanpo-wall-painting-20270110",
       "category": "鑑賞会",
       "title": "《ウォール・ペインティング》で げんびさんぽ",
@@ -363,6 +417,30 @@
         {
           "name": "十和田市現代美術館の1月10日常設展市民無料デー",
           "url": "https://towadaartcenter.com/events/towada_residents_day0110/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270110",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　1月10日は東コミュニティセンターへ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。1月10日は東コミュニティセンターで開催されます。",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "東コミュニティセンター",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
         }
       ]
     },
@@ -428,7 +506,7 @@
       "title": "馬はなし亭一門の新春初笑い落語会　1月16日、十和田市民文化センターで入場無料",
       "summary": "1月16日（土）午後2時から4時まで、馬はなし亭一門が新春の高座に上がります。会場は十和田市民文化センター・生涯学習センターの第2研修室です。",
       "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "start": "2027-01-16",
       "end": "2027-01-16",
       "startTime": "14:00",
@@ -451,6 +529,69 @@
         {
           "name": "十和田市「十和田市民文化センターのアクセス」",
           "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/umahanashitei-shinshun-rakugokai/"
+        }
+      ]
+    },
+    {
+      "slug": "junior-orchestra-towada-20270117",
+      "category": "音楽",
+      "title": "ジュニアオーケストラ十和田の無料コンサート　1月17日は楽器体験も",
+      "summary": "ジュニアオーケストラ十和田と十和田市教育委員会が、生涯学習ホールでニューイヤーコンサートを開きます。団員のソロ演奏のほか、映画音楽や「きらきら星」などが演奏される予定です。",
+      "published": "2026-12-31",
+      "updated": "2027-01-01",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "14:00",
+      "hours": "13:30開場、14:00開演",
+      "venue": "十和田市民文化センター・十和田市生涯学習センター 生涯学習ホール",
+      "sources": [
+        {
+          "name": "十和田市民文化センター「ジュニアオーケストラ十和田 ニューイヤーコンサート」",
+          "url": "https://twdccc.com/?p=3191"
+        },
+        {
+          "name": "ニューイヤーコンサートの演奏曲と楽器体験（チラシ）",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img104-721x1024.webp"
+        },
+        {
+          "name": "十和田市民文化センター・生涯学習センターの駐車場",
+          "url": "https://twdccc.com/?page_id=204"
+        },
+        {
+          "name": "十和田市「十和田市民文化センターのアクセス」",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/junior-orchestra-towada-new-year-concert-2027/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270117",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　1月17日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。1月17日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
         }
       ]
     },
@@ -486,37 +627,6 @@
       ]
     },
     {
-      "slug": "junior-orchestra-towada-20270117",
-      "category": "音楽",
-      "title": "ジュニアオーケストラ十和田の無料コンサート　1月17日は楽器体験も",
-      "summary": "ジュニアオーケストラ十和田と十和田市教育委員会が、生涯学習ホールでニューイヤーコンサートを開きます。団員のソロ演奏のほか、映画音楽や「きらきら星」などが演奏される予定です。",
-      "published": "2026-12-31",
-      "updated": "2026-12-31",
-      "start": "2027-01-17",
-      "end": "2027-01-17",
-      "startTime": "14:00",
-      "hours": "13:30開場、14:00開演",
-      "venue": "十和田市民文化センター・十和田市生涯学習センター 生涯学習ホール",
-      "sources": [
-        {
-          "name": "十和田市民文化センター「ジュニアオーケストラ十和田 ニューイヤーコンサート」",
-          "url": "https://twdccc.com/?p=3191"
-        },
-        {
-          "name": "ニューイヤーコンサートの演奏曲と楽器体験（チラシ）",
-          "url": "https://twdccc.com/wp-content/uploads/2026/12/img104-721x1024.webp"
-        },
-        {
-          "name": "十和田市民文化センター・生涯学習センターの駐車場",
-          "url": "https://twdccc.com/?page_id=204"
-        },
-        {
-          "name": "十和田市「十和田市民文化センターのアクセス」",
-          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
-        }
-      ]
-    },
-    {
       "slug": "toyogaoka-photo-frame-20270122",
       "category": "子育て",
       "title": "豊ヶ岡保育所で写真立てを飾る無料講座　1月22日開催、申し込みは15日まで",
@@ -541,6 +651,30 @@
         {
           "name": "十和田市「子育て支援センター案内」（PDF）",
           "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "bishop-gallerytalk-20270123",
+      "category": "展覧会関連イベント",
+      "title": "1月23日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説",
+      "summary": "十和田市現代美術館の映像作品展に合わせ、1月23日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "14:00",
+      "endTime": "14:40",
+      "hours": "14:00～14:40",
+      "venue": "十和田市現代美術館 企画展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・1月23日ギャラリートーク開催案内",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270123/"
+        },
+        {
+          "name": "十和田市現代美術館・企画展の内容と会期",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
         }
       ]
     },
@@ -573,12 +707,36 @@
       ]
     },
     {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270124",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　1月24日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。1月24日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
+        }
+      ]
+    },
+    {
       "slug": "towada-adballoon-lecture-20270126",
       "category": "講演会",
       "title": "あどばるーんが十和田商工会館で新春講演　無料・先着100人、1月18日まで受付",
       "summary": "十和田商工会議所と同女性会が1月26日（火）、お笑いコンビ「あどばるーん」を迎えます。申し込みは商工会議所の案内ページからでき、電話やFAXでも受け付けます。",
       "published": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "start": "2027-01-26",
       "end": "2027-01-26",
       "startTime": "14:00",
@@ -593,6 +751,37 @@
         {
           "name": "十和田商工会議所の新春講演会チラシ・受講申込書（PDF）",
           "url": "https://www.towada.or.jp/wp/wp-content/uploads/2026/12/%E5%8D%81%E5%92%8C%E7%94%B0%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AD%B0%E6%89%80%EF%BC%8F%E6%96%B0%E6%98%A5%E8%AC%9B%E6%BC%94%E4%BC%9A%E3%83%81%E3%83%A9%E3%82%B7.pdf"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/adballoon-new-year-lecture-towada-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "aomori-pride-towada-20270130",
+      "category": "民俗芸能",
+      "title": "洞内南部駒踊と晴山獅子舞が出演　1月30日、十和田市で「あおもりプライド」無料公開収録",
+      "summary": "青森県教育委員会が十和田市民文化センターで第6回「あおもりプライド 未来へつなぐ民俗芸能」を開きます。十和田市、三沢市、南部町の5団体が出演し、会場でテレビ番組を収録します。",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "13:00",
+      "hours": "12:40開場、13:00開演・公開収録開始予定。開演時刻は前後する場合があります",
+      "venue": "十和田市民文化センター 大ホール",
+      "sources": [
+        {
+          "name": "十和田市民文化センター「あおもりプライド 未来へつなぐ民俗芸能」",
+          "url": "https://twdccc.com/?p=3288"
+        },
+        {
+          "name": "青森県教育委員会「第6回あおもりプライド」出演団体・観覧案内（チラシ）",
+          "url": "https://twdccc.com/wp-content/uploads/2026/12/img108-724x1024-1.webp"
+        },
+        {
+          "name": "十和田市民文化センターへのアクセス",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
         }
       ]
     },
@@ -634,7 +823,7 @@
       "title": "美術館カフェで新春呈茶会　1月30日は予約不要、抹茶とお菓子は150人分",
       "summary": "十和田市現代美術館で1月30日（土）、美術館を支援するTAPSのメンバーが抹茶をたてます。呈茶券はお菓子付きで500円。茶席ごとにミュージアムグッズが当たるくじ引きもあります。",
       "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "start": "2027-01-30",
       "end": "2027-01-30",
       "startTime": "10:00",
@@ -649,33 +838,81 @@
         {
           "name": "十和田市現代美術館の所在地と利用案内",
           "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/taps-shinshun-tea-towada/"
         }
       ]
     },
     {
-      "slug": "aomori-pride-towada-20270130",
-      "category": "民俗芸能",
-      "title": "洞内南部駒踊と晴山獅子舞が出演　1月30日、十和田市で「あおもりプライド」無料公開収録",
-      "summary": "青森県教育委員会が十和田市民文化センターで第6回「あおもりプライド 未来へつなぐ民俗芸能」を開きます。十和田市、三沢市、南部町の5団体が出演し、会場でテレビ番組を収録します。",
-      "published": "2026-12-31",
-      "updated": "2026-12-31",
-      "start": "2027-01-30",
-      "end": "2027-01-30",
-      "startTime": "13:00",
-      "hours": "12:40開場、13:00開演・公開収録開始予定。開演時刻は前後する場合があります",
-      "venue": "十和田市民文化センター 大ホール",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270131",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　1月31日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。1月31日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
       "sources": [
         {
-          "name": "十和田市民文化センター「あおもりプライド 未来へつなぐ民俗芸能」",
-          "url": "https://twdccc.com/?p=3288"
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
         },
         {
-          "name": "青森県教育委員会「第6回あおもりプライド」出演団体・観覧案内（チラシ）",
-          "url": "https://twdccc.com/wp-content/uploads/2026/12/img108-724x1024-1.webp"
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "towada-senryu-meeting-20270205",
+      "category": "文化・交流",
+      "title": "十和田の川柳会　2月5日にトワーレで見学・体験参加",
+      "summary": "広報とわだ11月号で川柳会の参加者募集が案内されています。初心者も経験者も対象で、2月5日は午後1時30分からです。",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "startTime": "13:30",
+      "hours": "13:30開始",
+      "venue": "市民交流プラザ トワーレ",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
         },
         {
-          "name": "十和田市民文化センターへのアクセス",
-          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+          "name": "十和田市・トワーレ施設案内",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/toware.html"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "fuyuakari-towada-2027",
+      "category": "体験・イルミネーション",
+      "title": "FUYUAKARI ～冬灯～　十和田湖冬物語でキャンドルを楽しむ",
+      "summary": "2月6日から14日まで、休屋の多目的広場でキャンドルの灯りを楽しめます。メッセージを描いたキャンドルも会場に並べられます。",
+      "start": "2027-02-06",
+      "end": "2027-02-14",
+      "startTime": "17:00",
+      "endTime": "20:30",
+      "hours": "点灯17:00～20:30、キャンドル販売11:00～18:30",
+      "venue": "十和田湖畔休屋 多目的広場",
+      "sources": [
+        {
+          "name": "十和田湖冬物語実行委員会・公式開催案内",
+          "url": "https://towadako-fes.com/winter/"
+        },
+        {
+          "name": "とわこみゅ「FUYUAKARI ～冬灯～」",
+          "url": "https://towakomyu.com/events/fuyuakari-towada-2027/"
         }
       ]
     },
@@ -685,7 +922,7 @@
       "title": "第29回 十和田湖冬物語2027",
       "summary": "十和田湖畔の休屋で、昼の雪遊びから夕暮れのイルミネーション、夜の花火まで楽しめる9日間です。花火を目当てに訪れる方は、2月8日と9日の休止日にご注意ください。",
       "published": "2026-12-29",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "start": "2027-02-06",
       "end": "2027-02-14",
       "hours": "11:00～20:30。冬花火は20:00から（2月8日・9日は花火休止）",
@@ -698,6 +935,76 @@
         {
           "name": "十和田奥入瀬観光機構の第29回十和田湖冬物語開催概要",
           "url": "https://www.towada.travel/events/lake-towada-winter2027"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/lake-towada_winter-story/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "towada-unknown-ryujin-2027",
+      "category": "体験",
+      "title": "TOWADA UNKNOWN ～龍神を探せ～　冬の十和田神社で探索クエスト",
+      "summary": "2月6日から14日まで、十和田神社周辺の3地点をめぐる写真探索。ゴールした参加者には認定カードとステッカーが贈られます。",
+      "start": "2027-02-06",
+      "end": "2027-02-14",
+      "hours": "受付11:00～14:30、所要約30分",
+      "venue": "十和田神社周辺（受付：一の宮休憩所）",
+      "sources": [
+        {
+          "name": "十和田湖冬物語実行委員会・公式開催案内",
+          "url": "https://towadako-fes.com/winter/"
+        },
+        {
+          "name": "とわこみゅ「TOWADA UNKNOWN ～龍神を探せ～」",
+          "url": "https://towakomyu.com/events/towada-unknown-ryujin-2027/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270207",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　2月7日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。2月7日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "towada-energy-hiroba-20270207",
+      "category": "体験・学習",
+      "title": "十和田湖冬物語でエネルギーのひろば ひみつ研究所　2月7日",
+      "summary": "休屋の一の宮休憩所で、クイズや体験を通してエネルギーを学べる企画が行われます。",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "hours": "11:00～20:00",
+      "venue": "一の宮休憩所（信州屋1階）",
+      "sources": [
+        {
+          "name": "十和田湖冬物語実行委員会・公式開催案内",
+          "url": "https://towadako-fes.com/winter/"
         }
       ]
     },
@@ -733,6 +1040,54 @@
         {
           "name": "十和田市民文化センター「駐車場」",
           "url": "https://twdccc.com/?page_id=204"
+        }
+      ]
+    },
+    {
+      "slug": "bishop-gallerytalk-20270213",
+      "category": "展覧会関連イベント",
+      "title": "2月13日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説",
+      "summary": "十和田市現代美術館の映像作品展に合わせ、2月13日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "startTime": "14:00",
+      "endTime": "14:40",
+      "hours": "14:00～14:40",
+      "venue": "十和田市現代美術館 企画展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・2月13日ギャラリートーク開催案内",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270213/"
+        },
+        {
+          "name": "十和田市現代美術館・企画展の内容と会期",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270214",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　2月14日は東コミュニティセンターへ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。2月14日は東コミュニティセンターで開催されます。",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "東コミュニティセンター",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
         }
       ]
     },
@@ -789,6 +1144,34 @@
         {
           "name": "十和田市現代美術館「2026年12月1日～2027年3月31日の美術館駐車場について」",
           "url": "https://towadaartcenter.com/news/86043/"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/genbi-open-stage-towada-bebop/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270221",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　2月21日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。2月21日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
         }
       ]
     },
@@ -798,7 +1181,7 @@
       "title": "美術館長と冬の奥入瀬へ　「EARTH on Towada」2月27日出発の1泊ツアーは1月24日締切",
       "summary": "十和田市現代美術館の四方幸子館長と作品を鑑賞し、ネイチャーガイドと冬の渓流を巡ります。2月27日（土）の集合は美術館、宿泊は奥入瀬渓流ホテルです。翌28日（日）は朝食後に各自でチェックアウトします。",
       "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "start": "2027-02-27",
       "end": "2027-02-28",
       "startTime": "11:00",
@@ -812,6 +1195,34 @@
         {
           "name": "十和田市現代美術館の所在地と利用案内",
           "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "とわこみゅ・関連イベント案内",
+          "url": "https://towakomyu.com/events/earth-on-towada-winter-2027/"
+        }
+      ]
+    },
+    {
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "slug": "sukuranburu-winter-play-20270228",
+      "category": "親子・子ども",
+      "title": "すくらんぶる 冬の遊び場　2月28日は高清水地区館へ",
+      "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。2月28日は高清水地区館（高清水小学校敷地内）で開催されます。",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "hours": "10:00～16:00",
+      "venue": "高清水地区館（高清水小学校敷地内）",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2026年11月号21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+        },
+        {
+          "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+          "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
         }
       ]
     },
@@ -834,54 +1245,6 @@
         {
           "name": "十和田市民文化センターの交通・駐車場案内",
           "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
-        }
-      ]
-    },
-    {
-      "slug": "bishop-gallerytalk-20270123",
-      "category": "展覧会関連イベント",
-      "title": "1月23日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説",
-      "summary": "十和田市現代美術館の映像作品展に合わせ、1月23日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。",
-      "published": "2027-01-01",
-      "updated": "2027-01-01",
-      "start": "2027-01-23",
-      "end": "2027-01-23",
-      "startTime": "14:00",
-      "endTime": "14:40",
-      "hours": "14:00～14:40",
-      "venue": "十和田市現代美術館 企画展示室",
-      "sources": [
-        {
-          "name": "十和田市現代美術館・1月23日ギャラリートーク開催案内",
-          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270123/"
-        },
-        {
-          "name": "十和田市現代美術館・企画展の内容と会期",
-          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
-        }
-      ]
-    },
-    {
-      "slug": "bishop-gallerytalk-20270213",
-      "category": "展覧会関連イベント",
-      "title": "2月13日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説",
-      "summary": "十和田市現代美術館の映像作品展に合わせ、2月13日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。",
-      "published": "2027-01-01",
-      "updated": "2027-01-01",
-      "start": "2027-02-13",
-      "end": "2027-02-13",
-      "startTime": "14:00",
-      "endTime": "14:40",
-      "hours": "14:00～14:40",
-      "venue": "十和田市現代美術館 企画展示室",
-      "sources": [
-        {
-          "name": "十和田市現代美術館・2月13日ギャラリートーク開催案内",
-          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270213/"
-        },
-        {
-          "name": "十和田市現代美術館・企画展の内容と会期",
-          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
         }
       ]
     },

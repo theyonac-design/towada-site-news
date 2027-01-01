@@ -4,7 +4,7 @@
   "title": "美術館長と冬の奥入瀬へ　「EARTH on Towada」2月27日出発の1泊ツアーは1月24日締切",
   "summary": "十和田市現代美術館の四方幸子館長と作品を鑑賞し、ネイチャーガイドと冬の渓流を巡ります。2月27日（土）の集合は美術館、宿泊は奥入瀬渓流ホテルです。翌28日（日）は朝食後に各自でチェックアウトします。",
   "published": "2026-12-31",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "start": "2027-02-27",
   "end": "2027-02-28",
   "startTime": "11:00",
@@ -31,6 +31,10 @@
     {
       "name": "十和田市現代美術館の所在地と利用案内",
       "url": "https://towadaartcenter.com/overview/"
+    },
+    {
+      "name": "とわこみゅ・関連イベント案内",
+      "url": "https://towakomyu.com/events/earth-on-towada-winter-2027/"
     }
   ]
 }

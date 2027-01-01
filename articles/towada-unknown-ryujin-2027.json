@@ -1,0 +1,31 @@
+{
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "slug": "towada-unknown-ryujin-2027",
+  "category": "体験",
+  "title": "TOWADA UNKNOWN ～龍神を探せ～　冬の十和田神社で探索クエスト",
+  "summary": "2月6日から14日まで、十和田神社周辺の3地点をめぐる写真探索。ゴールした参加者には認定カードとステッカーが贈られます。",
+  "start": "2027-02-06",
+  "end": "2027-02-14",
+  "hours": "受付11:00～14:30、所要約30分",
+  "venue": "十和田神社周辺（受付：一の宮休憩所）",
+  "address": "青森県十和田市大字奥瀬字十和田湖畔休屋486（会場周辺）",
+  "fee": "1人900円",
+  "booking": "受付時間内に一の宮休憩所（信州屋1階）へ",
+  "sections": [
+    {
+      "heading": "写真を撮りながら湖畔を探索",
+      "text": "十和田湖冬物語の体験企画。課題の地点を見つけて写真を撮影し、ゴールを目指します。冬の参道では凍結や積雪に注意してください。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "十和田湖冬物語実行委員会・公式開催案内",
+      "url": "https://towadako-fes.com/winter/"
+    },
+    {
+      "name": "とわこみゅ「TOWADA UNKNOWN ～龍神を探せ～」",
+      "url": "https://towakomyu.com/events/towada-unknown-ryujin-2027/"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "馬はなし亭一門の新春初笑い落語会　1月16日、十和田市民文化センターで入場無料",
   "summary": "1月16日（土）午後2時から4時まで、馬はなし亭一門が新春の高座に上がります。会場は十和田市民文化センター・生涯学習センターの第2研修室です。",
   "published": "2026-12-31",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "start": "2027-01-16",
   "end": "2027-01-16",
   "startTime": "14:00",
@@ -40,6 +40,10 @@
     {
       "name": "十和田市「十和田市民文化センターのアクセス」",
       "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+    },
+    {
+      "name": "とわこみゅ・関連イベント案内",
+      "url": "https://towakomyu.com/events/umahanashitei-shinshun-rakugokai/"
     }
   ]
 }

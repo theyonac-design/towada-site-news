@@ -1,0 +1,32 @@
+{
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "slug": "towada-senryu-meeting-20270205",
+  "category": "文化・交流",
+  "title": "十和田の川柳会　2月5日にトワーレで見学・体験参加",
+  "summary": "広報とわだ11月号で川柳会の参加者募集が案内されています。初心者も経験者も対象で、2月5日は午後1時30分からです。",
+  "start": "2027-02-05",
+  "end": "2027-02-05",
+  "startTime": "13:30",
+  "hours": "13:30開始",
+  "venue": "市民交流プラザ トワーレ",
+  "address": "青森県十和田市稲生町18-33",
+  "fee": "年会費3,000円（途中入会者は調整）",
+  "booking": "見学・体験・当日参加は直接会場へ",
+  "sections": [
+    {
+      "heading": "川柳に親しむ交流の機会",
+      "text": "筆記用具と国語辞典または電子辞書をお持ちください。体験参加時の料金や詳細は広報の問い合わせ先で確認できます。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "十和田市「広報とわだ」2026年11月号21ページ",
+      "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+    },
+    {
+      "name": "十和田市・トワーレ施設案内",
+      "url": "https://www.city.towada.lg.jp/shisei/shisetsu/toware.html"
+    }
+  ]
+}

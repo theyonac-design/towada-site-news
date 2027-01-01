@@ -1,0 +1,39 @@
+{
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "slug": "arts-towada-winter-illumination-2026-2027",
+  "category": "イルミネーション",
+  "title": "アーツ・トワダ ウインターイルミネーション　2月21日までアート広場を彩る",
+  "summary": "十和田市現代美術館のアート広場が青い光に包まれる冬の風物詩。通常は21時まで、1月5日までは23時まで観覧できます。",
+  "start": "2026-12-18",
+  "end": "2027-02-21",
+  "hours": "16:30～21:00（1月5日までは23:00まで）",
+  "venue": "十和田市現代美術館 アート広場",
+  "address": "青森県十和田市西三番町3",
+  "fee": "入場無料",
+  "booking": "事前予約不要",
+  "sections": [
+    {
+      "heading": "夜のアート広場を散策",
+      "text": "広場に設けた青色LEDの照明が屋外アート作品を照らします。年明け1月5日までは点灯時間が延長されます。"
+    },
+    {
+      "heading": "アクセスと観覧時のお願い",
+      "text": "周辺の市中央駐車場や西二番町駐車場は有料です。照明には触れず、周囲の道路に駐車しないようにしてください。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "十和田市観光課・公式開催案内",
+      "url": "https://www.city.towada.lg.jp/kanko/event/arts-towada-winter-illumination.html"
+    },
+    {
+      "name": "十和田市現代美術館・イルミネーションの案内",
+      "url": "https://towadaartcenter.com/news/85851/"
+    },
+    {
+      "name": "とわこみゅ「アーツ・トワダ ウインターイルミネーション」",
+      "url": "https://towakomyu.com/events/arts-towada-winter-illumination/"
+    }
+  ]
+}

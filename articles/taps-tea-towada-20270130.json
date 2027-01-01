@@ -4,7 +4,7 @@
   "title": "美術館カフェで新春呈茶会　1月30日は予約不要、抹茶とお菓子は150人分",
   "summary": "十和田市現代美術館で1月30日（土）、美術館を支援するTAPSのメンバーが抹茶をたてます。呈茶券はお菓子付きで500円。茶席ごとにミュージアムグッズが当たるくじ引きもあります。",
   "published": "2026-12-31",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "start": "2027-01-30",
   "end": "2027-01-30",
   "startTime": "10:00",
@@ -32,6 +32,10 @@
     {
       "name": "十和田市現代美術館の所在地と利用案内",
       "url": "https://towadaartcenter.com/overview/"
+    },
+    {
+      "name": "とわこみゅ・関連イベント案内",
+      "url": "https://towakomyu.com/events/taps-shinshun-tea-towada/"
     }
   ]
 }
