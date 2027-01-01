@@ -1,6 +1,170 @@
 {
   "news": [
     {
+      "slug": "towada-heating-oil-subsidy-2027",
+      "category": "暮らし",
+      "title": "十和田市の灯油購入費助成は1世帯1万円　1月4日以降に案内発送、申請は29日まで",
+      "summary": "十和田市は、対象世帯に灯油購入費の助成を案内します。郵送で申請する場合は1月29日（金）の消印まで有効です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・16ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=9"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・目次",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/2027-0101-1503-247.html"
+        },
+        {
+          "name": "十和田市「声の広報とわだ」2027年1月号",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/voice/2027-0101-1501-247.html"
+        }
+      ]
+    },
+    {
+      "slug": "koto-bridge-kitano-hachigo-202701",
+      "category": "交通",
+      "title": "甲東橋の撤去工事で市道北野八郷線の一部が終日通行止め　1月12日から3月5日までの予定",
+      "summary": "十和田市は甲東橋を撤去し、道路に造り替えます。工事区間は夜間も通れないため、通勤や送迎で利用する方は市の案内図で迂回する区間を確認してください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・24ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=13"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・目次",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/2027-0101-1503-247.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-office-assistants-fy2027",
+      "category": "仕事・募集",
+      "title": "十和田市が事務補助員を募集　月額制と障がい者枠は2月1日必着、時給制の一般枠は3月5日が第1次締切",
+      "summary": "2027年度の会計年度任用職員の登録を受け付けています。高校卒業以上で年齢制限はありません。希望する区分によって締切と郵送時の同封物が異なります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市・令和9年度会計年度任用職員の登録と募集",
+          "url": "https://www.city.towada.lg.jp/shisei/saiyou/2023-1213-0836-47.html"
+        },
+        {
+          "name": "十和田市・事務補助員募集要項（PDF）",
+          "url": "https://www.city.towada.lg.jp/shisei/saiyou/files/R9boshuuyoukou.pdf"
+        },
+        {
+          "name": "十和田市・登録申込書（PDF）",
+          "url": "https://www.city.towada.lg.jp/shisei/saiyou/files/R9tourokumousikomisho.pdf"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・13ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "slug": "towada-toware-indoor-play-2027",
+      "category": "子育て",
+      "title": "トワーレの屋内遊戯施設、十和田市が年頭所感で4月開設の予定を公表",
+      "summary": "市民交流プラザ「トワーレ」で改装中の遊び場について、十和田市は1月1日の年頭所感で2027年4月にオープンする予定と説明しました。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市長・令和9年1月の年頭所感",
+          "url": "https://www.city.towada.lg.jp/shisei/about/shichou/shokan/2026-1228-1606-57.html"
+        },
+        {
+          "name": "十和田市・市民交流プラザ「トワーレ」改装中の利用案内",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/toware.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-city-bus-new-year-2027",
+      "category": "交通",
+      "title": "十和田市街地循環バスと西・東地区シャトルバス、1月3日まで運休",
+      "summary": "年始に買い物や帰省先からの移動を予定している方へ。十和田市が案内した3つのバスの運休日には、1月2日（土）と3日（日）が含まれます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・23ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+        },
+        {
+          "name": "十和田市「声の広報とわだ」2027年1月号",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/voice/2027-0101-1501-247.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-library-book-sets-2027",
+      "category": "教育・文化",
+      "title": "十和田市民図書館が事業所や学校に図書30冊を貸し出し　申込期限は1月22日",
+      "summary": "職場の休憩室や園で読む本をまとめて借りられます。十和田市民図書館が選んだ本を、1箱30冊で1カ月間貸し出す取り組みです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市民図書館「広報とわだ」2027年1月号・20ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市「声の広報とわだ」2027年1月号",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/voice/2027-0101-1501-247.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-rice-production-support-2027",
+      "category": "農業",
+      "title": "十和田市、主食用米の作付け10アール当たり1,000円を支援　申請は2月1日から",
+      "summary": "十和田市の「主食用米生産応援事業」は、2026年産の主食用米を作付けした市内在住の農業者が対象です。市が種子などの購入費の一部を支援します。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・17ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=9"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・目次",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/2027-0101-1503-247.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-library-new-year-books-2027",
+      "category": "図書館",
+      "title": "十和田市民図書館で1月5日から「本の福袋」　一般・児童向け各15袋を貸し出し",
+      "summary": "袋に書かれたテーマを手掛かりに、新年の読書のための2冊を選べます。袋の中の本は開けるまで分かりません。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "announced": "2027-01-01",
+      "sources": [
+        {
+          "name": "十和田市民図書館「広報とわだ」2027年1月号・20ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・公共施設の所在地一覧",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/files/towada.pdf"
+        }
+      ]
+    },
+    {
       "slug": "towada-welfare-new-year-2027",
       "category": "暮らし",
       "title": "十和田市の生活保護の相談、1月3日まで急ぎの場合は市役所へ電話を",
@@ -540,9 +704,9 @@
       "slug": "junior-orchestra-towada-20270117",
       "category": "音楽",
       "title": "ジュニアオーケストラ十和田の無料コンサート　1月17日は楽器体験も",
-      "summary": "ジュニアオーケストラ十和田と十和田市教育委員会が、生涯学習ホールでニューイヤーコンサートを開きます。団員のソロ演奏のほか、映画音楽や「きらきら星」などが演奏される予定です。",
+      "summary": "ジュニアオーケストラ十和田と十和田市教育委員会が、生涯学習ホールでニューイヤーコンサートを開きます。予約なしで入場でき、バイオリンとチェロを体験するコーナーもあります。",
       "published": "2026-12-31",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "start": "2027-01-17",
       "end": "2027-01-17",
       "startTime": "14:00",
@@ -568,6 +732,10 @@
         {
           "name": "とわこみゅ・関連イベント案内",
           "url": "https://towakomyu.com/events/junior-orchestra-towada-new-year-concert-2027/"
+        },
+        {
+          "name": "十和田市・ジュニアオーケストラ十和田「広報とわだ」2027年1月号・20ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
         }
       ]
     },
@@ -1291,6 +1459,1596 @@
         {
           "name": "とわこみゅ イベント詳細",
           "url": "https://towakomyu.com/events/michinoeki-towada-shinshun-fair-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "aomori-art-stamp-towada-2026",
+      "category": "観光・アート",
+      "title": "十和田市現代美術館のスタンプは1月31日まで　青森空港の免税店で使える訪日客向け企画",
+      "summary": "青森空港から大韓航空のソウル線またはエバー航空の台北線で出国する外国人旅行者が対象です。県内5館で集めたスタンプ1個につき500円、最大2,500円が青森空港免税店で割り引かれます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2026-11-01",
+      "end": "2027-01-31",
+      "hours": "押印は開館日のみ。1月の休館日は1・4・12～15・18・25日。11日（月・祝）は開館。",
+      "venue": "十和田市現代美術館（市内の押印施設）",
+      "sources": [
+        {
+          "name": "青森県国際誘客交流課・アートを活用したインバウンド周遊促進キャンペーン",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kanko/yukyaku/artinboundregionaltour.html"
+        },
+        {
+          "name": "青森県・対象便と押印施設を記載した公式チラシ",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kanko/yukyaku/img/2026-1030-1850.png"
+        },
+        {
+          "name": "青森県・スタンプラリーの公式Q&A",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kanko/yukyaku/files/q_a_261030.pdf"
+        },
+        {
+          "name": "十和田市現代美術館・1月の休館日",
+          "url": "https://towadaartcenter.com/news/86028/"
+        },
+        {
+          "name": "とわこみゅ",
+          "url": "https://towakomyu.com/events/aomori-art-inbound-stamp-campaign/"
+        }
+      ]
+    },
+    {
+      "slug": "makibano-new-year-20270105",
+      "category": "子育て",
+      "title": "まきばのこども園で親子の正月遊び　1月5日はかるたやこまに挑戦",
+      "summary": "新年の親子遊びで、かるたやこま、お手玉など昔ながらの遊びに触れられます。午前10時からの30分間に続いて自由遊びもあります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "hours": "10:00～10:30",
+      "venue": "まきばのこども園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "まきばのこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_makibano.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-snow-20270105",
+      "category": "子育て",
+      "title": "白菊かねざき保育園の園庭で親子の雪遊び　1月5日は2組",
+      "summary": "園庭で雪に触れ、積もり方によっては雪山でのそり滑りも予定しています。新年最初の火曜日は談話室も開きます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "startTime": "10:30",
+      "hours": "10:30開始。終了時刻の記載なし",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "library-omikuji-2027",
+      "category": "図書館",
+      "title": "十和田市民図書館で本を借りるとレシートにおみくじ　1月5日から15日まで",
+      "summary": "市民図書館の「としょかんおみくじ」は、期間中に本を借りた人が対象です。運勢は貸し出しの際に受け取るレシートに印字されます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-05",
+      "end": "2027-01-15",
+      "hours": "1月5日（火）～15日（金）の開館時。休館日・開館時間は図書館にご確認ください。",
+      "venue": "十和田市民図書館",
+      "sources": [
+        {
+          "name": "十和田市民図書館「広報とわだ」2027年1月号・20ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・公共施設の所在地一覧",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/files/towada.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-ear-jewelry-20270106",
+      "category": "子育て",
+      "title": "白菊かねざき保育園で耳つぼジュエリー体験　1月6日、材料費300円",
+      "summary": "保護者が耳元のおしゃれを楽しむ子育て支援センターの企画です。講師を迎え、午前9時30分から正午まで実施します。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "startTime": "09:30",
+      "endTime": "12:00",
+      "hours": "09:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towadako-kites-20270106",
+      "category": "子育て",
+      "title": "とわだこ中央保育園でこまと凧を手作り　1月6日の正月遊び",
+      "summary": "奥瀬にある地域子育て支援センターで、こまと凧を作って遊びます。親子で年始の遊びを楽しめる水曜日の企画です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "とわだこ中央保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "とわだこ中央保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_towadakotyuou.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-calendar-20270107",
+      "category": "子育て",
+      "title": "子どもの写真で2027年のカレンダー作り　白菊かねざき保育園で1月7日、7組募集",
+      "summary": "親子でこの一年のカレンダーを作ります。初回は木曜日で、翌週火曜の回より5組多い7組が参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "10:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "angel-cooking-20270108",
+      "category": "子育て",
+      "title": "スタジオエンゼルで1月8日に料理講習会　親子7組、材料費は大人300円",
+      "summary": "十和田めぐみ保育園の子育て支援センターが、西三番町のスタジオで親子向けの料理講習会を開きます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "hours": "10:00～11:00",
+      "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+      "sources": [
+        {
+          "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-karuta-20270109",
+      "category": "文化体験",
+      "title": "十和田市民文化センターで百人一首カルタ体験　1月9日は幼児から大人まで先着20人",
+      "summary": "新年に百人一首の札に触れてみたい人を、十和田百人一首愛好会が募っています。土曜の午前に開く2時間の体験です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "10:00～12:00",
+      "venue": "十和田市民文化センター",
+      "sources": [
+        {
+          "name": "十和田百人一首愛好会・市民の広場「広報とわだ」2027年1月号・21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・市民文化センターへのアクセス",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-beginner-ski-20270109",
+      "category": "スポーツ",
+      "title": "市民初心者スキー教室は1月9・10日　奥入瀬渓流温泉スキー場で両日10時から",
+      "summary": "十和田市スポーツ協会が小学生以上を対象に開く2日間の教室です。申し込みは12月24日に締め切られました。参加する方は用具と昼食を忘れずにお持ちください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "hours": "両日10:00～15:00",
+      "venue": "奥入瀬渓流温泉スキー場",
+      "sources": [
+        {
+          "name": "十和田市スポーツ協会・市民初心者スキー教室",
+          "url": "https://www.towada-sport.or.jp/sports-class/614/"
+        },
+        {
+          "name": "十和田奥入瀬観光機構・奥入瀬渓流温泉スキー場",
+          "url": "https://www.towada.travel/local/oirase-gorge-onsen-skiarea"
+        },
+        {
+          "name": "十和田市スキー協会「広報とわだ」2027年1月号・18ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "slug": "towada-art-residents-day-20270110",
+      "category": "美術館",
+      "title": "十和田市現代美術館の常設展市民無料デー　1月10日（日）は作品を語り合う鑑賞会も",
+      "summary": "日曜の常設展示を無料で鑑賞できる日です。十和田市民のほか、北里大学と十和田准看護学院の学生も対象です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "hours": "9:00～16:30（最終入館）、閉館17:00",
+      "venue": "十和田市現代美術館 常設展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・1月10日（日）常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0110/"
+        },
+        {
+          "name": "十和田市現代美術館・開館時間と入館方法",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館・冬季駐車場の利用方法",
+          "url": "https://towadaartcenter.com/news/86043/"
+        },
+        {
+          "name": "十和田市現代美術館・げんびさんぽの参加方法",
+          "url": "https://towadaartcenter.com/events/wallpainting_genbisanpo_270110/"
+        }
+      ]
+    },
+    {
+      "slug": "makibano-development-20270112",
+      "category": "子育て",
+      "title": "0～2歳の発達と遊びを考える育児講座　1月12日にまきばのこども園で",
+      "summary": "子どもが自分から遊んでみたくなる環境をどう整えるか、年齢や発達に応じた関わり方を考える45分間です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "09:45",
+      "endTime": "10:30",
+      "hours": "09:45～10:30",
+      "venue": "まきばのこども園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "まきばのこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_makibano.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-calendar-20270112",
+      "category": "子育て",
+      "title": "子どもの写真で2027年のカレンダー作り　白菊かねざき保育園で1月12日、2組募集",
+      "summary": "親子でこの一年のカレンダーを作ります。2回目は火曜日に開きます。7日の回と違い、定員は2組です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "10:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "doremi-daruma-20270112",
+      "category": "子育て",
+      "title": "手形・足形でだるまのアート　1月12日にまるくこども園で",
+      "summary": "ドレミサークルの1月の手形・足形アートは「だるまさんの」がテーマです。新年に子どもの成長を形に残せます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "まるくこども園 ドレミルーム",
+      "sources": [
+        {
+          "name": "まるくこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_maruku.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-baby-massage-20270113",
+      "category": "子育て",
+      "title": "助産師とベビーマッサージ　白菊かねざき保育園で1月13日に親子7組",
+      "summary": "親子で触れ合う時間を持てるベビーマッサージの会です。参加する方はバスタオルを持参してください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "10:00～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "toyogaoka-album-20270113",
+      "category": "子育て",
+      "title": "豊ヶ岡保育所でアルバム制作と身体測定　1月13日のひまわりクラブ",
+      "summary": "0歳から就学前の子どもと保護者が参加できます。1月13日と20日に同じ内容を予定しており、都合の良い水曜日を選べます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "豊ヶ岡保育所 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "豊ヶ岡保育所・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_toyogaoka.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-refresh-sports-20270113",
+      "category": "スポーツ",
+      "title": "総合体育センターでリフレッシュスポーツ教室　1月13日から水曜の全6回",
+      "summary": "18歳以上の十和田市民を対象に、軽スポーツを楽しむ第3期の教室です。参加申し込みは終了しています。午前と午後で時間が異なります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-13",
+      "end": "2027-02-17",
+      "hours": "水曜のみ。午前の部10:00～12:00、午後の部13:30～15:30",
+      "venue": "十和田市総合体育センター",
+      "sources": [
+        {
+          "name": "十和田市スポーツ協会・リフレッシュスポーツ教室第3期",
+          "url": "https://www.towada-sport.or.jp/sports-class/616/"
+        },
+        {
+          "name": "十和田市スポーツ協会・総合体育センター",
+          "url": "https://www.towada-sport.or.jp/facilities/general-sports-center/"
+        }
+      ]
+    },
+    {
+      "slug": "towada-nutrition-20270113",
+      "category": "市民相談",
+      "title": "1月13日（水）の無料栄養相談　十和田市民は8日までに電話予約を",
+      "summary": "食生活の悩みを管理栄養士に相談できます。十和田市民が対象で、午前と午後に各3つの開始時刻があります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "hours": "9:30、10:20、11:10、13:15、14:05、14:55開始。各約30分。",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市健康増進課・栄養相談の対象と予約方法",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+        },
+        {
+          "name": "十和田市・令和8年度栄養相談の日程と相談枠",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/files/R8eiyousoudan.pdf"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・23ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "slug": "angel-flea-market-20270114",
+      "category": "子育て",
+      "title": "子ども服を次の家庭へ　スタジオエンゼルで1月14日・15日にフリーマーケット",
+      "summary": "サイズが合わなくなった子ども服などの出品を募っています。当日会場にいられない保護者も、無人販売で参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-14",
+      "end": "2027-01-15",
+      "startTime": "10:00",
+      "endTime": "14:00",
+      "hours": "両日とも10:00～14:00",
+      "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+      "sources": [
+        {
+          "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-life-consultation-20270114",
+      "category": "暮らし・健康",
+      "title": "1月14日夕方、十和田市保健センターで「こころと暮らしの相談会」　予約不要",
+      "summary": "生活費や働き方、気持ちの不調などについて、自立・就労の相談支援員や保健師と話せる相談会です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "hours": "17:00～19:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市健康増進課「広報とわだ」2027年1月号・23ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+        },
+        {
+          "name": "十和田市・保健センター所在地（健康増進課の案内）",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-yoga-20270115",
+      "category": "子育て",
+      "title": "小さな森こども園のママヨガ　1月15日9時30分から",
+      "summary": "ヨガインストラクターと助産師を講師に迎えます。参加する方はヨガマットを持参してください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "startTime": "09:30",
+      "hours": "09:30開始。終了時刻の記載なし",
+      "venue": "小さな森こども園 子育て支援センターどろんこ",
+      "sources": [
+        {
+          "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "toyogaoka-prints-20270115",
+      "category": "子育て",
+      "title": "豊ヶ岡保育所で手形・足形アート　1月15日は1歳半までの親子が対象",
+      "summary": "金曜日のベビークラブで、小さな手や足の形を作品に残します。保護者と赤ちゃんが一緒に参加できる活動です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "豊ヶ岡保育所 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "豊ヶ岡保育所・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_toyogaoka.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "temae-miso-towada-20270116",
+      "category": "食文化",
+      "title": "手前味噌を1キロ持ち帰れる教室　1月16日（土）に東コミュニティセンターで",
+      "summary": "十和田発酵食文化協会が初めて味噌を作る人向けに開く、昼食付きの教室です。土曜に参加したい方は16日の回を選べます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "hours": "9:00～13:00",
+      "venue": "東コミュニティセンター",
+      "sources": [
+        {
+          "name": "十和田発酵食文化協会・市民の広場「広報とわだ」2027年1月号・21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・東コミュニティセンター",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-parents-class-20270117",
+      "category": "子育て",
+      "title": "妊娠期のパパママ教室は1月17日　沐浴体験など家族10組、予約は10日まで",
+      "summary": "赤ちゃんをお風呂に入れる体験や、妊娠中からの食事の話を家族で聞ける教室です。市内在住の妊婦とパートナーや家族が対象です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "9:45受付、10:00～12:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター・パパママ教室",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/2024-0401-1450-119.html"
+        },
+        {
+          "name": "十和田市・令和8年度パパママ教室の持ち物と予約期限",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/files/R8papamama.pdf"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・23ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-ski-school-20270117",
+      "category": "スポーツ",
+      "title": "奥入瀬渓流温泉スキー場のレベルアップスキー教室　1月17日、小学生以上の市民対象",
+      "summary": "十和田市スキー協会が参加者を募集しています。講習料は1日1,000円で、リフト券は別に必要です。17日は1月の初回です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "hours": "開始時刻と集合場所は協会にご確認ください。",
+      "venue": "奥入瀬渓流温泉スキー場",
+      "sources": [
+        {
+          "name": "十和田市スキー協会「広報とわだ」2027年1月号・18ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=10"
+        },
+        {
+          "name": "十和田奥入瀬観光機構・奥入瀬渓流温泉スキー場",
+          "url": "https://www.towada.travel/local/oirase-gorge-onsen-skiarea"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-spinning-top-20270118",
+      "category": "子育て",
+      "title": "小さな森こども園の牛乳パックのこま作り　1月18日9時30分から、3組限定",
+      "summary": "牛乳パックにシールを貼って、親子でアンパンマンのこまを作る活動です。参加は3組までです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "startTime": "09:30",
+      "hours": "09:30開始。終了時刻の記載なし",
+      "venue": "小さな森こども園 子育て支援センターどろんこ",
+      "sources": [
+        {
+          "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-pilates-20270119",
+      "category": "子育て",
+      "title": "小さな森こども園の初心者向けピラティス　1月19日9時30分から、5組限定",
+      "summary": "初めての人向けに、体のバランスを整えながら体幹を使うピラティスの講座を開きます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "startTime": "09:30",
+      "hours": "09:30開始。終了時刻の記載なし",
+      "venue": "小さな森こども園 子育て支援センターどろんこ",
+      "sources": [
+        {
+          "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "makibano-snow-20270119",
+      "category": "子育て",
+      "title": "まきばのこども園の雪遊びは1月19日　親子の防寒着と着替えを用意",
+      "summary": "雪に触れたり、上を歩いたり、慣れたら型抜きやそり遊びをしたりと、子どものペースに合わせて冬の遊びを楽しみます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "hours": "10:00～11:00",
+      "venue": "まきばのこども園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "まきばのこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_makibano.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-snow-20270119",
+      "category": "子育て",
+      "title": "白菊かねざき保育園の園庭で親子の雪遊び　1月19日は2組",
+      "summary": "園庭で雪に触れ、積もり方によっては雪山でのそり滑りも予定しています。19日は談話室開放と合わせた火曜日の活動です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "startTime": "10:30",
+      "hours": "10:30開始。終了時刻の記載なし",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-childcare-consultations-20270119",
+      "category": "子育て",
+      "title": "十和田市の子育て相談は1月19～21日　離乳食講座は初日のみ",
+      "summary": "乳幼児の保護者を対象に、十和田市保健センターで3日間、午前に相談を受け付けます。希望する日の3日前までに予約が必要です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-19",
+      "end": "2027-01-21",
+      "hours": "各日9:30～11:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター「広報とわだ」2027年1月号・23ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+        },
+        {
+          "name": "十和田市・保健センター所在地（健康増進課の案内）",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+        }
+      ]
+    },
+    {
+      "slug": "towadako-oni-hat-20270119",
+      "category": "子育て",
+      "title": "とわだこ中央保育園で鬼の帽子作り　1月19日に親子で節分の準備",
+      "summary": "家庭での節分にも使える帽子を作る活動です。参加を希望する方は奥瀬の子育て支援センターへ予約してください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "とわだこ中央保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "とわだこ中央保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_towadakotyuou.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "temae-miso-towada-20270120",
+      "category": "食文化",
+      "title": "手前味噌を1キロ持ち帰れる教室　1月20日（水）に東コミュニティセンターで",
+      "summary": "1月20日は午前9時から昼食を挟んで午後1時まで、自分の味噌を仕込みます。十和田発酵食文化協会が初めての方にも作り方を教えます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "hours": "9:00～13:00",
+      "venue": "東コミュニティセンター",
+      "sources": [
+        {
+          "name": "十和田発酵食文化協会・市民の広場「広報とわだ」2027年1月号・21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・東コミュニティセンター",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-inbody-20270120",
+      "category": "暮らし・健康",
+      "title": "筋肉量や体脂肪率を測れる体組成計、十和田市保健センターで1月20日に無料開放",
+      "summary": "市の体組成計「Inbody」の無料開放日です。筋肉量や体脂肪率を知りたい方が利用できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "startTime": "09:30",
+      "endTime": "16:00",
+      "hours": "09:30～16:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市健康増進課「広報とわだ」2027年1月号・23ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+        },
+        {
+          "name": "十和田市・保健センター所在地（健康増進課の案内）",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-oni-20270120",
+      "category": "子育て",
+      "title": "牛乳パックで「パクパク鬼」作り　1月20日に白菊かねざき保育園で",
+      "summary": "節分を前に、アンパンマンのキャラクターから好きなものを選んで工作します。20日（水）は今月最初の制作日です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "10:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "toyogaoka-album-20270120",
+      "category": "子育て",
+      "title": "豊ヶ岡保育所でアルバム制作と身体測定　1月20日のひまわりクラブ",
+      "summary": "0歳から就学前の子どもと保護者が参加できます。1月13日と20日に同じ内容を予定しており、都合の良い水曜日を選べます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "豊ヶ岡保育所 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "豊ヶ岡保育所・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_toyogaoka.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towadako-donuts-20270121",
+      "category": "子育て",
+      "title": "とわだこ中央保育園で揚げないドーナツ作り　1月21日は6組限定",
+      "summary": "餅とホットケーキミックスを材料に使う「もちもちドーナツ」の調理体験です。午前10時から始まります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "startTime": "10:00",
+      "hours": "10:00開始。終了時刻の記載なし",
+      "venue": "とわだこ中央保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "とわだこ中央保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_towadakotyuou.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "angel-yoga-20270121",
+      "category": "子育て",
+      "title": "親子ヨガ講習会を1月21日に開催　スタジオエンゼルでマットの貸し出しも",
+      "summary": "西三番町の子育て支援センターで、親子で体を動かす1時間の講習会です。参加できるのは7組までです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "hours": "10:00～11:00",
+      "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+      "sources": [
+        {
+          "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-exercise-20270121",
+      "category": "子育て",
+      "title": "親子で一緒に体を動かす「親子ビクス」　1月21日に白菊かねざき保育園で",
+      "summary": "健康運動指導士を迎え、親子で触れ合いながら運動を楽しむ時間です。木曜日の午前に7組が参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "10:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-road-briefing-20270121",
+      "category": "市民説明会",
+      "title": "稲生橋からレストランペリカン付近までの道路整備　1月21日に東コミュニティセンターで説明会",
+      "summary": "市道「下平2号線」の道路と交差点の整備に加え、線路跡地の活用も議題です。十和田市内に住む方が予約なしで参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "startTime": "18:30",
+      "hours": "18:30開始。終了時刻の記載なし",
+      "venue": "東コミュニティセンター",
+      "sources": [
+        {
+          "name": "十和田市都市整備課「広報とわだ」2027年1月号・17ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=9"
+        },
+        {
+          "name": "十和田市・東コミュニティセンターの場所",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-stretch-20270122",
+      "category": "子育て",
+      "title": "小さな森こども園のママストレッチ　1月22日9時30分から、5組限定",
+      "summary": "日頃動かす機会の少ない部分を伸ばす、母親向けのストレッチ講座です。金曜日の午前に開きます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "startTime": "09:30",
+      "hours": "09:30開始。終了時刻の記載なし",
+      "venue": "小さな森こども園 子育て支援センターどろんこ",
+      "sources": [
+        {
+          "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "doremi-carrot-cake-20270122",
+      "category": "子育て",
+      "title": "まるくこども園でキャロットケーキ作り　1月22日のドレミサークルは6組限定",
+      "summary": "子育て支援センターの親子クッキングで、にんじんを使ったお菓子を作ります。参加費は100円です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "hours": "10:00～11:30",
+      "venue": "まるくこども園 ドレミルーム",
+      "sources": [
+        {
+          "name": "まるくこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_maruku.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kamasu-mochi-towada-20270123",
+      "category": "食文化",
+      "title": "こびりっこ「かます餅」作りを体験　1月23日に東コミュニティセンターで",
+      "summary": "十和田発酵食文化協会のかます餅作り教室です。初めての方も参加でき、先着12人を受け付けます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "09:30",
+      "endTime": "12:30",
+      "hours": "9:30～12:30",
+      "venue": "東コミュニティセンター",
+      "sources": [
+        {
+          "name": "十和田発酵食文化協会・市民の広場「広報とわだ」2027年1月号・21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・東コミュニティセンター",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-touch-lecture-20270124",
+      "category": "子育て講演会",
+      "title": "上野清香さんが子どもの発達と触覚を語る　1月24日に十和田市民文化センターで講演会",
+      "summary": "「子どもの困ったクセが消える触覚の育て方」の講演会です。子育て中の方をはじめ、これから親になる方、祖父母、保育・学校・医療関係者が参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "hours": "13:00～15:00",
+      "venue": "十和田市民文化センター",
+      "sources": [
+        {
+          "name": "大友歯科医院・市民の広場「広報とわだ」2027年1月号・21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・市民文化センターへのアクセス",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        },
+        {
+          "name": "とわこみゅ",
+          "url": "https://towakomyu.com/events/shokkaku-sodatekata-kouenkai-towada/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-ski-school-20270124",
+      "category": "スポーツ",
+      "title": "奥入瀬渓流温泉スキー場のレベルアップスキー教室　1月24日、小学生以上の市民対象",
+      "summary": "十和田市スキー協会が参加者を募集しています。講習料は1日1,000円で、リフト券は別に必要です。24日の回も申込期限は1月13日です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "hours": "開始時刻と集合場所は協会にご確認ください。",
+      "venue": "奥入瀬渓流温泉スキー場",
+      "sources": [
+        {
+          "name": "十和田市スキー協会「広報とわだ」2027年1月号・18ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=10"
+        },
+        {
+          "name": "十和田奥入瀬観光機構・奥入瀬渓流温泉スキー場",
+          "url": "https://www.towada.travel/local/oirase-gorge-onsen-skiarea"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-oni-20270126",
+      "category": "子育て",
+      "title": "ペットボトルで鬼の金棒とお面作り　どろんこで1月26日・27日に各3組",
+      "summary": "節分に向けて、家で豆まきに使える小道具を親子で作ります。両日とも9時30分からで、日ごとに定員があります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-26",
+      "end": "2027-01-27",
+      "startTime": "09:30",
+      "hours": "両日とも09:30開始。終了時刻の記載なし",
+      "venue": "小さな森こども園 子育て支援センターどろんこ",
+      "sources": [
+        {
+          "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "makibano-setsubun-20270126",
+      "category": "子育て",
+      "title": "紙玉を使って豆まき体験　まきばのこども園で1月26日に鬼の面作り",
+      "summary": "節分を前に、自分で作った鬼の面をつけて豆まきを体験します。豆のアレルギーに配慮し、園では手作りの紙玉を用意します。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "hours": "10:00～11:00",
+      "venue": "まきばのこども園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "まきばのこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_makibano.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-snow-20270126",
+      "category": "子育て",
+      "title": "白菊かねざき保育園の園庭で親子の雪遊び　1月26日は2組",
+      "summary": "園庭で雪に触れ、積もり方によっては雪山でのそり滑りも予定しています。火曜日の枠は2組で、翌27日にも雪遊びの予定があります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "startTime": "10:30",
+      "hours": "10:30開始。終了時刻の記載なし",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-snow-20270127",
+      "category": "子育て",
+      "title": "白菊かねざき保育園の園庭で親子の雪遊び　1月27日は7組",
+      "summary": "園庭で雪に触れ、積もり方によっては雪山でのそり滑りも予定しています。水曜日の自由遊びと組み合わせた回で、前日の火曜より参加枠が多くなります。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "startTime": "10:30",
+      "hours": "10:30開始。終了時刻の記載なし",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towadako-album-20270127",
+      "category": "子育て",
+      "title": "とわだこ中央保育園で1月27日・28日にアルバム制作　参加は予約制",
+      "summary": "1月最後の水曜と木曜はアルバムを作る日です。会場は十和田市奥瀬のとわだこ中央保育園内にある支援センターです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-27",
+      "end": "2027-01-28",
+      "hours": "両日とも活動の開始時刻はセンターへご確認ください。",
+      "venue": "とわだこ中央保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "とわだこ中央保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_towadakotyuou.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "toyogaoka-growth-clock-20270127",
+      "category": "子育て",
+      "title": "赤ちゃんの写真12枚で成長記録時計を制作　1月27日のひまわりクラブ",
+      "summary": "生後1カ月から12カ月までの写真を文字盤のように並べ、1年間の変化を残す工作です。豊ヶ岡保育所で開きます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "hours": "活動の開始時刻はセンターへご確認ください。",
+      "venue": "豊ヶ岡保育所 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "豊ヶ岡保育所・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_toyogaoka.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "angel-baby-carrier-20270128",
+      "category": "子育て",
+      "title": "いつもの抱っこひもでおんぶの仕方を学ぶ　1月28日にスタジオエンゼルで",
+      "summary": "十和田めぐみ保育園の育児講座で、おんぶの仕方を学びます。普段使っている抱っこひもやおんぶひもを持参できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "hours": "10:00～11:00",
+      "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+      "sources": [
+        {
+          "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "kanezaki-oni-20270128",
+      "category": "子育て",
+      "title": "牛乳パックで「パクパク鬼」作り　1月28日に白菊かねざき保育園で",
+      "summary": "節分を前に、アンパンマンのキャラクターから好きなものを選んで工作します。28日（木）は今月2回目の制作日です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "hours": "10:30～12:00",
+      "venue": "白菊かねざき保育園 地域子育て支援センター",
+      "sources": [
+        {
+          "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "doronko-exercise-20270129",
+      "category": "子育て",
+      "title": "小さな森こども園の親子ふれあい体操　1月29日9時30分から、5組限定",
+      "summary": "親子で触れ合いながら一緒に体操を楽しむ時間です。1月最後の金曜日に5組まで参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "startTime": "09:30",
+      "hours": "09:30開始。終了時刻の記載なし",
+      "venue": "小さな森こども園 子育て支援センターどろんこ",
+      "sources": [
+        {
+          "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "doremi-setsubun-20270129",
+      "category": "子育て",
+      "title": "チーズの箱ででんでん太鼓作り　1月29日にまるくこども園で節分制作",
+      "summary": "まるくこども園のドレミサークルが、身近な箱を使った節分の工作を開きます。参加は5組限定です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "hours": "10:00～11:30",
+      "venue": "まるくこども園 ドレミルーム",
+      "sources": [
+        {
+          "name": "まるくこども園・子育て支援センター1月の予定（市掲載PDF）",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_maruku.pdf"
+        },
+        {
+          "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-peer-salon-20270131",
+      "category": "交流会",
+      "title": "1月31日（日）の「おしゃべりピアサロン」　不妊・不育症治療の経験を話せる場、1月28日まで受付",
+      "summary": "今治療を受けている方も、以前治療を受けていた方も、ニックネームで参加できます。十和田市保健センターで開く女性のための交流会です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "9:45受付、10:00～12:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター「おしゃべりピアサロン」開催案内・予約方法",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/2026-1126-0946-119.html"
+        },
+        {
+          "name": "十和田市・おしゃべりピアサロンの案内チラシ",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/files/piatirasi.pdf"
+        },
+        {
+          "name": "とわこみゅ",
+          "url": "https://towakomyu.com/events/oshaberi-peer-salon-towada-jan-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "towada-noh-20270131",
+      "category": "伝統芸能",
+      "title": "白足袋か白い靴下で能舞台へ　1月31日「やさしい能楽体験講座」は小学生から参加可",
+      "summary": "十和田宝生会が市民文化センターで、プロの能楽師に仕舞と謡を教わる講座を開きます。初心者も、以前に習ったことのある方も参加できます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "hours": "13:00～14:00",
+      "venue": "十和田市民文化センター 能舞台",
+      "sources": [
+        {
+          "name": "十和田宝生会・市民の広場「広報とわだ」2027年1月号・21ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+        },
+        {
+          "name": "十和田市・市民文化センターへのアクセス",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+        }
+      ]
+    },
+    {
+      "slug": "towafuru-career-workshop-20270204",
+      "category": "仕事・講座",
+      "title": "働き方を考える「やりたいこと棚卸しワークショップ」　2月4日にとわふるで無料託児も",
+      "summary": "就職や転職、仕事と生活の両立を考えている方が、カードを使って自分の希望を整理します。先着40人で、参加と託児の申し込みは1月21日（木）までです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "hours": "13:00～15:00。託児は12:50～15:10",
+      "venue": "地域交流センター「とわふる」大ギャラリー",
+      "sources": [
+        {
+          "name": "十和田市産業振興課・やりたいこと棚卸しワークショップの申し込みと託児",
+          "url": "https://www.city.towada.lg.jp/sangyo/koyou/tayounahatarakikata.html"
+        },
+        {
+          "name": "十和田市・参加募集チラシ",
+          "url": "https://www.city.towada.lg.jp/sangyo/koyou/files/R8tayouseminar.jpg"
+        },
+        {
+          "name": "十和田市「広報とわだ」2027年1月号・19ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "slug": "kimigara-slippers-20270206",
+      "category": "伝統工芸",
+      "title": "十和田のきみがらスリッパを作る2日間　トワーレで2月6・7日、1月4日から受付",
+      "summary": "十和田きみがらスリッパ生産組合が伝統工芸品の製作講習会を開きます。土曜と日曜の両方に参加できる方が対象で、定員は先着10人です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "hours": "両日9:30～15:30",
+      "venue": "市民交流プラザ「トワーレ」",
+      "sources": [
+        {
+          "name": "十和田きみがらスリッパ生産組合「広報とわだ」2027年1月号・19ページ",
+          "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=10"
+        },
+        {
+          "name": "十和田市・市民交流プラザ「トワーレ」",
+          "url": "https://www.city.towada.lg.jp/shisei/shisetsu/toware.html"
+        }
+      ]
+    },
+    {
+      "slug": "towada-nutrition-20270209",
+      "category": "市民相談",
+      "title": "2月9日（火）の無料栄養相談　食事のバランスを管理栄養士と確認",
+      "summary": "普段の食事を見直したい十和田市民向けに、管理栄養士が一人ずつ相談に応じます。1人当たり約30分です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "hours": "9:30、10:20、11:10、13:15、14:05、14:55開始。各約30分。",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市健康増進課・栄養相談の対象と予約方法",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+        },
+        {
+          "name": "十和田市・令和8年度栄養相談の日程と相談枠",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/files/R8eiyousoudan.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-art-residents-day-20270210",
+      "category": "美術館",
+      "title": "十和田市現代美術館の常設展市民無料デー　2月10日（水）は学生証や住所の確認書類を持参",
+      "summary": "十和田市民は住所の確認書類を、北里大学・十和田准看護学院の学生は学生証を提示すると、常設展示室に無料で入れます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "hours": "9:00～16:30（最終入館）、閉館17:00",
+      "venue": "十和田市現代美術館 常設展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・2月10日（水）常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0210/"
+        },
+        {
+          "name": "十和田市現代美術館・開館時間と入館方法",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館・冬季駐車場の利用方法",
+          "url": "https://towadaartcenter.com/news/86043/"
+        }
+      ]
+    },
+    {
+      "slug": "towada-parents-class-20270214",
+      "category": "子育て",
+      "title": "赤ちゃんと参加するパパママ教室　2月14日は生後2カ月から1歳未満の育児期コース",
+      "summary": "産後の体のケアや体操を理学療法士から学び、助産師を交えて育児について話します。十和田市内の産婦と乳児、そのパートナーや家族向けです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "hours": "9:45受付、10:00～11:30",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター・パパママ教室",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/2024-0401-1450-119.html"
+        },
+        {
+          "name": "十和田市・令和8年度パパママ教室の持ち物と予約期限",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/files/R8papamama.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-parents-class-20270221",
+      "category": "子育て",
+      "title": "2月21日は妊娠期のパパママ教室　十和田市保健センターで沐浴体験",
+      "summary": "2月に2回あるパパママ教室のうち、21日は市内在住の妊婦とパートナーや家族向けです。赤ちゃんの世話や家族の食事を学びます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "9:45受付、10:00～12:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター・パパママ教室",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/2024-0401-1450-119.html"
+        },
+        {
+          "name": "十和田市・令和8年度パパママ教室の持ち物と予約期限",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/files/R8papamama.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-peer-salon-20270306",
+      "category": "交流会",
+      "title": "3月6日（土）の「おしゃべりピアサロン」　十和田市で2月1日から8人を募集",
+      "summary": "不妊治療や不育症治療を経験した女性が集まる2回目の交流会です。今回は土曜の午前に開かれ、3月3日が申込期限です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "9:45受付、10:00～12:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター「おしゃべりピアサロン」開催案内・予約方法",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/2026-1126-0946-119.html"
+        },
+        {
+          "name": "十和田市・おしゃべりピアサロンの案内チラシ",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/files/piatirasi.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-parents-class-20270307",
+      "category": "子育て",
+      "title": "3月7日のパパママ教室　十和田市の妊娠期コースは2月28日までに予約を",
+      "summary": "2026年度の日程表で最後の妊娠期コースです。市内在住の妊婦とパートナーや家族が、出産後の暮らしを考える2時間です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "hours": "9:45受付、10:00～12:00",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市すこやかこども家庭センター・パパママ教室",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/2024-0401-1450-119.html"
+        },
+        {
+          "name": "十和田市・令和8年度パパママ教室の持ち物と予約期限",
+          "url": "https://www.city.towada.lg.jp/fukushi/kosodate/files/R8papamama.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "towada-art-residents-day-20270310",
+      "category": "美術館",
+      "title": "十和田市現代美術館の常設展市民無料デー　3月10日（水）は今年度最後の実施日",
+      "summary": "3月の市民無料デーは水曜日です。十和田市民と対象校の学生は、朝9時から夕方4時30分までにチケットカウンターへお越しください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "hours": "9:00～16:30（最終入館）、閉館17:00",
+      "venue": "十和田市現代美術館 常設展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・3月10日（水）常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0310/"
+        },
+        {
+          "name": "十和田市現代美術館・開館時間と入館方法",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館・冬季駐車場の利用方法",
+          "url": "https://towadaartcenter.com/news/86043/"
+        },
+        {
+          "name": "十和田市現代美術館・スティーヴ・ビショップ展",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        }
+      ]
+    },
+    {
+      "slug": "towada-nutrition-20270316",
+      "category": "市民相談",
+      "title": "3月16日（火）の無料栄養相談　十和田市保健センターで年度内最後の実施",
+      "summary": "3月の相談日は火曜日。食事や栄養について、生活に合った工夫を管理栄養士と一緒に考えられます。対象は十和田市民です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-03-16",
+      "end": "2027-03-16",
+      "hours": "9:30、10:20、11:10、13:15、14:05、14:55開始。各約30分。",
+      "venue": "十和田市保健センター",
+      "sources": [
+        {
+          "name": "十和田市健康増進課・栄養相談の対象と予約方法",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+        },
+        {
+          "name": "十和田市・令和8年度栄養相談の日程と相談枠",
+          "url": "https://www.city.towada.lg.jp/fukushi/soudan/files/R8eiyousoudan.pdf"
         }
       ]
     }
