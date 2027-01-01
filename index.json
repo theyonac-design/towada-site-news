@@ -836,6 +836,78 @@
           "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
         }
       ]
+    },
+    {
+      "slug": "bishop-gallerytalk-20270123",
+      "category": "展覧会関連イベント",
+      "title": "1月23日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説",
+      "summary": "十和田市現代美術館の映像作品展に合わせ、1月23日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "14:00",
+      "endTime": "14:40",
+      "hours": "14:00～14:40",
+      "venue": "十和田市現代美術館 企画展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・1月23日ギャラリートーク開催案内",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270123/"
+        },
+        {
+          "name": "十和田市現代美術館・企画展の内容と会期",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        }
+      ]
+    },
+    {
+      "slug": "bishop-gallerytalk-20270213",
+      "category": "展覧会関連イベント",
+      "title": "2月13日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説",
+      "summary": "十和田市現代美術館の映像作品展に合わせ、2月13日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "startTime": "14:00",
+      "endTime": "14:40",
+      "hours": "14:00～14:40",
+      "venue": "十和田市現代美術館 企画展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・2月13日ギャラリートーク開催案内",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270213/"
+        },
+        {
+          "name": "十和田市現代美術館・企画展の内容と会期",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        }
+      ]
+    },
+    {
+      "slug": "bishop-gallerytalk-20270320",
+      "category": "展覧会関連イベント",
+      "title": "3月20日 十和田市現代美術館でスティーヴ・ビショップ展の学芸員解説（手話通訳付き）",
+      "summary": "十和田市現代美術館の映像作品展に合わせ、3月20日午後2時から担当学芸員が展示を解説します。申込は不要で、参加料は無料ですが企画展の観覧券が必要です。日本手話の通訳が付く回です。",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "hours": "14:00～15:00",
+      "venue": "十和田市現代美術館 企画展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・3月20日ギャラリートーク開催案内",
+          "url": "https://towadaartcenter.com/events/bishop_gallerytalk_270320/"
+        },
+        {
+          "name": "十和田市現代美術館・企画展の内容と会期",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        }
+      ]
     }
   ]
 }
