@@ -2088,6 +2088,86 @@
       }
     }
   },
+  "towada-art-residents-day-20270110": {
+    "kind": "events",
+    "sourceCard": {
+      "slug": "towada-art-residents-day-20270110",
+      "category": "美術館",
+      "title": "十和田市現代美術館の常設展市民無料デー　1月10日（日）は作品を語り合う鑑賞会も",
+      "summary": "日曜の常設展示を無料で鑑賞できる日です。十和田市民のほか、北里大学と十和田准看護学院の学生も対象です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "hours": "9:00～16:30（最終入館）、閉館17:00",
+      "venue": "十和田市現代美術館 常設展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・1月10日（日）常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0110/"
+        },
+        {
+          "name": "十和田市現代美術館・開館時間と入館方法",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館・冬季駐車場の利用方法",
+          "url": "https://towadaartcenter.com/news/86043/"
+        },
+        {
+          "name": "十和田市現代美術館・げんびさんぽの参加方法",
+          "url": "https://towadaartcenter.com/events/wallpainting_genbisanpo_270110/"
+        }
+      ]
+    },
+    "languages": [
+      "en",
+      "ko",
+      "zh-CN",
+      "zh-TW",
+      "th"
+    ],
+    "digest": "7b885bdf42468fc93ee6f0d81f5a3ae1e56a1cc7d7e5a56592e2b05ca1d9b51a",
+    "cards": {
+      "en": {
+        "title": "Free permanent exhibition day: January 10, plus a group art-viewing session",
+        "summary": "Enjoy the permanent exhibition for free on Sunday. Towada residents and students of Kitasato University and Towada Associate Nursing School are eligible.",
+        "category": "Art museum",
+        "hours": "9:00–16:30 (last admission); closes at 17:00",
+        "venue": "Towada Art Center, permanent exhibition galleries"
+      },
+      "ko": {
+        "title": "상설전 시민 무료 데이: 1월 10일(일), 작품 감상 대화 행사도 개최",
+        "summary": "일요일 상설전을 무료로 관람하는 날입니다. 도와다시 주민 외 기타사토대학교와 도와다 준간호학원 학생도 대상입니다.",
+        "category": "미술관",
+        "hours": "9:00~16:30(최종 입장), 17:00 폐관",
+        "venue": "도와다시 현대미술관 상설전시실"
+      },
+      "zh-CN": {
+        "title": "常设展市民免费日：1月10日（周日）还有作品交流鉴赏会",
+        "summary": "周日免费参观常设展。对象包括十和田市民、北里大学及十和田准护士学院学生。",
+        "category": "美术馆",
+        "hours": "9:00–16:30（最后入馆），17:00闭馆",
+        "venue": "十和田市现代美术馆常设展厅"
+      },
+      "zh-TW": {
+        "title": "常設展市民免費日：1月10日（週日）還有作品交流鑑賞會",
+        "summary": "週日免費參觀常設展。對象包括十和田市民、北里大學及十和田準護士學院學生。",
+        "category": "美術館",
+        "hours": "9:00–16:30（最後入館），17:00閉館",
+        "venue": "十和田市現代美術館常設展廳"
+      },
+      "th": {
+        "title": "วันเข้าชมนิทรรศการถาวรฟรี 10 มกราคม พร้อมกิจกรรมพูดคุยชมงานศิลปะ",
+        "summary": "เข้าชมนิทรรศการถาวรฟรีในวันอาทิตย์ สำหรับชาวเมืองโทวาดะ นักศึกษามหาวิทยาลัยคิตาซาโตะ และโรงเรียนพยาบาลผู้ช่วยโทวาดะ",
+        "category": "พิพิธภัณฑ์ศิลปะ",
+        "hours": "9:00–16:30 น. (เข้าชมรอบสุดท้าย) ปิดเวลา 17:00 น.",
+        "venue": "หอศิลป์ร่วมสมัยโทวาดะ ห้องนิทรรศการถาวร"
+      }
+    }
+  },
   "kanezaki-calendar-20270112": {
     "kind": "events",
     "sourceCard": {
@@ -2798,6 +2878,162 @@
         "category": "การเลี้ยงดูเด็ก",
         "hours": "10:30–12:00",
         "venue": "ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน เนิร์สเซอรีชิรางิคุ คาเนซากิ"
+      }
+    }
+  },
+  "towada-art-residents-day-20270210": {
+    "kind": "events",
+    "sourceCard": {
+      "slug": "towada-art-residents-day-20270210",
+      "category": "美術館",
+      "title": "十和田市現代美術館の常設展市民無料デー　2月10日（水）は学生証や住所の確認書類を持参",
+      "summary": "十和田市民は住所の確認書類を、北里大学・十和田准看護学院の学生は学生証を提示すると、常設展示室に無料で入れます。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "hours": "9:00～16:30（最終入館）、閉館17:00",
+      "venue": "十和田市現代美術館 常設展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・2月10日（水）常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0210/"
+        },
+        {
+          "name": "十和田市現代美術館・開館時間と入館方法",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館・冬季駐車場の利用方法",
+          "url": "https://towadaartcenter.com/news/86043/"
+        }
+      ]
+    },
+    "languages": [
+      "en",
+      "ko",
+      "zh-CN",
+      "zh-TW",
+      "th"
+    ],
+    "digest": "913e48d03ac2b8810d89c24852dfd1f87f25a74ef2af7adfe689066512df89a3",
+    "cards": {
+      "en": {
+        "title": "Free permanent exhibition day at Towada Art Center, February 10: bring your student ID or proof of address",
+        "summary": "Towada residents can enter the permanent galleries free of charge by showing proof of address; Kitasato University and Towada Associate Nursing School students can show their student ID.",
+        "category": "Art museum",
+        "hours": "9:00–16:30 (last admission); closes at 17:00",
+        "venue": "Towada Art Center, permanent exhibition galleries"
+      },
+      "ko": {
+        "title": "도와다시 현대미술관 상설전 시민 무료 데이: 2월 10일(수), 학생증 또는 주소 확인 서류 지참",
+        "summary": "도와다시 주민은 주소 확인 서류, 기타사토대학교·도와다 준간호학원 학생은 학생증을 제시하면 상설전시실을 무료로 관람할 수 있습니다.",
+        "category": "미술관",
+        "hours": "9:00~16:30(최종 입장), 17:00 폐관",
+        "venue": "도와다시 현대미술관 상설전시실"
+      },
+      "zh-CN": {
+        "title": "十和田市现代美术馆常设展市民免费日：2月10日（周三）携带学生证或住址证明",
+        "summary": "十和田市民出示住址证明、北里大学及十和田准护士学院学生出示学生证，即可免费进入常设展厅。",
+        "category": "美术馆",
+        "hours": "9:00–16:30（最后入馆），17:00闭馆",
+        "venue": "十和田市现代美术馆常设展厅"
+      },
+      "zh-TW": {
+        "title": "十和田市現代美術館常設展市民免費日：2月10日（週三）攜帶學生證或住址證明",
+        "summary": "十和田市民出示住址證明、北里大學及十和田準護士學院學生出示學生證，即可免費進入常設展廳。",
+        "category": "美術館",
+        "hours": "9:00–16:30（最後入館），17:00閉館",
+        "venue": "十和田市現代美術館常設展廳"
+      },
+      "th": {
+        "title": "วันเข้าชมนิทรรศการถาวรฟรี 10 กุมภาพันธ์: นำบัตรนักศึกษาหรือหลักฐานที่อยู่มาด้วย",
+        "summary": "ชาวเมืองโทวาดะแสดงหลักฐานที่อยู่ ส่วนนักศึกษามหาวิทยาลัยคิตาซาโตะและโรงเรียนพยาบาลผู้ช่วยโทวาดะแสดงบัตรนักศึกษา เพื่อเข้าชมห้องนิทรรศการถาวรโดยไม่เสียค่าใช้จ่าย",
+        "category": "พิพิธภัณฑ์ศิลปะ",
+        "hours": "9:00–16:30 น. (เข้าชมรอบสุดท้าย) ปิดเวลา 17:00 น.",
+        "venue": "หอศิลป์ร่วมสมัยโทวาดะ ห้องนิทรรศการถาวร"
+      }
+    }
+  },
+  "towada-art-residents-day-20270310": {
+    "kind": "events",
+    "sourceCard": {
+      "slug": "towada-art-residents-day-20270310",
+      "category": "美術館",
+      "title": "十和田市現代美術館の常設展市民無料デー　3月10日（水）は今年度最後の実施日",
+      "summary": "3月の市民無料デーは水曜日です。十和田市民と対象校の学生は、朝9時から夕方4時30分までにチケットカウンターへお越しください。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "hours": "9:00～16:30（最終入館）、閉館17:00",
+      "venue": "十和田市現代美術館 常設展示室",
+      "sources": [
+        {
+          "name": "十和田市現代美術館・3月10日（水）常設展市民無料デー",
+          "url": "https://towadaartcenter.com/events/towada_residents_day0310/"
+        },
+        {
+          "name": "十和田市現代美術館・開館時間と入館方法",
+          "url": "https://towadaartcenter.com/overview/"
+        },
+        {
+          "name": "十和田市現代美術館・冬季駐車場の利用方法",
+          "url": "https://towadaartcenter.com/news/86043/"
+        },
+        {
+          "name": "十和田市現代美術館・スティーヴ・ビショップ展",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/"
+        }
+      ]
+    },
+    "languages": [
+      "en",
+      "ko",
+      "zh-CN",
+      "zh-TW",
+      "th"
+    ],
+    "digest": "209abf06a21b272638870ca3904100438d97992d1d717d33a155da15b9a3c0f8",
+    "cards": {
+      "en": {
+        "title": "Free permanent exhibition day at Towada Art Center on March 10, the last of the fiscal year",
+        "summary": "March’s residents’ free day is on Wednesday. Towada residents and students of eligible schools should visit the ticket counter between 9:00 and 16:30.",
+        "category": "Art museum",
+        "hours": "9:00–16:30 (last admission); closes at 17:00",
+        "venue": "Towada Art Center, permanent exhibition galleries"
+      },
+      "ko": {
+        "title": "도와다시 현대미술관 상설전 시민 무료 데이: 3월 10일(수), 올해 회계연도 마지막 실시일",
+        "summary": "3월 시민 무료 데이는 수요일입니다. 도와다시 주민과 대상 학교 학생은 오전 9시부터 오후 4시 30분까지 매표소에 방문하세요.",
+        "category": "미술관",
+        "hours": "9:00~16:30(최종 입장), 17:00 폐관",
+        "venue": "도와다시 현대미술관 상설전시실"
+      },
+      "zh-CN": {
+        "title": "十和田市现代美术馆常设展市民免费日：3月10日（周三）为本财年最后一次",
+        "summary": "3月市民免费日为周三。十和田市民及指定学校学生请于上午9时至下午4时30分到售票处。",
+        "category": "美术馆",
+        "hours": "9:00–16:30（最后入馆），17:00闭馆",
+        "venue": "十和田市现代美术馆常设展厅"
+      },
+      "zh-TW": {
+        "title": "十和田市現代美術館常設展市民免費日：3月10日（週三）為本財年最後一次",
+        "summary": "3月市民免費日為週三。十和田市民及指定學校學生請於上午9時至下午4時30分到售票處。",
+        "category": "美術館",
+        "hours": "9:00–16:30（最後入館），17:00閉館",
+        "venue": "十和田市現代美術館常設展廳"
+      },
+      "th": {
+        "title": "วันเข้าชมนิทรรศการถาวรฟรี 10 มีนาคม ครั้งสุดท้ายของปีงบประมาณ",
+        "summary": "วันเข้าชมฟรีเดือนมีนาคมตรงกับวันพุธ ชาวเมืองโทวาดะและนักศึกษาสถาบันที่ร่วมรายการ โปรดมาที่เคาน์เตอร์จำหน่ายบัตรเวลา 9:00–16:30 น.",
+        "category": "พิพิธภัณฑ์ศิลปะ",
+        "hours": "9:00–16:30 น. (เข้าชมรอบสุดท้าย) ปิดเวลา 17:00 น.",
+        "venue": "หอศิลป์ร่วมสมัยโทวาดะ ห้องนิทรรศการถาวร"
       }
     }
   },
