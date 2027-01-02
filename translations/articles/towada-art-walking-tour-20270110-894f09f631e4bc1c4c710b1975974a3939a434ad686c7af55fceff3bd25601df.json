@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-art-walking-tour-20270110",
+    "category": "体験会",
+    "title": "美術館から商店街へ　1月10日の無料まち歩きツアー",
+    "summary": "十和田市現代美術館のガイドと街のアートを巡り、まちなか夜市を訪ねる企画です。1月10日（日）15時30分出発、定員は7人程度で事前予約は不要です。",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "startTime": "15:30",
+    "endTime": "16:45",
+    "hours": "15:25に美術館カフェ集合、15:30～16:45。荒天時は中止",
+    "venue": "十和田市現代美術館カフェ（集合）",
+    "address": "青森県十和田市西二番町10-9",
+    "fee": "無料",
+    "booking": "事前予約不要、定員7人程度。未就学児は保護者同伴",
+    "sections": [
+      {
+        "heading": "街のアートと夜市を一緒に楽しむ",
+        "text": "十和田市現代美術館のコンシェルジュらと官庁街通りを歩き、天候に応じて稲生テラスにも立ち寄る予定です。夜市の会場で解散するため、終了後は19時までの夜市を自由に巡れます。"
+      },
+      {
+        "heading": "参加する際の注意",
+        "text": "展示鑑賞の有無にかかわらず参加できる無料企画です。冬道に合う靴や暖かい服装を準備しましょう。夕景が見られない場合の経路変更や悪天候による中止は、美術館の案内をご確認ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市現代美術館・主催者公式ツアー案内",
+        "url": "https://towadaartcenter.com/events/machiaruki_machinaka_270110/"
+      },
+      {
+        "name": "引用元：とわこみゅ（まち歩きツアー）",
+        "url": "https://towakomyu.com/events/towada-art-walking-tour-jan-2027/"
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02"
+  },
+  "translations": {
+    "en": {
+      "category": "Experience Session",
+      "title": "From the Museum to the Shopping Street: Free Walking Tour on January 10th",
+      "summary": "This event involves a guided tour of the Towada Art Center, exploring the city's art, and visiting the Downtown Night Market. Departure at 3:30 PM on January 10th (Sun), limited to approximately 7 people, no advance reservation required.",
+      "hours": "Meet at the Museum Cafe at 3:25 PM, 3:30 PM - 4:45 PM. Cancelled in case of severe weather.",
+      "venue": "Towada Art Center Cafe (Meeting Point)",
+      "address": "10-9 Nishi-Nibanchō, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "No advance reservation required, limited to approximately 7 people. Preschool children must be accompanied by a guardian.",
+      "sections": [
+        {
+          "heading": "Enjoy the city's art and the night market together.",
+          "text": "Walk along the government district street with concierges from the Towada Art Center, and depending on the weather, we plan to stop by Inao Terrace. We will disband at the night market venue, and afterwards you are free to explore the night market until 7 PM."
+        },
+        {
+          "heading": "Notes for Participants",
+          "text": "This is a free event that can be participated in regardless of whether you view the exhibits. Please prepare shoes suitable for winter roads and warm clothing. For changes to the route due to the inability to see the sunset, or cancellation due to bad weather, please check the museum's announcements."
+        }
+      ],
+      "sources": [
+        "Towada Art Center - Official Tour Information",
+        "Source: Towakomyu (Town Walking Tour)"
+      ]
+    },
+    "ko": {
+      "category": "체험회",
+      "title": "미술관에서 상가까지 1월 10일 무료 거리 걸음 투어",
+      "summary": "도와다시 현대 미술관의 가이드와 거리의 아트를 둘러싸고, 거리 야시장을 방문하는 기획입니다. 1월 10일(일) 15시 30분 출발, 정원은 7명 정도로 사전 예약은 불필요합니다.",
+      "hours": "15:25에 미술관 카페 집합, 15:30~16:45. 황천시에는 중지",
+      "venue": "도와다시 현대 미술관 카페(집합)",
+      "address": "아오모리현 도와다시 니시니반초 10-9",
+      "fee": "무료",
+      "booking": "사전 예약 불필요, 정원 7명 정도. 미취학아는 보호자 동반",
+      "sections": [
+        {
+          "heading": "도시의 예술과 야시장을 함께 즐기십시오.",
+          "text": "도와다시 현대 미술관의 컨시어지 등과 관청가 거리를 걸어, 날씨에 따라 이나생 테라스에도 들를 예정입니다. 야시장의 회장에서 해산하기 위해, 종료후는 19시까지의 야시장을 자유롭게 둘러볼 수 있습니다."
+        },
+        {
+          "heading": "참가할 때의 주의",
+          "text": "전시 감상의 유무에 관계없이 참가할 수 있는 무료 기획입니다. 겨울철에 맞는 신발과 따뜻한 복장을 준비하세요. 저녁 경치를 볼 수 없는 경우의 경로 변경이나 악천후에 의한 중지는, 미술관의 안내를 확인해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다시 현대 미술관·주최자 공식 투어 안내",
+        "인용원：토와코뮤(거리 걸음 투어)"
+      ]
+    },
+    "zh-CN": {
+      "category": "体验环节",
+      "title": "从博物馆到商店街：1月10日免费步行游览",
+      "summary": "本次活动包括参观十和田艺术中心、探索城市艺术以及游览十和田夜市。1月10日（周日）下午3:30出发，限7人左右，无需预约。",
+      "hours": "15:25在美术馆咖啡厅集合，活动时间15:30–16:45。恶劣天气时取消。",
+      "venue": "十和田美术馆咖啡厅（集合地点）",
+      "address": "青森县十和田市西二番町10-9",
+      "fee": "免费",
+      "booking": "无需提前预约，限约7人。学龄前儿童须由监护人陪同。",
+      "sections": [
+        {
+          "heading": "一起欣赏城市艺术，体验夜市乐趣。",
+          "text": "在十和田美术馆工作人员的带领下，沿着政府区街道漫步，视天气情况，我们将前往稻尾露台。我们将在夜市集合，之后您可以自由探索夜市，直至晚上7点。"
+        },
+        {
+          "heading": "参与者须知",
+          "text": "此活动免费，无论是否参观展览均可参加。请准备适合冬季路面的鞋子和保暖衣物。如遇因无法观赏日落而导致路线变更，或因恶劣天气而取消行程，请查看博物馆公告。"
+        }
+      ],
+      "sources": [
+        "十和田美术馆 - 官方导览信息",
+        "资料来源：十和田町漫步"
+      ]
+    },
+    "zh-TW": {
+      "category": "體驗環節",
+      "title": "從博物館到商店街：1月10日免費步行遊覽",
+      "summary": "本次活動包括參觀十和田藝術中心、探索城市藝術以及遊覽十和田夜市。 1月10日（週日）下午3:30出發，限7人左右，無需預約。",
+      "hours": "15:25在美術館咖啡廳集合，活動時間15:30–16:45。惡劣天氣時取消。",
+      "venue": "十和田美術館咖啡廳（集合地點）",
+      "address": "青森縣十和田市西二番町10-9",
+      "fee": "免費",
+      "booking": "無需事先預約，限約7人。學齡前兒童須由監護人陪同。",
+      "sections": [
+        {
+          "heading": "一起欣賞城市藝術，體驗夜市樂趣。",
+          "text": "在十和田美術館工作人員的帶領下，沿著政府區街道漫步，視天氣狀況，我們將前往稻尾露台。我們將在夜市集合，之後您可以自由探索夜市，直到晚上7點。"
+        },
+        {
+          "heading": "參與者須知",
+          "text": "此活動免費，不論是否參觀展覽均可參加。請準備適合冬季路面的鞋子和保暖衣物。如遇因無法觀賞日落而導致路線變更，或因惡劣天氣而取消行程，請查看博物館公告。"
+        }
+      ],
+      "sources": [
+        "十和田美術館 - 官方導覽資訊",
+        "資料來源：十和田町漫步"
+      ]
+    },
+    "th": {
+      "category": "กิจกรรมสัมผัสประสบการณ์",
+      "title": "จากพิพิธภัณฑ์สู่ถนนช้อปปิ้ง: ทัวร์เดินชมเมืองฟรี วันที่ 10 มกราคม",
+      "summary": "กิจกรรมนี้ประกอบด้วยทัวร์พร้อมไกด์นำชมศูนย์ศิลปะโทวาดะ สำรวจงานศิลปะของเมือง และเยี่ยมชมตลาดกลางคืนใจกลางเมือง ออกเดินทางเวลา 15:30 น. วันที่ 10 มกราคม (วันอาทิตย์) จำกัดจำนวนผู้เข้าร่วมประมาณ 7 คน ไม่ต้องจองล่วงหน้า",
+      "hours": "พบกันที่คาเฟ่พิพิธภัณฑ์ เวลา 15:25 น. และ 15:30 น. - 16:45 น. ยกเลิกหากสภาพอากาศเลวร้าย",
+      "venue": "คาเฟ่ศูนย์ศิลปะโทวาดะ (จุดนัดพบ)",
+      "address": "10-9 นิชิ-นิบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "ไม่ต้องจองล่วงหน้า จำกัดจำนวนผู้เข้าร่วมประมาณ 7 คน เด็กก่อนวัยเรียนต้องมีผู้ปกครองมาด้วย",
+      "sections": [
+        {
+          "heading": "เพลิดเพลินไปกับศิลปะของเมืองและตลาดกลางคืนด้วยกัน",
+          "text": "เดินเล่นไปตามถนนในเขตราชการพร้อมกับเจ้าหน้าที่จากศูนย์ศิลปะโทวาดะ และขึ้นอยู่กับสภาพอากาศ เราวางแผนที่จะแวะชมระเบียงอินาโอ เราจะแยกย้ายกันที่ตลาดกลางคืน และหลังจากนั้นคุณสามารถสำรวจตลาดกลางคืนได้ตามอัธยาศัยจนถึง 19.00 น."
+        },
+        {
+          "heading": "หมายเหตุสำหรับผู้เข้าร่วม",
+          "text": "นี่เป็นกิจกรรมฟรีที่สามารถเข้าร่วมได้โดยไม่จำเป็นต้องชมงานนิทรรศการ โปรดเตรียมรองเท้าที่เหมาะสมสำหรับถนนในฤดูหนาวและเสื้อผ้าที่อบอุ่น สำหรับการเปลี่ยนแปลงเส้นทางเนื่องจากไม่สามารถชมพระอาทิตย์ตก หรือการยกเลิกเนื่องจากสภาพอากาศไม่ดี โปรดตรวจสอบประกาศของพิพิธภัณฑ์"
+        }
+      ],
+      "sources": [
+        "ศูนย์ศิลปะโทวาดะ - ข้อมูลการท่องเที่ยวอย่างเป็นทางการ",
+        "ที่มา: โทวาโคมิว (ทัวร์เดินชมเมือง)"
+      ]
+    }
+  }
+}

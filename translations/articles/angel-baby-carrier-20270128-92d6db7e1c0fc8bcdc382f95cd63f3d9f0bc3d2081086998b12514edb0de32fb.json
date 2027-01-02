@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "angel-baby-carrier-20270128",
+    "category": "子育て",
+    "title": "いつもの抱っこひもでおんぶの仕方を学ぶ　1月28日にスタジオエンゼルで",
+    "summary": "十和田めぐみ保育園の育児講座で、おんぶの仕方を学びます。普段使っている抱っこひもやおんぶひもを持参できます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "hours": "10:00～11:00",
+    "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+    "address": "青森県十和田市西三番町22-8",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "電話で要予約。当日も空きがあれば参加できます。",
+    "sections": [
+      {
+        "heading": "ひもを持っていない場合は貸し出しも",
+        "text": "手元に抱っこひもやおんぶひもがない場合も貸し出しがあります。参加を希望する方は電話予約の際に、借りたい道具を伝えておきましょう。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "問い合わせ先はスタジオエンゼル（0176-25-0441）です。センターでは離乳食や昼食を持ち込んで食べることもできます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Learn how to carry your baby on your back using your usual baby carrier. January 28th, Studio Angel.",
+      "summary": "Learn how to carry your baby on your back at the Towada Megumi Nursery School parenting class. You can bring your usual baby carrier or sling.",
+      "hours": "10:00-11:00",
+      "venue": "Childcare Support Center Angel (Studio Angel)",
+      "address": "22-8 Nishisanbancho, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Reservations required by phone. Walk-ins are welcome if there are openings.",
+      "sections": [
+        {
+          "heading": "Rent-a-sling available if you don't have one.",
+          "text": "Rent-a-sling or baby carrier is available if you don't have one. Please mention the equipment you wish to borrow when making your phone reservation."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "For inquiries, please contact Studio Angel (0176-25-0441). You can bring your own baby food and lunch to eat at the center."
+        }
+      ],
+      "sources": [
+        "Towada Megumi Nursery School/Angel Newsletter January Issue (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "평소 사용하는 아기띠로 아기를 업는 방법 배우기: 1월 28일 스튜디오 엔젤",
+      "summary": "도와다 메구미 보육원의 육아 강좌에서, 온부의 방법을 배웁니다. 평상시 사용하고 있는 안아 끈이나 온부 끈을 지참할 수 있습니다.",
+      "hours": "10:00～11:00",
+      "venue": "육아 지원 센터 엔젤(스튜디오 엔젤)",
+      "address": "아오모리현 도와다시 니시산반초 22-8",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "전화로 예약 필요. 당일도 비어 있으면 참가할 수 있습니다.",
+      "sections": [
+        {
+          "heading": "끈이 없으면 대여도",
+          "text": "수중에 안아 끈이나 끈 끈이 없는 경우도 대출이 있습니다. 참가를 희망하는 분은 전화 예약시에, 빌리고 싶은 도구를 전해 둡시다."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "문의처는 스튜디오 엔젤(0176-25-0441)입니다. 센터에서는 이유식이나 점심을 반입하여 먹을 수도 있습니다."
+        }
+      ],
+      "sources": [
+        "도와다 메구미 보육원·엔젤 소식 1월호(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "学习如何使用您常用的婴儿背带背宝宝。1月28日，天使工作室。",
+      "summary": "在十和田惠育婴学校的育儿课上学习如何背着宝宝。您可以携带您常用的婴儿背带或背巾。",
+      "hours": "10:00-11:00",
+      "venue": "天使儿童保育支援中心（天使工作室）",
+      "address": "青森县十和田市西三番町22-8",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "需电话预约。如有空位，欢迎直接前往。",
+      "sections": [
+        {
+          "heading": "如果您没有婴儿背带，可以租用。",
+          "text": "如果您没有婴儿背带或背巾，可以租用。请在电话预约时说明您需要租用的设备。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "如有任何疑问，请联系 Studio Angel（0176-25-0441）。您可以自带婴儿食品和午餐在中心用餐。"
+        }
+      ],
+      "sources": [
+        "十和田惠幼儿园/Angel通讯一月刊（市政府出版的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "學習如何使用您常用的嬰兒背帶背寶寶。 1月28日，天使工作室。",
+      "summary": "在十和田惠育嬰學校的育兒課上學習如何背著寶寶。您可以攜帶您常用的嬰兒背帶或背巾。",
+      "hours": "10:00-11:00",
+      "venue": "天使兒童照顧支援中心（天使工作室）",
+      "address": "青森縣十和田市西三番町22-8",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "需電話預約。如有空位，歡迎直接前往。",
+      "sections": [
+        {
+          "heading": "如果您沒有嬰兒背帶，可以租用。",
+          "text": "如果您沒有嬰兒背帶或背巾，可以租用。請在電話預約時說明您需要租用的設備。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "如有任何疑問，請聯絡 Studio Angel（0176-25-0441）。您可以自備嬰兒食品和午餐在中心用餐。"
+        }
+      ],
+      "sources": [
+        "十和田惠幼兒園/Angel通訊一月號（市政府出版的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "เรียนรู้วิธีอุ้มลูกน้อยไว้ด้านหลังโดยใช้เป้อุ้มเด็กที่คุณใช้เป็นประจำ วันที่ 28 มกราคม สตูดิโอแองเจิล",
+      "summary": "เรียนรู้วิธีอุ้มลูกน้อยไว้ด้านหลังในชั้นเรียนการเลี้ยงดูบุตรที่โรงเรียนอนุบาลโทวาดะ เมงุมิ คุณสามารถนำเป้อุ้มเด็กหรือผ้าอุ้มเด็กที่คุณใช้เป็นประจำมาได้",
+      "hours": "10:00-11:00 น.",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กแองเจิล (สตูดิโอแองเจิล)",
+      "address": "22-8 นิชิซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "ต้องจองล่วงหน้าทางโทรศัพท์ หากยังมีที่ว่างก็สามารถเข้าร่วมได้โดยไม่ต้องจองล่วงหน้า",
+      "sections": [
+        {
+          "heading": "มีบริการให้เช่าผ้าอุ้มเด็ก หากคุณไม่มี",
+          "text": "มีบริการให้เช่าผ้าอุ้มเด็กหรือเป้อุ้มเด็ก หากคุณไม่มี กรุณาแจ้งอุปกรณ์ที่คุณต้องการยืมเมื่อทำการจองทางโทรศัพท์"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "สำหรับสอบถามข้อมูลเพิ่มเติม กรุณาติดต่อ Studio Angel (0176-25-0441) ท่านสามารถนำอาหารเด็กและอาหารกลางวันมารับประทานที่ศูนย์ได้"
+        }
+      ],
+      "sources": [
+        "โรงเรียนอนุบาลโทวาดะ เมงุมิ/จดหมายข่าว Angel ฉบับเดือนมกราคม (ไฟล์ PDF ที่เผยแพร่โดยเทศบาลเมือง)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

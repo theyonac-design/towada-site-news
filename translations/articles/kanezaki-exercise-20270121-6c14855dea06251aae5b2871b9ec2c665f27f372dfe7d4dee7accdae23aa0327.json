@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "kanezaki-exercise-20270121",
+    "category": "子育て",
+    "title": "親子で一緒に体を動かす「親子ビクス」　1月21日に白菊かねざき保育園で",
+    "summary": "健康運動指導士を迎え、親子で触れ合いながら運動を楽しむ時間です。木曜日の午前に7組が参加できます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "hours": "10:30～12:00",
+    "venue": "白菊かねざき保育園 地域子育て支援センター",
+    "address": "青森県十和田市西二十二番町28-15",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要予約、7組。",
+    "sections": [
+      {
+        "heading": "会場は保育園のホール",
+        "text": "木曜の活動は園のホールで行います。午前の開放は9時30分からですが、親子ビクスは10時30分開始です。対象年齢や運動時の持ち物は申し込み時に確認してください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "白菊かねざき保育園の電話予約は9時～15時30分。園の1月号にある二次元コードからLINEでも予約・キャンセルができます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "\"Parent-Child Aerobics\" - a group exercise session for parents and children on January 21st at Shiragiku Kanezaki Nursery School.",
+      "summary": "A time for parents and children to enjoy exercise together, led by a certified health and fitness instructor. 7 pairs can participate on Thursday mornings.",
+      "hours": "10:30 AM - 12:00 PM",
+      "venue": "Shiragiku Kanezaki Nursery School Community Childcare Support Center",
+      "address": "28-15 Nishi-Nijuunibancho, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Reservation required, 7 pairs.",
+      "sections": [
+        {
+          "heading": "Venue: Nursery School Hall",
+          "text": "Thursday activities will be held in the school hall. The hall is open from 9:30 AM, but Parent-Child Aerobics starts at 10:30 AM. Please confirm the target age and necessary items for exercise when registering."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "Telephone reservations for Shiragiku Kanezaki Nursery School are accepted from 9:00 AM to 3:30 PM. Reservations and cancellations can also be made via LINE using the QR code in the nursery school's January issue."
+        }
+      ],
+      "sources": [
+        "Shiragiku Kanezaki Nursery School/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "부모와 자식으로 함께 몸을 움직이는 “부모와 자식 빅스” 1월 21일에 시라기쿠 가네자키 보육원에서",
+      "summary": "건강 운동 지도사를 맞이해, 부모와 자식으로 만지면서 운동을 즐기는 시간입니다. 목요일 오전에 7조가 참가할 수 있습니다.",
+      "hours": "10:30～12:00",
+      "venue": "시라 키쿠 카네자키 보육원 지역 육아 지원 센터",
+      "address": "아오모리현 도와다시 니시이쥬니반초 28-15",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "예약 필요, 7 세트.",
+      "sections": [
+        {
+          "heading": "회장은 보육원의 홀",
+          "text": "목요일의 활동은 원의 홀에서 실시합니다. 오전의 개방은 9시 30분부터입니다만, 부모와 자식 빅스는 10시 30분 개시입니다. 대상 연령이나 운동시의 소지품은 신청시에 확인해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "시라기쿠 가네자키 보육원의 전화 예약은 9시~15시 30분. 원의 1월호에 있는 2차원 코드로부터 LINE에서도 예약·캔슬을 할 수 있습니다."
+        }
+      ],
+      "sources": [
+        "시라기쿠 가네자키 보육원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "“亲子有氧操”——1月21日在白菊金崎幼儿园举办的亲子团体健身课程。",
+      "summary": "由认证的健康健身教练带领，亲子共练，每周四上午，限7对亲子参加。",
+      "hours": "上午 10:30 - 下午 12:00",
+      "venue": "白菊金崎幼儿园社区儿童保育支援中心",
+      "address": "青森县十和田市西二十二番町28-15",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "需预约，限7对。",
+      "sections": [
+        {
+          "heading": "地点：幼儿园礼堂",
+          "text": "周四活动将在幼儿园礼堂举行。礼堂上午 9:30 开放，但亲子健身操于上午 10:30 开始。报名时请确认目标年龄和运动所需物品。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "白菊金崎幼儿园电话预约时间为上午9:00至下午3:30。您也可以通过LINE使用幼儿园一月刊中的二维码进行预约和取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎幼儿园/儿童保育支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "「親子有氧操」－1月21日在白菊金崎幼兒園舉辦的親子團體健身課程。",
+      "summary": "由認證的健康健身教練帶領，親子共練，每週四上午，限7對親子參加。",
+      "hours": "上午 10:30 - 下午 12:00",
+      "venue": "白菊金崎幼兒園社區兒童照護支援中心",
+      "address": "青森縣十和田市西二十二番町28-15",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "需預約，限7對。",
+      "sections": [
+        {
+          "heading": "地點：幼兒園禮堂",
+          "text": "週四活動將在幼兒園禮堂舉行。禮堂上午 9:30 開放，但親子健身操於上午 10:30 開始。報名時請確認目標年齡及運動所需物品。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "白菊金崎幼兒園電話預約時間為上午9:00至下午3:30。您也可以透過LINE使用幼兒園一月號中的二維碼進行預約和取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎幼兒園/兒童保育支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "\"แอโรบิกผู้ปกครองและเด็ก\" - กิจกรรมออกกำลังกายแบบกลุ่มสำหรับผู้ปกครองและเด็ก ในวันที่ 21 มกราคม ณ โรงเรียนอนุบาลชิรากิคุ คาเนซากิ",
+      "summary": "ช่วงเวลาสำหรับผู้ปกครองและเด็กที่จะได้ออกกำลังกายร่วมกัน นำโดยผู้ฝึกสอนด้านสุขภาพและการออกกำลังกายที่ได้รับการรับรอง จำกัด 7 คู่เข้าร่วมได้ในเช้าวันพฤหัสบดี",
+      "hours": "10:30 - 12:00 น.",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กชุมชน โรงเรียนอนุบาลชิรากิคุ คาเนซากิ",
+      "address": "28-15 นิชิ-นิจูนิบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "ต้องจองล่วงหน้า 7 คู่",
+      "sections": [
+        {
+          "heading": "สถานที่: หอประชุมโรงเรียนอนุบาล",
+          "text": "กิจกรรมวันพฤหัสบดีจะจัดขึ้นที่หอประชุมโรงเรียน หอประชุมเปิดตั้งแต่ 9:30 น. แต่แอโรบิกสำหรับผู้ปกครองและเด็กเริ่มเวลา 10:30 น. โปรดยืนยันช่วงอายุเป้าหมายและอุปกรณ์ที่จำเป็นสำหรับการออกกำลังกายเมื่อลงทะเบียน"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "รับจองทางโทรศัพท์สำหรับโรงเรียนอนุบาลชิรากิคุ คาเนซากิ ตั้งแต่เวลา 9:00 น. ถึง 15:30 น. สามารถจองและยกเลิกผ่าน LINE โดยใช้คิวอาร์โค้ดในนิตยสารฉบับเดือนมกราคมของโรงเรียนอนุบาลได้เช่นกัน"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของโรงเรียนอนุบาลชิรากิคุ คาเนซากิ/ศูนย์สนับสนุนการดูแลเด็ก (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

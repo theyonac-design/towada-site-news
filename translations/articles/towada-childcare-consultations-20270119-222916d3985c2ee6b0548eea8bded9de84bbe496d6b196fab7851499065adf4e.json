@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "towada-childcare-consultations-20270119",
+    "category": "子育て",
+    "title": "十和田市の子育て相談は1月19～21日　離乳食講座は初日のみ",
+    "summary": "乳幼児の保護者を対象に、十和田市保健センターで3日間、午前に相談を受け付けます。希望する日の3日前までに予約が必要です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-19",
+    "end": "2027-01-21",
+    "hours": "各日9:30～11:00",
+    "venue": "十和田市保健センター",
+    "address": "青森県十和田市西十三番町4-37",
+    "fee": "無料",
+    "booking": "各回3日前までに要予約。すこやかこども家庭センターにお問い合わせください。",
+    "sections": [
+      {
+        "heading": "離乳食について学びたい方は19日に",
+        "text": "1月19日（火）は離乳食講座です。20日（水）と21日（木）も子育て相談を行いますが、離乳食講座が案内されているのは初日のみです。"
+      },
+      {
+        "heading": "予約は希望日ごとに",
+        "text": "窓口は市すこやかこども家庭センター（0176-51-6792）です。初日と2日目は3日前が週末に当たるため、電話で手続きを確認する方は平日のうちにご連絡ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市すこやかこども家庭センター「広報とわだ」2027年1月号・23ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+      },
+      {
+        "name": "十和田市・保健センター所在地（健康増進課の案内）",
+        "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Towada City Childcare Consultation: January 19th-21st. Baby Food Class: First day only.",
+      "summary": "Consultations for parents of infants and toddlers will be held at the Towada City Health Center for three days, in the mornings. Reservations are required at least three days prior to your desired date.",
+      "hours": "9:30 AM - 11:00 AM each day",
+      "venue": "Towada City Health Center",
+      "address": "4-37 Nishi-Jusanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "Reservations required 3 days in advance for each session. Please contact the Sukoyaka Children and Family Center.",
+      "sections": [
+        {
+          "heading": "For those who want to learn about weaning, please attend on the 19th.",
+          "text": "January 19th (Tue) is the weaning class. Childcare consultations will also be held on the 20th (Wed) and 21st (Thu), but the weaning class is only advertised on the first day."
+        },
+        {
+          "heading": "Reservations must be made for each desired date.",
+          "text": "The contact point is the City Sukoyaka Children and Family Center (0176-51-6792). Since the 3 days prior to the first and second days fall on a weekend, please contact us on a weekday if you wish to confirm the procedure by phone."
+        }
+      ],
+      "sources": [
+        "Towada City Healthy Children and Family Center \"Towada Public Relations\" January 2027 Issue, Page 23",
+        "Towada City Health Center Location (Information from the Health Promotion Division)"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "도와다시의 육아 상담은 1월 19~21일 이유식 강좌는 첫날만",
+      "summary": "유아의 보호자를 대상으로, 도와다시 보건 센터에서 3일간, 오전에 상담을 접수합니다. 원하는 날 3일 전까지 예약이 필요합니다.",
+      "hours": "각일 9:30~11:00",
+      "venue": "도와다시 보건 센터",
+      "address": "아오모리현 도와다시 니시토산반초 4-37",
+      "fee": "무료",
+      "booking": "각 회 3 일 전까지 예약 필요. 조금 어린 아이 가정 센터에 문의하십시오.",
+      "sections": [
+        {
+          "heading": "이유식에 대해 배우고 싶은 분은 19 일에",
+          "text": "1월 19일(화)는 이유식 강좌입니다. 20일(수)와 21일(목)도 육아 상담을 실시합니다만, 이유식 강좌가 안내되고 있는 것은 첫날만입니다."
+        },
+        {
+          "heading": "예약은 희망일마다",
+          "text": "창구는 시 스코야카 어린이 가정 센터(0176-51-6792)입니다. 첫날과 2일째는 3일전이 주말에 해당하므로, 전화로 수속을 확인하는 분은 평일에 연락해 주십시오."
+        }
+      ],
+      "sources": [
+        "도와다시 스코야카 어린이 가정 센터 「홍보와 와다」2027년 1월호・23페이지",
+        "도와다시·보건 센터 소재지(건강 증진과의 안내)"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "十和田市育儿咨询：1月19日至21日。婴儿辅食课程：仅限第一天。",
+      "summary": "十和田市保健中心将为婴幼儿家长提供为期三天的咨询服务，时间为上午。请至少提前三天预约。",
+      "hours": "每日上午 9:30 - 11:00",
+      "venue": "十和田市保健中心",
+      "address": "青森县十和田市西十三番町4-37",
+      "fee": "免费",
+      "booking": "每节课需提前 3 天预约。请联系 Sukoyaka 儿童及家庭中心。",
+      "sections": [
+        {
+          "heading": "想要了解断奶知识的家长请参加 1 月 19 日的课程。",
+          "text": "1 月 19 日（星期二）为断奶课程。育儿咨询将于 1 月 20 日（星期三）和 21 日（星期四）举行，但断奶课程仅在第一天公布。"
+        },
+        {
+          "heading": "每次参加均需预约。",
+          "text": "联系电话：Sukoyaka 市儿童及家庭中心 (0176-51-6792)。由于课程开始前 3 天和第二天均为周末，如需电话确认，请在工作日联系我们。"
+        }
+      ],
+      "sources": [
+        "十和田市健康儿童及家庭中心《十和田市公共关系》2027年1月刊，第23页",
+        "十和田市保健中心地址（健康促进科提供的信息）"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "十和田市育兒諮詢：1月19日至21日。嬰兒輔食課程：限第一天。",
+      "summary": "十和田市保健中心將為嬰幼兒家長提供為期三天的諮詢服務，時間為上午。請至少提前三天預約。",
+      "hours": "每日上午 9:30 - 11:00",
+      "venue": "十和田市保健中心",
+      "address": "青森縣十和田市西十三番町4-37",
+      "fee": "免費",
+      "booking": "每堂課需提前 3 天預約。請聯絡 Sukoyaka 兒童及家庭中心。",
+      "sections": [
+        {
+          "heading": "想要了解斷奶知識的家長請參加 1 月 19 日的課程。",
+          "text": "1 月 19 日（星期二）為斷奶課程。育兒諮詢將於 1 月 20 日（星期三）和 21 日（星期四）舉行，但斷奶課程僅在第一天公佈。"
+        },
+        {
+          "heading": "每次參加均需預約。",
+          "text": "聯絡電話：Sukoyaka 市兒童及家庭中心 (0176-51-6792)。由於課程開始前 3 天和第二天均為週末，如需電話確認，請在工作日與我們聯繫。"
+        }
+      ],
+      "sources": [
+        "十和田市健康兒童及家庭中心《十和田市公共關係》2027年1月刊，第23頁",
+        "十和田市健康中心地址（健康促進科提供的資訊）"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "การให้คำปรึกษาเกี่ยวกับการดูแลเด็กในเมืองโทวาดา: 19-21 มกราคม คลาสเรียนอาหารเด็ก: เฉพาะวันแรกเท่านั้น",
+      "summary": "การให้คำปรึกษาสำหรับผู้ปกครองของทารกและเด็กเล็กจะจัดขึ้นที่ศูนย์สุขภาพเมืองโทวาดาเป็นเวลาสามวัน ในช่วงเช้า ต้องจองล่วงหน้าอย่างน้อยสามวันก่อนวันที่ต้องการ",
+      "hours": "เวลา 9:30 - 11:00 น. ทุกวัน",
+      "venue": "ศูนย์สุขภาพเมืองโทวาดะ",
+      "address": "4-37 นิชิ-จูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "ต้องจองล่วงหน้า 3 วัน สำหรับแต่ละรอบ กรุณาติดต่อศูนย์เด็กและครอบครัวสุโกยากะ",
+      "sections": [
+        {
+          "heading": "สำหรับผู้ที่ต้องการเรียนรู้เกี่ยวกับการหย่านม กรุณาเข้าร่วมในวันที่ 19",
+          "text": "วันที่ 19 มกราคม (อังคาร) คือวันเรียนเรื่องการหย่านม นอกจากนี้ยังมีการให้คำปรึกษาเกี่ยวกับการดูแลเด็กในวันที่ 20 (พุธ) และ 21 (พฤหัสบดี) แต่จะมีการประชาสัมพันธ์การเรียนเรื่องการหย่านมเฉพาะวันแรกเท่านั้น"
+        },
+        {
+          "heading": "ต้องทำการจองล่วงหน้าสำหรับแต่ละวันที่ต้องการ",
+          "text": "จุดติดต่อคือศูนย์เด็กและครอบครัวสุโกยากะ (0176-51-6792) เนื่องจาก 3 วันก่อนวันแรกและวันที่สองตรงกับวันหยุดสุดสัปดาห์ กรุณาติดต่อเราในวันธรรมดาหากต้องการยืนยันขั้นตอนทางโทรศัพท์"
+        }
+      ],
+      "sources": [
+        "ศูนย์สุขภาพเด็กและครอบครัวเมืองโทวาดะ \"ฝ่ายประชาสัมพันธ์เมืองโทวาดะ\" ฉบับเดือนมกราคม 2027 หน้า 23",
+        "ที่ตั้งศูนย์สุขภาพเมืองโทวาดะ (ข้อมูลจากกองส่งเสริมสุขภาพ)"
+      ]
+    }
+  }
+}

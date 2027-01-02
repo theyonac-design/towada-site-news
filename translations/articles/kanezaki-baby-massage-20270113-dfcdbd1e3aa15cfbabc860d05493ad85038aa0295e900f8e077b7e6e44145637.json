@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "kanezaki-baby-massage-20270113",
+    "category": "子育て",
+    "title": "助産師とベビーマッサージ　白菊かねざき保育園で1月13日に親子7組",
+    "summary": "親子で触れ合う時間を持てるベビーマッサージの会です。参加する方はバスタオルを持参してください。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "hours": "10:00～12:00",
+    "venue": "白菊かねざき保育園 地域子育て支援センター",
+    "address": "青森県十和田市西二十二番町28-15",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要予約、7組。",
+    "sections": [
+      {
+        "heading": "オイルを使うプログラム",
+        "text": "講師は助産師で、当日はアロマオイルを使います。対象となる月齢やオイルの種類など、参加にあたって確認したいことがあれば予約時に園へお尋ねください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "白菊かねざき保育園の電話予約は9時～15時30分。園の1月号にある二次元コードからLINEでも予約・キャンセルができます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Midwife and Baby Massage: 7 parent-child pairs at Shiragiku Kanezaki Nursery School on January 13th",
+      "summary": "A baby massage session where parents and children can spend time together. Please bring a bath towel if you are participating.",
+      "hours": "10:00-12:00",
+      "venue": "Shiragiku Kanezaki Nursery School Community Childcare Support Center",
+      "address": "28-15 Nishi-Nijuunibancho, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Reservation required, 7 pairs.",
+      "sections": [
+        {
+          "heading": "Program using essential oils",
+          "text": "The instructor is a midwife, and aromatherapy oils will be used on the day. Please inquire with the nursery when making your reservation if you have any questions regarding the target age range, types of oils, etc."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "Telephone reservations for Shiragiku Kanezaki Nursery School are accepted from 9:00 AM to 3:30 PM. Reservations and cancellations can also be made via LINE using the QR code in the nursery school's January issue."
+        }
+      ],
+      "sources": [
+        "Shiragiku Kanezaki Nursery School/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "조산사와 아기 마사지 시라기쿠 가네자키 보육원에서 1월 13일에 부모와 자식 7조",
+      "summary": "부모와 자식으로 만나는 시간을 가질 수 있는 아기 마사지의 모임입니다. 참가하는 분은 목욕 타월을 지참하십시오.",
+      "hours": "10:00～12:00",
+      "venue": "시라 키쿠 카네자키 보육원 지역 육아 지원 센터",
+      "address": "아오모리현 도와다시 니시이쥬니반초 28-15",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "예약 필요, 7 세트.",
+      "sections": [
+        {
+          "heading": "오일을 사용하는 프로그램",
+          "text": "강사는 조산사로, 당일은 아로마 오일을 사용합니다. 대상이 되는 월령이나 오일의 종류 등, 참가에 있어서 확인하고 싶은 것이 있으면 예약시에 원에 질문해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "시라기쿠 가네자키 보육원의 전화 예약은 9시~15시 30분. 원의 1월호에 있는 2차원 코드로부터 LINE에서도 예약·캔슬을 할 수 있습니다."
+        }
+      ],
+      "sources": [
+        "시라기쿠 가네자키 보육원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "助产士与婴儿按摩：1月13日在白菊金崎幼儿园举办，限7对亲子。",
+      "summary": "亲子共度美好时光的婴儿按摩课程。参加者请自备浴巾。",
+      "hours": "10:00-12:00",
+      "venue": "白菊金崎幼儿园社区儿童保育支援中心",
+      "address": "青森县十和田市西二十二番町28-15",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "需预约，限7对。",
+      "sections": [
+        {
+          "heading": "精油疗法课程",
+          "text": "授课老师为助产士，课程当天将使用芳香精油。如有任何关于适用年龄段、精油种类等问题，请在预约时咨询幼儿园。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "白菊金崎幼儿园电话预约时间为上午9:00至下午3:30。您也可以通过LINE使用幼儿园一月刊中的二维码进行预约和取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎幼儿园/儿童保育支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "助產士與嬰兒按摩：1月13日在白菊金崎幼兒園舉辦，限7對親子。",
+      "summary": "親子共度美好時光的嬰兒按摩課程。參加者請自備浴巾。",
+      "hours": "10:00-12:00",
+      "venue": "白菊金崎幼兒園社區兒童照護支援中心",
+      "address": "青森縣十和田市西二十二番町28-15",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "需預約，限7對。",
+      "sections": [
+        {
+          "heading": "精油療法課程",
+          "text": "授課老師為助產士，課程當天將使用芳香精油。如有任何關於適用年齡層、精油種類等問題，請在預約時諮詢幼兒園。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "白菊金崎幼兒園電話預約時間為上午9:00至下午3:30。您也可以透過LINE使用幼兒園一月號中的二維碼進行預約和取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎幼兒園/兒童保育支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "การนวดทารกและผดุงครรภ์: 7 คู่ผู้ปกครองและเด็ก ที่โรงเรียนอนุบาลชิรากิคุ คาเนซากิ ในวันที่ 13 มกราคม",
+      "summary": "เซสชั่นการนวดทารกที่ผู้ปกครองและเด็กสามารถใช้เวลาร่วมกัน โปรดนำผ้าขนหนูมาด้วยหากท่านเข้าร่วม",
+      "hours": "10:00-12:00",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กชุมชน โรงเรียนอนุบาลชิรากิคุ คาเนซากิ",
+      "address": "28-15 นิชิ-นิจูนิบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "ต้องจองล่วงหน้า 7 คู่",
+      "sections": [
+        {
+          "heading": "โปรแกรมโดยใช้น้ำมันหอมระเหย",
+          "text": "ผู้สอนเป็นผดุงครรภ์ และจะใช้น้ำมันหอมระเหยในวันนั้น โปรดสอบถามกับโรงเรียนอนุบาลเมื่อทำการจองหากท่านมีคำถามใด ๆ เกี่ยวกับช่วงอายุเป้าหมาย ประเภทของน้ำมัน ฯลฯ"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "รับจองทางโทรศัพท์สำหรับโรงเรียนอนุบาลชิรากิคุ คาเนซากิ ตั้งแต่เวลา 9:00 น. ถึง 15:30 น. สามารถจองและยกเลิกผ่าน LINE โดยใช้คิวอาร์โค้ดในนิตยสารฉบับเดือนมกราคมของโรงเรียนอนุบาลได้เช่นกัน"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของโรงเรียนอนุบาลชิรากิคุ คาเนซากิ/ศูนย์สนับสนุนการดูแลเด็ก (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

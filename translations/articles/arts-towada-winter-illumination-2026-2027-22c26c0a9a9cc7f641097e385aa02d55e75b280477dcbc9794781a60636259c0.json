@@ -1,0 +1,168 @@
+{
+  "source": {
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "slug": "arts-towada-winter-illumination-2026-2027",
+    "category": "イルミネーション",
+    "title": "アーツ・トワダ ウインターイルミネーション　2月21日までアート広場を彩る",
+    "summary": "十和田市現代美術館のアート広場が青い光に包まれる冬の風物詩。通常は21時まで、1月5日までは23時まで観覧できます。",
+    "start": "2026-12-18",
+    "end": "2027-02-21",
+    "hours": "16:30～21:00（1月5日までは23:00まで）",
+    "venue": "十和田市現代美術館 アート広場",
+    "address": "青森県十和田市西三番町3",
+    "fee": "入場無料",
+    "booking": "事前予約不要",
+    "sections": [
+      {
+        "heading": "夜のアート広場を散策",
+        "text": "広場に設けた青色LEDの照明が屋外アート作品を照らします。年明け1月5日までは点灯時間が延長されます。"
+      },
+      {
+        "heading": "アクセスと観覧時のお願い",
+        "text": "周辺の市中央駐車場や西二番町駐車場は有料です。照明には触れず、周囲の道路に駐車しないようにしてください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市観光課・公式開催案内",
+        "url": "https://www.city.towada.lg.jp/kanko/event/arts-towada-winter-illumination.html"
+      },
+      {
+        "name": "十和田市現代美術館・イルミネーションの案内",
+        "url": "https://towadaartcenter.com/news/85851/"
+      },
+      {
+        "name": "とわこみゅ「アーツ・トワダ ウインターイルミネーション」",
+        "url": "https://towakomyu.com/events/arts-towada-winter-illumination/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Illumination",
+      "title": "Arts Towada Winter Illumination: Decorating the Art Plaza until February 21",
+      "summary": "The art plaza at Towada Art Center is bathed in blue light, a winter tradition. Normally open until 9 PM, but until 11 PM until January 5th.",
+      "hours": "16:30-21:00 (until 23:00 until January 5th)",
+      "venue": "Towada Art Center Art Plaza",
+      "address": "3 Nishisanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free Admission",
+      "booking": "No advance reservation required",
+      "sections": [
+        {
+          "heading": "Stroll through the art plaza at night",
+          "text": "Blue LED lighting installed in the plaza illuminates the outdoor art installations. Lighting hours are extended until January 5th."
+        },
+        {
+          "heading": "Access and requests for visitors",
+          "text": "The nearby City Central Parking Lot and Nishi-Nibanchō Parking Lot are paid parking lots. Please do not touch the lights or park on the surrounding roads."
+        }
+      ],
+      "sources": [
+        "Towada City Tourism Division - Official Event Information",
+        "Towada Art Center - Illumination Information",
+        "Towakomyu \"Arts Towada Winter Illumination\""
+      ]
+    },
+    "ko": {
+      "category": "일루미네이션",
+      "title": "아트 트와다 윈터 일루미네이션 2월 21일까지 아트 광장을 물들인다",
+      "summary": "도와다시 현대 미술관의 아트 광장이 푸른 빛에 둘러싸인 겨울의 풍물시. 보통 21시까지, 1월 5일까지는 23시까지 관람할 수 있습니다.",
+      "hours": "16:30~21:00(1월 5일까지는 23:00까지)",
+      "venue": "도와다시 현대 미술관 아트 광장",
+      "address": "아오모리현 도와다시 니시산반초 3",
+      "fee": "입장 무료",
+      "booking": "사전 예약 불필요",
+      "sections": [
+        {
+          "heading": "밤의 아트 광장을 산책",
+          "text": "광장에 설치한 청색 LED의 조명이 옥외 아트 작품을 비춥니다. 연초 1월 5일까지는 점등 시간이 연장됩니다."
+        },
+        {
+          "heading": "액세스 및 관람시의 부탁",
+          "text": "주변의 시 중앙 주차장이나 니시니반초 주차장은 유료입니다. 조명을 만지지 말고 주변 도로에 주차하지 마십시오."
+        }
+      ],
+      "sources": [
+        "도와다시 관광과·공식 개최 안내",
+        "도와다시 현대 미술관·일루미네이션의 안내",
+        "도와코뮤 「아츠 트와다 윈터 일루미네이션」"
+      ]
+    },
+    "zh-CN": {
+      "category": "灯光秀",
+      "title": "十和田美术馆冬季灯光秀：艺术广场装饰持续至2月21日",
+      "summary": "十和田美术馆艺术广场灯光秀蓝光点亮，冬日传统。通常开放至晚上9点，但1月5日前延长至晚上11点。",
+      "hours": "16:30-21:00（1月5日前延长至23:00）",
+      "venue": "十和田艺术中心艺术广场",
+      "address": "青森县十和田市西三番町3号",
+      "fee": "免费入场",
+      "booking": "无需预约",
+      "sections": [
+        {
+          "heading": "夜游艺术广场",
+          "text": "广场内安装的蓝色LED灯照亮了户外艺术装置。照明时间延长至1月5日。"
+        },
+        {
+          "heading": "参观须知及相关要求",
+          "text": "附近的市中心停车场和西二番町停车场均为收费停车场。请勿触摸灯光或在周围道路上停车。"
+        }
+      ],
+      "sources": [
+        "十和田市观光课 - 官方活动信息",
+        "十和田艺术中心 - 灯光秀信息",
+        "十和田冬季灯光秀"
+      ]
+    },
+    "zh-TW": {
+      "category": "燈光秀",
+      "title": "十和田美術館冬季燈光秀：藝術廣場裝飾持續至2月21日",
+      "summary": "十和田美術館藝術廣場燈光秀藍光點亮，冬日傳統。通常開放至晚上9點，但1月5日前延長至晚上11點。",
+      "hours": "16:30-21:00（1月5日前延長至23:00）",
+      "venue": "十和田藝術中心藝術廣場",
+      "address": "青森縣十和田市西三番町3號",
+      "fee": "免費入場",
+      "booking": "無需預約",
+      "sections": [
+        {
+          "heading": "夜遊藝術廣場",
+          "text": "廣場內安裝的藍色LED燈照亮了戶外藝術裝置。照明時間延長至1月5日。"
+        },
+        {
+          "heading": "參觀須知及相關要求",
+          "text": "附近的市中心停車場和西二番町停車場均為收費停車場。請勿觸摸燈光或在周圍道路上停車。"
+        }
+      ],
+      "sources": [
+        "十和田市觀光課 - 官方活動資訊",
+        "十和田藝術中心 - 燈光秀訊息",
+        "十和田冬季燈光秀"
+      ]
+    },
+    "th": {
+      "category": "การประดับไฟ",
+      "title": "การประดับไฟฤดูหนาวของศูนย์ศิลปะโทวาดะ: การตกแต่งลานศิลปะจนถึง 21 กุมภาพันธ์",
+      "summary": "ลานศิลปะที่ศูนย์ศิลปะโทวาดะอาบไปด้วยแสงสีฟ้า ซึ่งเป็นประเพณีในฤดูหนาว ปกติเปิดถึง 21:00 น. แต่จนถึงวันที่ 5 มกราคม จะเปิดถึง 23:00 น.",
+      "hours": "16:30-21:00 น. (ถึง 23:00 น. จนถึงวันที่ 5 มกราคม)",
+      "venue": "ลานศิลปะศูนย์ศิลปะโทวาดะ",
+      "address": "3 นิชิซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "เข้าชมฟรี",
+      "booking": "ไม่ต้องจองล่วงหน้า",
+      "sections": [
+        {
+          "heading": "เดินเล่นในลานศิลปะยามค่ำคืน",
+          "text": "ไฟ LED สีน้ำเงินที่ติดตั้งในลานจะส่องสว่างงานศิลปะกลางแจ้ง เวลาเปิดไฟขยายเวลาจนถึงวันที่ 5 มกราคม"
+        },
+        {
+          "heading": "การเข้าถึงและการขอความช่วยเหลือสำหรับผู้เข้าชม",
+          "text": "ที่จอดรถ City Central Parking Lot และ Nishi-Nibanchō Parking Lot ที่อยู่ใกล้เคียงเป็นที่จอดรถแบบเสียค่าบริการ โปรดอย่าแตะต้องไฟหรือจอดรถบนถนนโดยรอบ"
+        }
+      ],
+      "sources": [
+        "ฝ่ายการท่องเที่ยวเมืองโทวาดะ - ข้อมูลกิจกรรมอย่างเป็นทางการ",
+        "ศูนย์ศิลปะโทวาดะ - ข้อมูลการประดับไฟ",
+        "โทวาโคเมียว \"การประดับไฟฤดูหนาวของศิลปะโทวาดะ\""
+      ]
+    }
+  }
+}

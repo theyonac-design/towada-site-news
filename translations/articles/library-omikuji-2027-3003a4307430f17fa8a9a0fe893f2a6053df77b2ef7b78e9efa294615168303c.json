@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "library-omikuji-2027",
+    "category": "図書館",
+    "title": "十和田市民図書館で本を借りるとレシートにおみくじ　1月5日から15日まで",
+    "summary": "市民図書館の「としょかんおみくじ」は、期間中に本を借りた人が対象です。運勢は貸し出しの際に受け取るレシートに印字されます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-05",
+    "end": "2027-01-15",
+    "hours": "1月5日（火）～15日（金）の開館時。休館日・開館時間は図書館にご確認ください。",
+    "venue": "十和田市民図書館",
+    "address": "青森県十和田市西十三番町2-18",
+    "fee": "無料",
+    "booking": "本を借りた人が対象。企画への別途申し込みの案内はありません。",
+    "sections": [
+      {
+        "heading": "受け取ったレシートをチェック",
+        "text": "読みたい本を選んで貸し出し手続きをしてください。別の場所でくじを引く手順はなく、貸出レシートで新年の運勢が分かります。"
+      },
+      {
+        "heading": "同じ日に始まる「本の福袋」との違い",
+        "text": "本の福袋は一般用と児童用が各15袋ですが、おみくじは福袋を借りる人だけに限りません。普段どおりに本を借りる人も対象です。来館日の開館状況は市民図書館（0176-23-7808）へお問い合わせください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市民図書館「広報とわだ」2027年1月号・20ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+      },
+      {
+        "name": "十和田市・公共施設の所在地一覧",
+        "url": "https://www.city.towada.lg.jp/shisei/shisetsu/files/towada.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Library",
+      "title": "Fortune-telling slips on receipts when borrowing books at Towada City Library, January 5th to 15th",
+      "summary": "The City Library's \"Library Fortune-telling Slips\" are for those who borrow books during the period. Your fortune will be printed on the receipt you receive when borrowing books.",
+      "hours": "During library opening hours from January 5th (Tue) to 15th (Fri). Please check with the library for closing days and opening hours.",
+      "venue": "Towada City Library",
+      "address": "2-18 Nishi-Jusanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "For those who borrow books. There is no separate application process for this event.",
+      "sections": [
+        {
+          "heading": "Check your receipt",
+          "text": "Choose the book you want to read and complete the checkout procedure. There is no separate procedure for drawing a lottery ticket; your New Year's fortune will be revealed on your checkout receipt."
+        },
+        {
+          "heading": "Difference from the \"Book Lucky Bag\" starting on the same day",
+          "text": "There are 15 general-purpose and 15 children's book lucky bags, but the fortune-telling is not limited to those who borrow lucky bags. Those who borrow books as usual are also eligible. Please contact the City Library (0176-23-7808) for information on the library's opening hours on the day of your visit."
+        }
+      ],
+      "sources": [
+        "Towada City Library \"Towada Public Relations\" January 2027 issue, page 20",
+        "List of locations of public facilities in Towada City"
+      ]
+    },
+    "ko": {
+      "category": "도서관",
+      "title": "도와다 시민 도서관에서 책을 빌리면 영수증에 오미쿠지 1월 5일부터 15일까지",
+      "summary": "시민 도서관의 「토쇼칸 오미쿠지」는, 기간중에 책을 빌린 사람이 대상입니다. 운세는 대출 시 받는 영수증에 인쇄됩니다.",
+      "hours": "1월 5일(화)~15일(금)의 개관시. 휴관일・개관 시간은 도서관에 확인해 주십시오.",
+      "venue": "도와다 시민 도서관",
+      "address": "아오모리현 도와다시 니시토산반초 2-18",
+      "fee": "무료",
+      "booking": "책을 빌린 사람이 대상. 기획에 별도 신청의 안내는 없습니다.",
+      "sections": [
+        {
+          "heading": "받은 영수증 확인",
+          "text": "읽고 싶은 책을 선택하고 대출 수속을 해 주세요. 다른 장소에서 복권을 당기는 절차는 없으며, 대출 영수증에서 새해의 운세를 알 수 있습니다."
+        },
+        {
+          "heading": "같은 날에 시작되는 「책의 복주머니」와의 차이",
+          "text": "책의 복주머니는 일반용과 아동용이 각 15봉투입니다만, 오미쿠지는 복주머니를 빌리는 사람만에 한정되지 않습니다. 평소대로 책을 빌리는 사람도 대상입니다. 내관일의 개관 상황은 시민 도서관(0176-23-7808)에 문의해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다 시민 도서관 “홍보와 와다” 2027년 1월호·20페이지",
+        "도와다시·공공 시설의 소재지 일람"
+      ]
+    },
+    "zh-CN": {
+      "category": "图书馆",
+      "title": "十和田市图书馆借阅图书时，可在借阅收据上填写“占卜签”，活动时间：1月5日至15日",
+      "summary": "活动期间，十和田市图书馆将为借阅图书的读者提供“图书馆占卜签”。您的占卜结果将印在借阅收据上。",
+      "hours": "活动时间：1月5日（周二）至15日（周五）图书馆开放时间内。闭馆日期及开放时间请咨询图书馆。",
+      "venue": "十和田市图书馆",
+      "address": "青森县十和田市西十三番町2-18",
+      "fee": "免费",
+      "booking": "借阅图书者可参与。本次活动无需单独申请。",
+      "sections": [
+        {
+          "heading": "查看您的借阅小票",
+          "text": "选择您想阅读的图书并完成借阅手续。本次活动无需单独抽奖，您的新年运势将显示在您的借阅小票上。"
+        },
+        {
+          "heading": "与同日开始的“图书福袋”活动的区别",
+          "text": "本次活动提供15个普通图书福袋和15个儿童图书福袋，但占卜活动并非仅限借阅福袋者参与，普通借阅图书者也可参与。请于您到访当日致电十和田市图书馆（0176-23-7808）咨询图书馆开放时间。"
+        }
+      ],
+      "sources": [
+        "十和田市图书馆《十和田市公共关系》2027年1月刊，第20页",
+        "十和田市公共设施地址列表"
+      ]
+    },
+    "zh-TW": {
+      "category": "圖書館",
+      "title": "十和田市圖書館借閱圖書時，可在藉閱收據上填寫“占卜簽”，活動時間：1月5日至15日",
+      "summary": "活動期間，十和田市圖書館將為借閱圖書的讀者提供「圖書館占卜簽」。您的占卜結果將印在藉閱收據上。",
+      "hours": "活動時間：1月5日（週二）至15日（週五）圖書館開放時間內。閉館日期及開放時間請洽詢圖書館。",
+      "venue": "十和田市圖書館",
+      "address": "青森縣十和田市西十三番町2-18",
+      "fee": "免費",
+      "booking": "借閱圖書者可參訪。本次活動無需單獨申請。",
+      "sections": [
+        {
+          "heading": "查看您的借閱小票",
+          "text": "選擇您想閱讀的圖書並完成借閱手續。本次活動無需單獨抽獎，您的新年運勢將顯示在您的借閱小票上。"
+        },
+        {
+          "heading": "與同日開始的「書福袋」活動的區別",
+          "text": "本次活動提供15個普通圖書福袋和15個兒童圖書福袋，但占卜活動並非僅限借閱福袋者參與，普通借閱圖書者也可參與。請於您造訪當天致電十和田市圖書館（0176-23-7808）諮詢圖書館開放時間。"
+        }
+      ],
+      "sources": [
+        "十和田市圖書館《十和田市公共關係》2027年1月刊，第20頁",
+        "十和田市公共設施地址列表"
+      ]
+    },
+    "th": {
+      "category": "ห้องสมุด",
+      "title": "ใบทำนายดวงชะตาบนใบเสร็จรับเงินเมื่อยืมหนังสือที่ห้องสมุดเมืองโทวาดะ ระหว่างวันที่ 5-15 มกราคม",
+      "summary": "\"ใบทำนายดวงชะตาของห้องสมุด\" สำหรับผู้ที่ยืมหนังสือในช่วงเวลาดังกล่าว คำทำนายดวงชะตาของคุณจะพิมพ์อยู่บนใบเสร็จที่คุณได้รับเมื่อยืมหนังสือ",
+      "hours": "ในช่วงเวลาทำการของห้องสมุด ตั้งแต่วันที่ 5 มกราคม (อังคาร) ถึง 15 มกราคม (ศุกร์) โปรดตรวจสอบกับห้องสมุดสำหรับวันปิดทำการและเวลาเปิดทำการ",
+      "venue": "ห้องสมุดเมืองโทวาดะ",
+      "address": "2-18 นิชิ-จูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "สำหรับผู้ที่ยืมหนังสือ ไม่ต้องสมัครเข้าร่วมกิจกรรมนี้",
+      "sections": [
+        {
+          "heading": "ตรวจสอบใบเสร็จรับเงิน",
+          "text": "เลือกหนังสือที่ต้องการอ่านและดำเนินการยืมให้เสร็จสิ้น ไม่ต้องจับสลากเสี่ยงโชค คำทำนายดวงชะตาปีใหม่จะปรากฏในใบเสร็จรับเงิน"
+        },
+        {
+          "heading": "แตกต่างจาก \"ถุงหนังสือเสี่ยงโชค\" ที่เริ่มในวันเดียวกัน",
+          "text": "มีถุงหนังสือเสี่ยงโชคสำหรับบุคคลทั่วไป 15 ถุง และสำหรับเด็ก 15 ถุง แต่การทำนายดวงชะตาไม่ได้จำกัดเฉพาะผู้ที่ยืมถุงหนังสือเสี่ยงโชคเท่านั้น ผู้ที่ยืมหนังสือตามปกติก็มีสิทธิ์เช่นกัน กรุณาติดต่อห้องสมุดเมือง (0176-23-7808) เพื่อสอบถามข้อมูลเกี่ยวกับเวลาทำการของห้องสมุดในวันที่ท่านมาใช้บริการ"
+        }
+      ],
+      "sources": [
+        "หอสมุดเมืองโทวาดะ \"ฝ่ายประชาสัมพันธ์เมืองโทวาดะ\" ฉบับเดือนมกราคม 2027 หน้า 20",
+        "รายชื่อสถานที่ตั้งของสิ่งอำนวยความสะดวกสาธารณะในเมืองโทวาดะ"
+      ]
+    }
+  }
+}

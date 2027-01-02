@@ -1,0 +1,160 @@
+{
+  "source": {
+    "slug": "doronko-yoga-20270115",
+    "category": "子育て",
+    "title": "小さな森こども園のママヨガ　1月15日9時30分から",
+    "summary": "ヨガインストラクターと助産師を講師に迎えます。参加する方はヨガマットを持参してください。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "startTime": "09:30",
+    "hours": "09:30開始。終了時刻の記載なし",
+    "venue": "小さな森こども園 子育て支援センターどろんこ",
+    "address": "青森県十和田市西二十一番町6-14",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "空き状況と申込方法はセンターにご確認ください。",
+    "sections": [
+      {
+        "heading": "参加する日の準備",
+        "text": "午前9時30分から体を動かすため、ヨガマットを忘れずに持ってお越しください。翌週19日には初心者向けのピラティスも予定されています。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "会場は小さな森こども園の分室です。参加の相談はどろんこ（0176-23-4794）へ。積雪で駐車できる場所が狭くなるため、園では車を譲り合って止めるよう呼び掛けています。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "小さな森こども園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_chiisanamori.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Yoga for mothers at Chiisana Mori Children's Center, January 15 at 9:30",
+      "summary": "We will welcome a yoga instructor and a midwife as instructors. Participants should bring their own yoga mats.",
+      "hours": "Starts at 09:30. No end time specified.",
+      "venue": "Chiisana Mori Children's Center, Doronko Childcare Support Center",
+      "address": "6-14 Nishi-Nijuichibancho, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Please check with the center for availability and application procedures.",
+      "sections": [
+        {
+          "heading": "Preparation for the day of participation",
+          "text": "Please remember to bring your yoga mat as we will be exercising from 9:30 AM. A beginner-friendly Pilates class is also scheduled for the following week, the 19th."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "The venue is an annex of Chiisana Mori Children's Center. For participation inquiries, please contact Doronko (0176-23-4794). Due to snowfall, parking spaces will be limited, so the garden is asking for consideration from other drivers."
+        }
+      ],
+      "sources": [
+        "Chiisana Mori Children's Center/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "치이사나모리 어린이집의 마마 요가 1월 15일 9시 30분부터",
+      "summary": "요가 강사와 조산사를 강사로 맞이합니다. 참가하는 분은 요가 매트를 지참해 주세요.",
+      "hours": "09:30 시작. 종료 시간의 기재 없음",
+      "venue": "치이사나모리 어린이집 육아 지원 센터 도론코",
+      "address": "일본 아오모리현 도와다시 니시니주이치반초 6-14",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "빈 상황과 신청 방법은 센터에 확인해 주세요.",
+      "sections": [
+        {
+          "heading": "참가할 날 준비",
+          "text": "오전 9시 30분부터 몸을 움직이기 위해서, 요가 매트를 잊지 않고 가지고 와 주세요. 다음 주 19일에는 초보자용 필라테스도 예정되어 있습니다."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "회장은 치이사나모리 어린이집의 분실입니다. 참가의 상담은 도론코(0176-23-4794)에. 적설로 주차할 수 있는 장소가 좁아지기 때문에, 원에서는 차를 양보해 멈추도록 부르고 있습니다."
+        }
+      ],
+      "sources": [
+        "치이사나모리 어린이집·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "1月15日上午9:30，在千里森儿童花园举办母婴瑜伽活动。",
+      "summary": "我们将邀请一位瑜伽教练和一位助产士担任指导老师。参与者需自备瑜伽垫。",
+      "hours": "上午9:30开始，未指定结束时间。",
+      "venue": "千里森儿童花园，多龙子儿童保育支援中心",
+      "address": "青森县十和田市西二十一番町6-14",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "请与中心联系，了解场地情况和申请流程。",
+      "sections": [
+        {
+          "heading": "活动当日准备事项",
+          "text": "请记得携带瑜伽垫，我们将于上午9:30开始练习。下周（19日）还将开设适合初学者的普拉提课程。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "活动地点位于小森林儿童花园的附属区域。如需咨询参与事宜，请联系Doronko（0176-23-4794）。由于下雪，停车位有限，请其他驾驶员体谅。"
+        }
+      ],
+      "sources": [
+        "小森林儿童花园/儿童保育支援中心一月活动安排（市政府发布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "1月15日上午9:30，在千里森兒童花園舉辦母嬰瑜珈活動。",
+      "summary": "我們將邀請一位瑜珈教練和一位助產士擔任指導老師。參與者需自備瑜珈墊。",
+      "hours": "上午9:30開始，未指定結束時間。",
+      "venue": "千里森兒童花園，多龍子兒童保育支援中心",
+      "address": "青森縣十和田市西二十一番町6-14",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "請與中心聯繫，以了解場地狀況和申請流程。",
+      "sections": [
+        {
+          "heading": "活動當日準備事項",
+          "text": "請記得攜帶瑜珈墊，我們將於上午9:30開始練習。下週（19日）還將開設適合初學者的普拉提課程。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "活動地點位於小森林兒童花園的附屬區域。如需諮詢參與事宜，請聯絡Doronko（0176-23-4794）。由於下雪，停車位有限，請其他駕駛人體貼。"
+        }
+      ],
+      "sources": [
+        "小森林兒童花園/兒童保育支援中心一月活動安排（市政府發布的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "โยคะสำหรับคุณแม่และลูกน้อย ณ สวนเด็กชิซานะโมริ วันที่ 15 มกราคม เวลา 9:30 น.",
+      "summary": "เราจะต้อนรับครูสอนโยคะและพยาบาลผดุงครรภ์เป็นผู้สอน ผู้เข้าร่วมควรนำเสื่อโยคะมาเอง",
+      "hours": "เริ่มเวลา 9:30 น. ไม่มีกำหนดเวลาสิ้นสุด",
+      "venue": "สวนเด็กชิซานะโมริ ศูนย์สนับสนุนการดูแลเด็กโดรอนโก",
+      "address": "6-14 นิชิ-นิจูอิจิบังโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "โปรดตรวจสอบกับศูนย์เกี่ยวกับความพร้อมและขั้นตอนการสมัคร",
+      "sections": [
+        {
+          "heading": "การเตรียมตัวสำหรับวันเข้าร่วมกิจกรรม",
+          "text": "โปรดอย่าลืมนำเสื่อโยคะมาด้วย เนื่องจากเราจะเริ่มออกกำลังกายตั้งแต่เวลา 9:30 น. นอกจากนี้ ยังมีคลาสพิลาทิสสำหรับผู้เริ่มต้นในสัปดาห์ถัดไป วันที่ 19 ด้วย"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "สถานที่จัดงานเป็นส่วนต่อขยายของสวนเด็กชิซานะโมริ หากต้องการสอบถามข้อมูลการเข้าร่วม กรุณาติดต่อโดรอนโกะ (0176-23-4794) เนื่องจากมีหิมะตก ที่จอดรถจึงมีจำกัด ทางสวนจึงขอความร่วมมือจากผู้ขับขี่ท่านอื่นด้วย"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของสวนเด็ก/ศูนย์สนับสนุนการดูแลเด็กลิตเติลฟอเรสต์ (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

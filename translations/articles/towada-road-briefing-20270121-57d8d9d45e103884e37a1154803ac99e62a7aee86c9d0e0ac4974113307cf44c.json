@@ -1,0 +1,160 @@
+{
+  "source": {
+    "slug": "towada-road-briefing-20270121",
+    "category": "市民説明会",
+    "title": "稲生橋からレストランペリカン付近までの道路整備　1月21日に東コミュニティセンターで説明会",
+    "summary": "市道「下平2号線」の道路と交差点の整備に加え、線路跡地の活用も議題です。十和田市内に住む方が予約なしで参加できます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "startTime": "18:30",
+    "hours": "18:30開始。終了時刻の記載なし",
+    "venue": "東コミュニティセンター",
+    "address": "青森県十和田市大字三本木字里ノ沢1-240",
+    "fee": "無料",
+    "booking": "十和田市在住者が対象。直接会場へ。",
+    "sections": [
+      {
+        "heading": "道路と線路跡地について市が説明",
+        "text": "対象は稲生橋からレストランペリカン付近までです。道路だけでなく交差点の整備や、かつて線路が通っていた土地をどう使うかについて、市が住民向けに説明します。"
+      },
+      {
+        "heading": "会場は東コミュニティセンター",
+        "text": "1月21日（木）午後6時30分に始まります。会場は市役所ではなく三本木の東コミュニティセンターです。説明会については市都市整備課（0176-51-6731）へお問い合わせください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市都市整備課「広報とわだ」2027年1月号・17ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=9"
+      },
+      {
+        "name": "十和田市・東コミュニティセンターの場所",
+        "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Public Information Session",
+      "title": "Road Improvement from Inao Bridge to the vicinity of Restaurant Pelican: Information session at Higashi Community Center on January 21st.",
+      "summary": "In addition to the improvement of the road and intersections on City Road \"Shimohira No. 2,\" the utilization of the former railway line site will also be on the agenda. Residents of Towada City can participate without reservation.",
+      "hours": "Starts at 18:30. End time not specified.",
+      "venue": "Higashi Community Center",
+      "address": "1-240, Satonosawa, Sanbongi, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "For residents of Towada City. Go directly to the venue.",
+      "sections": [
+        {
+          "heading": "City will explain about the road and former railway line site.",
+          "text": "The target area is from Inao Bridge to the vicinity of Restaurant Pelican. The city will explain to residents not only about the road but also about the improvement of intersections and how to use the land where the railway line once ran."
+        },
+        {
+          "heading": "Venue: Higashi Community Center",
+          "text": "Starts at 6:30 PM on Thursday, January 21st. The venue is the Higashi Community Center in Sanbongi, not City Hall. For information about the briefing session, please contact the City Urban Development Division (0176-51-6731)."
+        }
+      ],
+      "sources": [
+        "Towada City Urban Development Division, \"Towada Public Relations\" January 2027 issue, page 17",
+        "Location of Towada City Higashi Community Center"
+      ]
+    },
+    "ko": {
+      "category": "시민 설명회",
+      "title": "이나쇼바시에서 레스토랑 펠리칸 부근까지의 도로 정비 1월 21일에 동쪽 커뮤니티 센터에서 설명회",
+      "summary": "시도 「시타다이라 2호선」의 도로와 교차로의 정비에 가세해 선로 철거지의 활용도 의제입니다. 도와다 시내에 사는 분이 예약 없이 참가할 수 있습니다.",
+      "hours": "18:30 시작. 종료 시간의 기재 없음",
+      "venue": "동쪽 커뮤니티 센터",
+      "address": "아오모리현 도와다시 오아자 미혼키자리 노자와 1-240",
+      "fee": "무료",
+      "booking": "도와다시 거주자가 대상. 직접 회장에.",
+      "sections": [
+        {
+          "heading": "도로와 선로 흔적에 대해서 시가 설명",
+          "text": "대상은 이나쇼바시에서 레스토랑 펠리칸 부근까지입니다. 도로뿐만 아니라 교차로의 정비나, 일단 선로가 지나고 있던 토지를 어떻게 사용하는지에 대해서, 시가 주민용으로 설명합니다."
+        },
+        {
+          "heading": "회장은 동쪽 커뮤니티 센터",
+          "text": "1월 21일(목) 오후 6시 30분에 시작됩니다. 회장은 시청이 아닌 미혼기의 동쪽 커뮤니티 센터입니다. 설명회에 대해서는 시 도시 정비과(0176-51-6731)에 문의해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다시 도시 정비과 “홍보와 와다” 2027년 1월호·17페이지",
+        "도와다시·히가시 커뮤니티 센터의 장소"
+      ]
+    },
+    "zh-CN": {
+      "category": "公众信息说明会",
+      "title": "从稻尾桥到鹈鹕餐厅附近道路改善工程：1 月 21 日在东社区中心举行信息说明会。",
+      "summary": "除了改善“下平2号”市道及交叉路口外，还将讨论原铁路用地的利用。十和田市居民无需预约即可参加。",
+      "hours": "18:30开始，原公告未注明结束时间。",
+      "venue": "东社区中心",
+      "address": "青森县十和田市三本木里之泽1-240",
+      "fee": "免费",
+      "booking": "十和田市居民可直接前往会场。",
+      "sections": [
+        {
+          "heading": "市政府将介绍道路及原铁路用地情况。",
+          "text": "目标区域为稻尾桥至鹈鹕餐厅附近。市政府将向居民介绍道路情况、路口改造以及原铁路用地的利用情况。"
+        },
+        {
+          "heading": "地点：东社区中心",
+          "text": "1月21日（星期四）下午6:30开始。地点为三本木东社区中心，而非市政府。有关说明会的更多信息，请联系市都市发展课（0176-51-6731）。"
+        }
+      ],
+      "sources": [
+        "十和田市都市开发科，《十和田市公关》2027年1月刊，第17页",
+        "十和田市东社区中心地址"
+      ]
+    },
+    "zh-TW": {
+      "category": "公眾資訊說明會",
+      "title": "從稻尾橋到鵜鶘餐廳附近道路改善工程：1 月 21 日在東社區中心舉行資訊說明會。",
+      "summary": "除了改善「下平2號」市道及交叉路口外，還將討論原鐵路用地的利用。十和田市居民無需預約即可參加。",
+      "hours": "18:30開始，原公告未註明結束時間。",
+      "venue": "東社區中心",
+      "address": "青森縣十和田市三本木里之澤1-240",
+      "fee": "免費",
+      "booking": "十和田市居民可直接前往會場。",
+      "sections": [
+        {
+          "heading": "市政府將介紹道路及原鐵路用地情況。",
+          "text": "目標區域為稻尾橋至鵜鶘餐廳附近。市府將向居民介紹道路狀況、路口改造以及原鐵路用地的利用情況。"
+        },
+        {
+          "heading": "地點：東社區中心",
+          "text": "1月21日（星期四）下午6:30開始。地點為三本木東社區中心，而非市政府。有關說明會的更多信息，請聯繫市都市發展課（0176-51-6731）。"
+        }
+      ],
+      "sources": [
+        "十和田市都市開發科，《十和田市公關》2027年1月刊，第17頁",
+        "十和田市東社區中心地址"
+      ]
+    },
+    "th": {
+      "category": "การประชุมให้ข้อมูลสาธารณะ",
+      "title": "การปรับปรุงถนนจากสะพานอินาโอะไปยังบริเวณใกล้เคียงร้านอาหารเพลิแคน: การประชุมให้ข้อมูลที่ศูนย์ชุมชนฮิกาชิ วันที่ 21 มกราคม",
+      "summary": "นอกจากการปรับปรุงถนนและทางแยกบนถนนเมือง \"ชิโมฮิระ หมายเลข 2\" แล้ว การใช้ประโยชน์จากพื้นที่ทางรถไฟสายเก่าก็จะอยู่ในวาระการประชุมด้วย ประชาชนในเมืองโทวาดะสามารถเข้าร่วมได้โดยไม่ต้องจองล่วงหน้า",
+      "hours": "เริ่มเวลา 18:30 น. ไม่ระบุเวลาสิ้นสุด",
+      "venue": "ศูนย์ชุมชนฮิกาชิ",
+      "address": "1-240 ซาโตโนซาวะ ซันบงงิ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "สำหรับผู้อยู่อาศัยในเมืองโทวาดะ โปรดไปที่สถานที่จัดงานโดยตรง",
+      "sections": [
+        {
+          "heading": "ทางเทศบาลจะอธิบายเกี่ยวกับถนนและพื้นที่ทางรถไฟเดิม",
+          "text": "พื้นที่เป้าหมายคือตั้งแต่สะพานอินาโอะไปจนถึงบริเวณใกล้เคียงร้านอาหารเพลิแคน ทางเทศบาลจะอธิบายให้ผู้อยู่อาศัยทราบไม่เพียงแต่เกี่ยวกับถนนเท่านั้น แต่ยังรวมถึงการปรับปรุงทางแยกและวิธีการใช้ที่ดินที่เคยเป็นทางรถไฟด้วย"
+        },
+        {
+          "heading": "สถานที่: ศูนย์ชุมชนฮิกาชิ",
+          "text": "เริ่มเวลา 18:30 น. วันพฤหัสบดีที่ 21 มกราคม สถานที่คือศูนย์ชุมชนฮิกาชิในซันบงงิ ไม่ใช่ศาลาว่าการเทศบาล หากต้องการข้อมูลเพิ่มเติมเกี่ยวกับการประชุมชี้แจง โปรดติดต่อฝ่ายพัฒนาเมืองของเทศบาล (0176-51-6731)"
+        }
+      ],
+      "sources": [
+        "กองพัฒนาเมืองโทวาดะ \"ประชาสัมพันธ์เมืองโทวาดะ\" ฉบับเดือนมกราคม 2027 หน้า 17",
+        "ที่ตั้งศูนย์ชุมชนฮิกาชิ เมืองโทวาดะ"
+      ]
+    }
+  }
+}

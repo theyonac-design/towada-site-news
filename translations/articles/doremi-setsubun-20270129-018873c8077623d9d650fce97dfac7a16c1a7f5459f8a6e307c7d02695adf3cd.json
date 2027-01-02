@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "doremi-setsubun-20270129",
+    "category": "子育て",
+    "title": "チーズの箱ででんでん太鼓作り　1月29日にまるくこども園で節分制作",
+    "summary": "まるくこども園のドレミサークルが、身近な箱を使った節分の工作を開きます。参加は5組限定です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "hours": "10:00～11:30",
+    "venue": "まるくこども園 ドレミルーム",
+    "address": "青森県十和田市深持字佐々木平234-1",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "5組限定。園のホームページで予約状況を確認。",
+    "sections": [
+      {
+        "heading": "小さな子も音を楽しめる工作",
+        "text": "チーズの箱を使って、手で回して音を鳴らせるでんでん太鼓を作ります。箱を持って行く必要があるかは案内に記載がないので、申し込み時に園へご確認ください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "まるくこども園のホームページで「子育て支援センター」を開くと、当日の活動内容と予約状況を確認できます。申し込みはできるだけ同ページから。問い合わせは0176-25-7015へ。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "まるくこども園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_maruku.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Making a hand drum from a cheese box: Setsubun craft at Maruku Children's Garden on January 29th",
+      "summary": "Maruku Children's Garden's Doremi Circle will hold a Setsubun craft using everyday boxes. Participation is limited to 5 groups.",
+      "hours": "10:00-11:30",
+      "venue": "Maruku Children's Garden Doremi Room",
+      "address": "234-1 Sasakidaira, Fukamochi, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Limited to 5 groups. Check the reservation status on the garden's website.",
+      "sections": [
+        {
+          "heading": "A craft that even young children can enjoy making sounds with.",
+          "text": "We will make a hand drum that can be turned by hand to make a sound, using a cheese box. The guide does not mention whether you need to bring a box, so please check with the garden when applying."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "You can check the day's activities and reservation status by opening \"Childcare Support Center\" on the Maruku Children's Garden website. Please apply from that page whenever possible. For inquiries, please call 0176-25-7015."
+        }
+      ],
+      "sources": [
+        "Maruku Children's Garden/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "치즈의 상자에서 덴덴 북 만들기 1월 29일에 마루쿠도원에서 절분 제작",
+      "summary": "마루코 어린이원의 도레미 서클이, 친밀한 상자를 사용한 절분의 공작을 엽니다. 참가는 5조 한정입니다.",
+      "hours": "10:00～11:30",
+      "venue": "마루코 어린이원 도레미룸",
+      "address": "아오모리현 도와다시 후카치자 사사키히라 234-1",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "5조 한정. 원의 홈페이지에서 예약 상황을 확인.",
+      "sections": [
+        {
+          "heading": "작은 아이도 소리를 즐길 수 있는 공작",
+          "text": "치즈 상자를 사용하여 손으로 돌려 소리를 낼 수있는 전분 북을 만듭니다. 상자를 가지고 갈 필요가 있는지는 안내에 기재가 없으므로, 신청시에 원에 확인해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "마루쿠도 아이원의 홈페이지에서 「육아 지원 센터」를 열면, 당일의 활동 내용과 예약 상황을 확인할 수 있습니다. 신청은 가능한 한 동 페이지로부터. 문의는 0176-25-7015에."
+        }
+      ],
+      "sources": [
+        "마루코 어린이원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "用奶酪盒制作手鼓：1月29日丸久儿童花园节分手工活动",
+      "summary": "丸久儿童花园的Doremi Circle将举办节分手工活动，使用日常纸盒制作手鼓。名额仅限5组。",
+      "hours": "10:00-11:30",
+      "venue": "丸久儿童花园 Doremi 房间",
+      "address": "青森县十和田市深持笹木平234-1",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "名额仅限5组。请在花园网站查询预约情况。",
+      "sections": [
+        {
+          "heading": "即使是小孩子也能享受敲击发声的手工活动。",
+          "text": "我们将用奶酪盒制作一个可以转动发声的手鼓。指南中未提及是否需要自带纸盒，请在报名时向花园确认。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "您可以通过丸久儿童花园官网的“儿童保育支援中心”查看当日活动及预约状态。请尽可能通过该页面进行预约。如有疑问，请致电0176-25-7015。"
+        }
+      ],
+      "sources": [
+        "丸久儿童花园/托儿所支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "用起司盒製作手鼓：1月29日丸久兒童花園節分手作活動",
+      "summary": "丸久兒童花園的Doremi Circle將舉辦節分手工活動，使用日常紙盒製作手鼓。名額僅限5組。",
+      "hours": "10:00-11:30",
+      "venue": "丸久兒童花園 Doremi 房間",
+      "address": "青森縣十和田市深持笹木平234-1",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "名額僅限5組。請在花園網站查詢預約狀況。",
+      "sections": [
+        {
+          "heading": "即使是小朋友也能享受敲擊發聲的手作活動。",
+          "text": "我們將用起司盒製作一個可以轉動發聲的手鼓。指南中未提及是否需要自備紙盒，請在報名時向花園確認。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "您可以透過丸久兒童花園官網的「兒童照顧支援中心」查看當日活動及預約狀態。請盡可能透過該頁面進行預約。如有疑問，請致電0176-25-7015。"
+        }
+      ],
+      "sources": [
+        "丸久兒童花園/托兒所支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "การทำกลองมือจากกล่องชีส: งานฝีมือเซ็ตสึบุนที่สวนเด็กมารุคุ วันที่ 29 มกราคม",
+      "summary": "กลุ่มโดเรมิของสวนเด็กมารุคุจะจัดกิจกรรมงานฝีมือเซ็ตสึบุนโดยใช้กล่องธรรมดาทั่วไป จำกัดจำนวนผู้เข้าร่วมเพียง 5 กลุ่ม",
+      "hours": "10:00-11:30 น.",
+      "venue": "สวนเด็กมารุคุ ห้องโดเรมิ",
+      "address": "234-1 ซาซากิไดระ ฟุคาโมจิ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "จำกัดเพียง 5 กลุ่ม โปรดตรวจสอบสถานะการจองได้ที่เว็บไซต์ของสวน",
+      "sections": [
+        {
+          "heading": "งานฝีมือที่แม้แต่เด็กเล็กก็สามารถสนุกกับการสร้างเสียงได้",
+          "text": "เราจะทำกลองมือที่สามารถหมุนด้วยมือเพื่อให้เกิดเสียงได้ โดยใช้กล่องชีส คู่มือไม่ได้ระบุว่าจำเป็นต้องนำกล่องมาด้วยหรือไม่ โปรดตรวจสอบกับทางสวนเมื่อสมัคร"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "คุณสามารถตรวจสอบกิจกรรมประจำวันและสถานะการจองได้โดยเปิด \"ศูนย์สนับสนุนการดูแลเด็ก\" บนเว็บไซต์ของสวนเด็กมารุคุ กรุณาสมัครจากหน้านั้นทุกครั้งที่ทำได้ สำหรับสอบถามข้อมูลเพิ่มเติม กรุณาโทร 0176-25-7015"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของสวนเด็ก/ศูนย์สนับสนุนการดูแลเด็กมารุคุ (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

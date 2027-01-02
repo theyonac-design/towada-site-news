@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-life-consultation-20270114",
+    "category": "暮らし・健康",
+    "title": "1月14日夕方、十和田市保健センターで「こころと暮らしの相談会」　予約不要",
+    "summary": "生活費や働き方、気持ちの不調などについて、自立・就労の相談支援員や保健師と話せる相談会です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "startTime": "17:00",
+    "endTime": "19:00",
+    "hours": "17:00～19:00",
+    "venue": "十和田市保健センター",
+    "address": "青森県十和田市西十三番町4-37",
+    "fee": "無料",
+    "booking": "直接会場へ。相談者が多い場合は待ち時間があります。",
+    "sections": [
+      {
+        "heading": "仕事や家計の悩みも相談できます",
+        "text": "第5回の相談会では、こころの不調に加えて生活や経済面の困りごとも扱います。どの窓口を利用すればよいか迷っている方も相談できます。"
+      },
+      {
+        "heading": "会場は西十三番町の保健センター",
+        "text": "1月14日（木）の午後5時から7時までです。事前予約は不要ですが、混み合う場合に備えて時間に余裕を持ってお越しください。問い合わせ先は健康増進課（0176-51-6791）です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市健康増進課「広報とわだ」2027年1月号・23ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+      },
+      {
+        "name": "十和田市・保健センター所在地（健康増進課の案内）",
+        "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Lifestyle & Health",
+      "title": "\"Mental Health & Lifestyle Consultation\" at Towada City Health Center, evening of January 14th. No reservation required.",
+      "summary": "A consultation where you can talk with support staff for independence and employment, and public health nurses about living expenses, work styles, and emotional distress.",
+      "hours": "5:00 PM - 7:00 PM",
+      "venue": "Towada City Health Center",
+      "address": "4-37 Nishi-Jusanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "Go directly to the venue. There may be a waiting time if there are many people seeking consultation.",
+      "sections": [
+        {
+          "heading": "You can also consult about work and household finances.",
+          "text": "The 5th consultation will address not only mental health issues but also difficulties in daily life and finances. Those unsure which service to use can also consult."
+        },
+        {
+          "heading": "The venue is the Health Center in Nishijusanbancho.",
+          "text": "January 14th (Thursday), from 5pm to 7pm. No advance reservation is required, but please allow ample time in case it gets crowded. For inquiries, please contact the Health Promotion Division (0176-51-6791)."
+        }
+      ],
+      "sources": [
+        "Towada City Health Promotion Division, \"Towada Public Relations\" January 2027 issue, page 23.",
+        "Towada City Health Center Location (Information from the Health Promotion Division)"
+      ]
+    },
+    "ko": {
+      "category": "생활 · 건강",
+      "title": "1월 14일 저녁, 도와다시 보건 센터에서 “마음과 생활의 상담회” 예약 불필요",
+      "summary": "생활비나 일하는 방법, 기분의 부조등에 대해서, 자립·취업의 상담 지원원이나 보건사와 이야기할 수 있는 상담회입니다.",
+      "hours": "17:00～19:00",
+      "venue": "도와다시 보건 센터",
+      "address": "아오모리현 도와다시 니시토산반초 4-37",
+      "fee": "무료",
+      "booking": "직접 회장에. 상담자가 많으면 대기 시간이 있습니다.",
+      "sections": [
+        {
+          "heading": "일이나 가계의 고민도 상담할 수 있습니다",
+          "text": "제5회의 상담회에서는, 마음의 부조에 더해 생활이나 경제면의 곤란함도 취급합니다. 어느 창구를 이용하면 좋은지 헤매고 있는 분도 상담할 수 있습니다."
+        },
+        {
+          "heading": "회장은 니시쥬산반초의 보건 센터",
+          "text": "1월 14일(목)의 오후 5시부터 7시까지입니다. 사전 예약은 불필요합니다만, 혼잡할 경우에 대비해 시간에 여유를 가지고 오시기 바랍니다. 문의처는 건강 증진과(0176-51-6791)입니다."
+        }
+      ],
+      "sources": [
+        "도와다시 건강 증진과 “홍보와 와다” 2027년 1월호·23페이지",
+        "도와다시·보건 센터 소재지(건강 증진과의 안내)"
+      ]
+    },
+    "zh-CN": {
+      "category": "生活方式与健康",
+      "title": "1 月 14 日晚，十和田市保健中心举办“心理健康与生活方式咨询”。无需预约。",
+      "summary": "您可以与独立生活和就业支持人员以及公共卫生护士进行咨询，内容涵盖生活开支、工作方式和情绪困扰等。",
+      "hours": "17:00–19:00",
+      "venue": "十和田市保健中心",
+      "address": "青森县十和田市西十三番町4-37",
+      "fee": "免费",
+      "booking": "直接前往会场。如果咨询人数较多，可能需要等候。",
+      "sections": [
+        {
+          "heading": "您还可以咨询工作和家庭财务方面的问题。",
+          "text": "第五次咨询不仅会涉及心理健康问题，还会涉及日常生活和财务方面的困难。不确定该使用哪项服务的人士也可以前来咨询。"
+        },
+        {
+          "heading": "地点是西十三番町的健康中心。",
+          "text": "1月14日（星期四）下午5点至7点。无需提前预约，但请预留充足的时间，以免人多拥挤。如有疑问，请联系健康促进科（0176-51-6791）。"
+        }
+      ],
+      "sources": [
+        "十和田市健康促进科，《十和田市公共关系》2027年1月刊，第23页。",
+        "十和田市保健中心地址（健康促进科提供的信息）"
+      ]
+    },
+    "zh-TW": {
+      "category": "生活方式與健康",
+      "title": "1 月 14 日晚，十和田市保健中心舉辦「心理健康與生活方式諮詢」。無需預約。",
+      "summary": "您可以與獨立生活和就業支援人員以及公共衛生護理師進行諮詢，內容涵蓋生活開支、工作方式和情緒困擾等。",
+      "hours": "17:00–19:00",
+      "venue": "十和田市保健中心",
+      "address": "青森縣十和田市西十三番町4-37",
+      "fee": "免費",
+      "booking": "直接前往會場。若諮詢人數較多，可能需要等候。",
+      "sections": [
+        {
+          "heading": "您也可以諮詢工作和家庭財務方面的問題。",
+          "text": "第五次諮商不僅會涉及心理健康問題，還會涉及日常生活和財務方面的困難。不確定該使用哪項服務的人士也可以前來諮詢。"
+        },
+        {
+          "heading": "地點是西十三番町的健康中心。",
+          "text": "1月14日（星期四）下午5點至7點。無需提前預約，但請預留充足的時間，以免人多擁擠。如有疑問，請聯絡健康促進科（0176-51-6791）。"
+        }
+      ],
+      "sources": [
+        "十和田市健康促進科，《十和田市公共關係》2027年1月刊，第23頁。",
+        "十和田市健康中心地址（健康促進科提供的資訊）"
+      ]
+    },
+    "th": {
+      "category": "ไลฟ์สไตล์และสุขภาพ",
+      "title": "\"การให้คำปรึกษาด้านสุขภาพจิตและไลฟ์สไตล์\" ที่ศูนย์สุขภาพเมืองโทวาดะ ช่วงเย็นวันที่ 14 มกราคม ไม่ต้องจองล่วงหน้า",
+      "summary": "การให้คำปรึกษาที่คุณสามารถพูดคุยกับเจ้าหน้าที่สนับสนุนด้านความเป็นอิสระและการจ้างงาน และพยาบาลสาธารณสุขเกี่ยวกับค่าครองชีพ รูปแบบการทำงาน และความทุกข์ทางอารมณ์",
+      "hours": "17:00 น. - 19:00 น.",
+      "venue": "ศูนย์สุขภาพเมืองโทวาดะ",
+      "address": "4-37 นิชิ-จูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "ไปที่สถานที่จัดงานโดยตรง อาจต้องรอหากมีผู้คนจำนวนมากต้องการรับคำปรึกษา",
+      "sections": [
+        {
+          "heading": "คุณสามารถปรึกษาเรื่องงานและเรื่องการเงินในครัวเรือนได้เช่นกัน",
+          "text": "การปรึกษาครั้งที่ 5 จะไม่เพียงแต่กล่าวถึงปัญหาสุขภาพจิตเท่านั้น แต่ยังรวมถึงปัญหาในชีวิตประจำวันและเรื่องการเงินด้วย ผู้ที่ไม่แน่ใจว่าจะใช้บริการใดสามารถปรึกษาได้เช่นกัน"
+        },
+        {
+          "heading": "สถานที่คือศูนย์สุขภาพในนิชิจูซันบันโช",
+          "text": "วันที่ 14 มกราคม (วันพฤหัสบดี) เวลา 17.00 - 19.00 น. ไม่จำเป็นต้องจองล่วงหน้า แต่โปรดเผื่อเวลาไว้ในกรณีที่มีผู้คนจำนวนมาก สอบถามข้อมูลเพิ่มเติมได้ที่ฝ่ายส่งเสริมสุขภาพ (0176-51-6791)"
+        }
+      ],
+      "sources": [
+        "กองส่งเสริมสุขภาพเมืองโทวาดะ \"ประชาสัมพันธ์เมืองโทวาดะ\" ฉบับเดือนมกราคม 2027 หน้า 23",
+        "ที่ตั้งศูนย์สุขภาพเมืองโทวาดะ (ข้อมูลจากกองส่งเสริมสุขภาพ)"
+      ]
+    }
+  }
+}

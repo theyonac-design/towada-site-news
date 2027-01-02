@@ -1,0 +1,161 @@
+{
+  "source": {
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "slug": "fuyuakari-towada-2027",
+    "category": "体験・イルミネーション",
+    "title": "FUYUAKARI ～冬灯～　十和田湖冬物語でキャンドルを楽しむ",
+    "summary": "2月6日から14日まで、休屋の多目的広場でキャンドルの灯りを楽しめます。メッセージを描いたキャンドルも会場に並べられます。",
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "startTime": "17:00",
+    "endTime": "20:30",
+    "hours": "点灯17:00～20:30、キャンドル販売11:00～18:30",
+    "venue": "十和田湖畔休屋 多目的広場",
+    "address": "青森県十和田市大字奥瀬字十和田湖畔休屋486",
+    "fee": "メッセージキャンドル1個700円",
+    "booking": "キャンドル購入方法は公式案内を確認",
+    "sections": [
+      {
+        "heading": "十和田湖の冬の夜を照らす",
+        "text": "第29回十和田湖冬物語の新企画です。専用カップに絵やメッセージを書き、キャンドルを作る体験も用意されています。"
+      },
+      {
+        "heading": "販売場所",
+        "text": "一の宮休憩所（信州屋1階）で販売します。雪や凍結に備えて暖かい服装と滑りにくい靴でお出かけください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田湖冬物語実行委員会・公式開催案内",
+        "url": "https://towadako-fes.com/winter/"
+      },
+      {
+        "name": "とわこみゅ「FUYUAKARI ～冬灯～」",
+        "url": "https://towakomyu.com/events/fuyuakari-towada-2027/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Experiences - Illuminations",
+      "title": "FUYUAKARI ~Winter Lights~ Enjoy Candles at the Lake Towada Winter Festival",
+      "summary": "From February 6th to 14th, you can enjoy the light of candles at the Yasumiya Multipurpose Plaza. Candles with messages written on them will also be available at the venue.",
+      "hours": "Lighting 17:00-20:30, Candle Sales 11:00-18:30",
+      "venue": "Lake Towada Yasumiya Multipurpose Plaza",
+      "address": "486, Yasumiya, Towadako-han, Okuze, Towada City, Aomori Prefecture",
+      "fee": "Message Candles 700 yen each",
+      "booking": "How to purchase candles: Check the official guide.",
+      "sections": [
+        {
+          "heading": "Illuminating the winter nights of Lake Towada.",
+          "text": "A new project for the 29th Lake Towada Winter Festival. An experience is available where you can write pictures and messages on special cups and make your own candle."
+        },
+        {
+          "heading": "Sales location",
+          "text": "Available for purchase at Ichinomiya Rest Area (1st floor of Shinshuya). Please wear warm clothing and non-slip shoes to prepare for snow and ice."
+        }
+      ],
+      "sources": [
+        "Lake Towada Winter Festival Executive Committee - Official Event Announcement",
+        "Towakomyu \"FUYUAKARI ~Winter Lights~\""
+      ]
+    },
+    "ko": {
+      "category": "체험·일루미네이션",
+      "title": "FUYUAKARI ～겨울등～ 도와다호 겨울 이야기로 촛불을 즐긴다",
+      "summary": "2월 6일부터 14일까지 휴가용 다목적 광장에서 촛불을 즐길 수 있습니다. 메시지를 그린 촛불도 회장에 늘어서 있습니다.",
+      "hours": "점등 17:00~20:30, 촛불 판매 11:00~18:30",
+      "venue": "도와다 호반 휴게소 다목적 광장",
+      "address": "아오모리현 도와다시 대자 오쿠세 자 도와다 호반 휴게소 486",
+      "fee": "메시지 캔들 1개 700엔",
+      "booking": "촛불 구입 방법은 공식 안내를 확인",
+      "sections": [
+        {
+          "heading": "도와다 호수의 겨울 밤을 비추다",
+          "text": "제29회 도와다호 겨울 이야기의 신기획입니다. 전용 컵에 그림과 메시지를 쓰고 촛불을 만드는 체험도 준비되어 있습니다."
+        },
+        {
+          "heading": "판매 장소",
+          "text": "이치노미야 휴게소(신슈야 1층)에서 판매합니다. 눈과 냉동에 대비하여 따뜻한 복장과 미끄러지지 않는 신발로 외출하십시오."
+        }
+      ],
+      "sources": [
+        "도와다호 겨울 이야기 실행 위원회·공식 개최 안내",
+        "도와코뮤 「FUYUAKARI ～겨울등～」"
+      ]
+    },
+    "zh-CN": {
+      "category": "体验 - 灯光秀",
+      "title": "冬日烛光 ~冬日之光~ 在十和田湖畔享受烛光之夜",
+      "summary": "2月6日至14日，您可以在安宫多功能广场欣赏烛光。现场还将出售写有留言的蜡烛。",
+      "hours": "点灯时间：17:00-20:30，蜡烛销售时间：11:00-18:30",
+      "venue": "十和田湖 安宫多功能广场",
+      "address": "青森县十和田市奥世十和田湖藩安宫486",
+      "fee": "留言蜡烛 每支700日元",
+      "booking": "蜡烛购买指南：请查看官方指南。",
+      "sections": [
+        {
+          "heading": "点亮十和田湖的冬夜。",
+          "text": "第29届十和田湖冬季故事会全新企划。您可以亲手在特制杯子上书写图画和留言，并制作属于自己的蜡烛。"
+        },
+        {
+          "heading": "销售地点",
+          "text": "可在信州屋一宫休息区（1楼）购买。请穿着保暖衣物和防滑鞋，以防冰雪路面。"
+        }
+      ],
+      "sources": [
+        "十和田湖冬季故事执行委员会 - 活动公告",
+        "十和田之乐“冬灯～冬日之光～”"
+      ]
+    },
+    "zh-TW": {
+      "category": "體驗 - 燈光秀",
+      "title": "冬日燭光 ~冬日之光~ 在十和田湖畔享受燭光之夜",
+      "summary": "2月6日至14日，您可以在安宮多功能廣場欣賞燭光。現場也將販售寫有留言的蠟燭。",
+      "hours": "點燈時間：17:00-20:30，蠟燭販售時間：11:00-18:30",
+      "venue": "十和田湖 安宮多功能廣場",
+      "address": "青森縣十和田市奧世十和田湖藩安宮486",
+      "fee": "留言蠟燭 每支700日圓",
+      "booking": "蠟燭購買指南：請查看官方指南。",
+      "sections": [
+        {
+          "heading": "點亮十和田湖的冬夜。",
+          "text": "第29屆十和田湖冬季故事會全新企劃。您可以親手在特製杯子上書寫圖畫和留言，並製作屬於自己的蠟燭。"
+        },
+        {
+          "heading": "銷售地點",
+          "text": "可在信州屋一樓休息區（1樓）購買。請穿著保暖衣物和防滑鞋，以防冰雪路面。"
+        }
+      ],
+      "sources": [
+        "十和田湖冬季故事執行委員會 - 活動公告",
+        "十和田之樂“冬燈～冬日之光～”"
+      ]
+    },
+    "th": {
+      "category": "ประสบการณ์ - การประดับไฟ",
+      "title": "ฟุยุอาคาริ ~แสงไฟฤดูหนาว~ เพลิดเพลินกับแสงเทียนที่ทะเลสาบโทวาดะ เรื่องราวฤดูหนาว",
+      "summary": "ตั้งแต่วันที่ 6 ถึง 14 กุมภาพันธ์ คุณสามารถเพลิดเพลินกับแสงเทียนได้ที่ลานอเนกประสงค์ยาซูมิยะ นอกจากนี้ยังมีเทียนพร้อมข้อความให้เลือกซื้ออีกด้วย",
+      "hours": "การจุดไฟ 17:00-20:30 น. การจำหน่ายเทียน 11:00-18:30 น.",
+      "venue": "ทะเลสาบโทวาดะ ลานอเนกประสงค์ยาซูมิยะ",
+      "address": "486 ถนนยาซูมิยะ ตำบลโทวาดาโกะ อำเภอโอคุเซะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "เทียนข้อความ ราคาชิ้นละ 700 เยน",
+      "booking": "วิธีการซื้อเทียน: ตรวจสอบคู่มืออย่างเป็นทางการ",
+      "sections": [
+        {
+          "heading": "ส่องสว่างค่ำคืนฤดูหนาวของทะเลสาบโทวาดะ",
+          "text": "โครงการใหม่สำหรับงาน Lake Towada Winter Story ครั้งที่ 29 พบกับประสบการณ์ที่คุณสามารถเขียนรูปภาพและข้อความลงบนถ้วยพิเศษและทำเทียนของคุณเองได้"
+        },
+        {
+          "heading": "สถานที่จำหน่าย",
+          "text": "มีจำหน่ายที่จุดพักรถอิจิโนมิยะ (ชั้น 1 ชินชูยะ) โปรดสวมใส่เสื้อผ้าที่อบอุ่นและรองเท้ากันลื่นเพื่อเตรียมพร้อมสำหรับหิมะและน้ำแข็ง"
+        }
+      ],
+      "sources": [
+        "คณะกรรมการบริหารงานเทศกาลฤดูหนาวทะเลสาบโทวาดะ - ประกาศอย่างเป็นทางการ",
+        "โทวาโคเมียว \"ฟุยูอาคาริ ~แสงไฟฤดูหนาว~\""
+      ]
+    }
+  }
+}

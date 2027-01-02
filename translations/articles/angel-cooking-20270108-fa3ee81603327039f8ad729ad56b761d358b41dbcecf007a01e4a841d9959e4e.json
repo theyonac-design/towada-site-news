@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "angel-cooking-20270108",
+    "category": "子育て",
+    "title": "スタジオエンゼルで1月8日に料理講習会　親子7組、材料費は大人300円",
+    "summary": "十和田めぐみ保育園の子育て支援センターが、西三番町のスタジオで親子向けの料理講習会を開きます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "hours": "10:00～11:00",
+    "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+    "address": "青森県十和田市西三番町22-8",
+    "fee": "材料費は大人1人300円。",
+    "booking": "電話予約、親子7組。",
+    "sections": [
+      {
+        "heading": "調理中に使うもの",
+        "text": "エプロンとバンダナのほか、必要に応じておんぶひもを準備します。材料の用意があるため電話予約が必要です。献立や使用する食材は予約の際にご確認ください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "問い合わせ先はスタジオエンゼル（0176-25-0441）です。センターでは離乳食や昼食を持ち込んで食べることもできます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Cooking Class at Studio Angel on January 8th, 7 parent-child pairs, ingredient fee 300 yen per adult",
+      "summary": "Towada Megumi Nursery School's Childcare Support Center will hold a cooking class for parents and children at their studio in Nishisanbancho.",
+      "hours": "10:00-11:00",
+      "venue": "Childcare Support Center Angel (Studio Angel)",
+      "address": "22-8 Nishisanbancho, Towada City, Aomori Prefecture",
+      "fee": "Ingredient fee 300 yen per adult.",
+      "booking": "Telephone reservation, 7 parent-child pairs.",
+      "sections": [
+        {
+          "heading": "Items to use during cooking",
+          "text": "Aprons and bandanas are required, and a baby carrier may be needed. Telephone reservations are required as ingredients will be prepared. Please confirm the menu and ingredients used when making a reservation."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "For inquiries, please contact Studio Angel (0176-25-0441). You can bring your own baby food and lunch to eat at the center."
+        }
+      ],
+      "sources": [
+        "Towada Megumi Nursery School/Angel Newsletter January Issue (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "스튜디오 엔젤로 1월 8일에 요리 강습회 부모와 자식 7조, 재료비는 어른 300엔",
+      "summary": "도와다 메구미 보육원의 육아 지원 센터가, 니시미반초의 스튜디오에서 부모와 자식을 위한 요리 강습회를 엽니다.",
+      "hours": "10:00～11:00",
+      "venue": "육아 지원 센터 엔젤(스튜디오 엔젤)",
+      "address": "아오모리현 도와다시 니시산반초 22-8",
+      "fee": "재료비는 어른 1명 300엔.",
+      "booking": "전화 예약, 부모와 자식 7 세트.",
+      "sections": [
+        {
+          "heading": "요리 중에 사용하는 것",
+          "text": "앞치마와 두건 외에 필요한 경우 끈을 준비합니다. 자료 준비가 있으므로 전화 예약이 필요합니다. 식단이나 사용하는 재료는 예약시 확인하시기 바랍니다."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "문의처는 스튜디오 엔젤(0176-25-0441)입니다. 센터에서는 이유식이나 점심을 반입하여 먹을 수도 있습니다."
+        }
+      ],
+      "sources": [
+        "도와다 메구미 보육원·엔젤 소식 1월호(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "1月8日，天使工作室（Studio Angel）举办烹饪课，限7对亲子，每位成人需缴纳食材费300日元",
+      "summary": "十和田惠托儿所的儿童保育支援中心将在位于西三番町的工作室举办亲子烹饪课。",
+      "hours": "10:00-11:00",
+      "venue": "天使儿童保育支援中心（天使工作室）",
+      "address": "青森县十和田市西三番町22-8",
+      "fee": "每位成人需缴纳食材费300日元。",
+      "booking": "电话预约，限7对亲子。",
+      "sections": [
+        {
+          "heading": "烹饪所需物品",
+          "text": "需要围裙和头巾，可能还需要婴儿背带。由于需要准备食材，因此必须电话预约。请在预约时确认菜单和所用食材。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "如有任何疑问，请联系 Studio Angel（0176-25-0441）。您可以自带婴儿食品和午餐在中心用餐。"
+        }
+      ],
+      "sources": [
+        "十和田惠幼儿园/Angel通讯一月刊（市政府出版的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "1月8日，天使工作室（Studio Angel）舉辦烹飪課，限7對親子，每位成人需繳交食材費300日元",
+      "summary": "十和田惠托兒所的兒童照顧支援中心將在位於西三番町的工作室舉辦親子烹飪課程。",
+      "hours": "10:00-11:00",
+      "venue": "天使兒童照顧支援中心（天使工作室）",
+      "address": "青森縣十和田市西三番町22-8",
+      "fee": "每位成人需繳交食材費300日圓。",
+      "booking": "電話預約，限7對親子。",
+      "sections": [
+        {
+          "heading": "烹飪所需物品",
+          "text": "需要圍裙和頭巾，可能還需要嬰兒背帶。由於需要準備食材，因此必須電話預約。請在預約時確認菜單和所用食材。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "如有任何疑問，請聯絡 Studio Angel（0176-25-0441）。您可以自備嬰兒食品和午餐在中心用餐。"
+        }
+      ],
+      "sources": [
+        "十和田惠幼兒園/Angel通訊一月號（市政府出版的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "คลาสเรียนทำอาหารที่สตูดิโอแองเจิล วันที่ 8 มกราคม จำกัด 7 คู่ผู้ปกครอง-เด็ก ค่าวัตถุดิบ 300 เยนต่อผู้ใหญ่",
+      "summary": "ศูนย์สนับสนุนการดูแลเด็กของโรงเรียนอนุบาลโทวาดะ เมงุมิ จะจัดคลาสเรียนทำอาหารสำหรับผู้ปกครองและเด็ก ณ สตูดิโอในนิชิซันบันโช",
+      "hours": "10:00-11:00 น.",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กแองเจิล (สตูดิโอแองเจิล)",
+      "address": "22-8 นิชิซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ค่าวัตถุดิบ 300 เยนต่อผู้ใหญ่",
+      "booking": "สำรองที่นั่งทางโทรศัพท์ จำกัด 7 คู่ผู้ปกครอง-เด็ก",
+      "sections": [
+        {
+          "heading": "อุปกรณ์ที่ใช้ในการทำอาหาร",
+          "text": "ต้องเตรียมผ้ากันเปื้อนและผ้าโพกหัว และอาจต้องใช้เป้อุ้มเด็ก จำเป็นต้องจองล่วงหน้าทางโทรศัพท์ เนื่องจากต้องเตรียมส่วนผสม โปรดยืนยันเมนูและส่วนผสมที่ใช้เมื่อทำการจอง"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "สำหรับสอบถามข้อมูลเพิ่มเติม กรุณาติดต่อ Studio Angel (0176-25-0441) ท่านสามารถนำอาหารเด็กและอาหารกลางวันมารับประทานที่ศูนย์ได้"
+        }
+      ],
+      "sources": [
+        "โรงเรียนอนุบาลโทวาดะ เมงุมิ/จดหมายข่าว Angel ฉบับเดือนมกราคม (ไฟล์ PDF ที่เผยแพร่โดยเทศบาลเมือง)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

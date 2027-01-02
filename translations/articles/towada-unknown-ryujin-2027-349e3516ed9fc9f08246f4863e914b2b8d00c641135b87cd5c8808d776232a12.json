@@ -1,0 +1,135 @@
+{
+  "source": {
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "slug": "towada-unknown-ryujin-2027",
+    "category": "体験",
+    "title": "TOWADA UNKNOWN ～龍神を探せ～　冬の十和田神社で探索クエスト",
+    "summary": "2月6日から14日まで、十和田神社周辺の3地点をめぐる写真探索。ゴールした参加者には認定カードとステッカーが贈られます。",
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "hours": "受付11:00～14:30、所要約30分",
+    "venue": "十和田神社周辺（受付：一の宮休憩所）",
+    "address": "青森県十和田市大字奥瀬字十和田湖畔休屋486（会場周辺）",
+    "fee": "1人900円",
+    "booking": "受付時間内に一の宮休憩所（信州屋1階）へ",
+    "sections": [
+      {
+        "heading": "写真を撮りながら湖畔を探索",
+        "text": "十和田湖冬物語の体験企画。課題の地点を見つけて写真を撮影し、ゴールを目指します。冬の参道では凍結や積雪に注意してください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田湖冬物語実行委員会・公式開催案内",
+        "url": "https://towadako-fes.com/winter/"
+      },
+      {
+        "name": "とわこみゅ「TOWADA UNKNOWN ～龍神を探せ～」",
+        "url": "https://towakomyu.com/events/towada-unknown-ryujin-2027/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Experiences",
+      "title": "TOWADA UNKNOWN ~Find the Dragon God~ Winter Exploration Quest at Towada Shrine",
+      "summary": "Photo Exploration Quest around 3 locations near Towada Shrine from February 6th to 14th. Participants who complete the quest will receive a certificate card and sticker.",
+      "hours": "Registration 11:00-14:30, approximately 30 minutes",
+      "venue": "Around Towada Shrine (Registration: Ichinomiya Rest Area)",
+      "address": "486 Yasumiya, Okuse, Towada-ko, Towada City, Aomori Prefecture (Around the venue)",
+      "fee": "900 yen per person",
+      "booking": "Go to Ichinomiya Rest Area (1st floor of Shinshuya) during registration hours",
+      "sections": [
+        {
+          "heading": "Explore the lakeside while taking photos",
+          "text": "An experiential event for the Lake Towada Winter Festival. Find the designated locations, take photos, and aim for the goal. Please be careful of ice and snow on the winter approach to the shrine."
+        }
+      ],
+      "sources": [
+        "Lake Towada Winter Festival Executive Committee - Official Event Announcement",
+        "Towakomyu \"TOWADA UNKNOWN ~Search for the Dragon God~\""
+      ]
+    },
+    "ko": {
+      "category": "체험",
+      "title": "TOWADA UNKNOWN ~용신을 찾아라~ 겨울의 도와다 신사에서 탐색 퀘스트",
+      "summary": "2월 6일부터 14일까지, 도와다 신사 주변의 3지점을 둘러싼 사진 탐색. 목표로 하는 참가자에게는 인증 카드와 스티커가 제공됩니다.",
+      "hours": "접수 11:00~14:30, 소요 약 30분",
+      "venue": "도와다 신사 주변(접수:이치노미야 휴게소)",
+      "address": "아오모리현 도와다시 오오자 오쿠세자 도와다 호반 휴게소 486(회장 주변)",
+      "fee": "1명 900엔",
+      "booking": "접수 시간 내에 이치노미야 휴게소(신슈야 1층)로",
+      "sections": [
+        {
+          "heading": "사진을 찍으면서 호반을 탐험",
+          "text": "도와다호 겨울 이야기의 체험 기획. 과제의 지점을 찾아 사진을 촬영하고 목표를 목표로합니다. 겨울의 참배길에서는 동결이나 적설에 주의해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다호 겨울 이야기 실행 위원회·공식 개최 안내",
+        "도와코뮤 「TOWADA UNKNOWN ~용신을 찾아라~」"
+      ]
+    },
+    "zh-CN": {
+      "category": "体验活动",
+      "title": "十和田未知～寻找龙神～十和田神社冬季探索之旅",
+      "summary": "2月6日至14日，十和田神社附近3个地点的摄影探索之旅。完成探索之旅的参与者将获得证书卡和贴纸。",
+      "hours": "登记时间：11:00-14:30，约30分钟",
+      "venue": "十和田神社周边（登记地点：一宫休息区）",
+      "address": "青森县十和田市十和田湖奥濑安宫486号（活动场地周边）",
+      "fee": "每人900日元",
+      "booking": "请在登记时间内前往一宫休息区（信州屋1楼）",
+      "sections": [
+        {
+          "heading": "沿湖拍照游览",
+          "text": "十和田湖冬季故事体验活动。寻找指定地点拍照，并朝着目标前进。冬季前往神社的路上请注意冰雪。"
+        }
+      ],
+      "sources": [
+        "十和田湖冬季故事执行委员会 - 活动公告",
+        "十和田湖神秘研究所 “十和田未知～寻找龙神～”"
+      ]
+    },
+    "zh-TW": {
+      "category": "體驗活動",
+      "title": "十和田未知～尋找龍神～十和田神社冬季探索之旅",
+      "summary": "2月6日至14日，十和田神社附近3個地點的攝影探索之旅。完成探索之旅的參與者將獲得證書卡和貼紙。",
+      "hours": "報名時間：11:00-14:30，約30分鐘",
+      "venue": "十和田神社週邊（登記地點：一宮休息區）",
+      "address": "青森縣十和田市十和田湖奧瀨安宮486號（活動場地週邊）",
+      "fee": "每人900日圓",
+      "booking": "請在登記時間內前往一樓休息區（信州屋1樓）",
+      "sections": [
+        {
+          "heading": "沿湖拍照遊覽",
+          "text": "十和田湖冬季故事體驗活動。尋找指定地點拍照，並朝著目標前進。冬季前往神社的路上請注意冰雪。"
+        }
+      ],
+      "sources": [
+        "十和田湖冬季故事執行委員會 - 活動公告",
+        "十和田湖神秘研究所 “十和田未知～尋找龍神～”"
+      ]
+    },
+    "th": {
+      "category": "ประสบการณ์",
+      "title": "โทวาดะ ปริศนา ~ตามหาเทพมังกร~ ภารกิจสำรวจฤดูหนาวที่ศาลเจ้าโทวาดะ",
+      "summary": "ภารกิจสำรวจภาพถ่ายรอบ 3 สถานที่ใกล้ศาลเจ้าโทวาดะ ตั้งแต่วันที่ 6 ถึง 14 กุมภาพันธ์ ผู้เข้าร่วมที่ทำภารกิจสำเร็จจะได้รับบัตรรับรองและสติกเกอร์",
+      "hours": "ลงทะเบียน 11:00-14:30 น. ประมาณ 30 นาที",
+      "venue": "รอบศาลเจ้าโทวาดะ (ลงทะเบียน: จุดพักรถอิจิโนมิยะ)",
+      "address": "486 ยาสุมิยะ โอคุเสะ โทวาดะ-โกะ เมืองโทวาดะ จังหวัดอาโอโมริ (รอบสถานที่จัดงาน)",
+      "fee": "900 เยนต่อคน",
+      "booking": "ไปที่จุดพักรถอิจิโนมิยะ (ชั้น 1 ของชินชูยะ) ในช่วงเวลาลงทะเบียน",
+      "sections": [
+        {
+          "heading": "สำรวจริมทะเลสาบพร้อมถ่ายรูป",
+          "text": "กิจกรรมเชิงประสบการณ์สำหรับเรื่องราวฤดูหนาวของทะเลสาบโทวาดะ ค้นหาสถานที่ที่กำหนด ถ่ายรูป และมุ่งสู่เป้าหมาย โปรดระมัดระวังน้ำแข็งและหิมะในฤดูหนาวขณะเดินทางไปยังศาลเจ้า"
+        }
+      ],
+      "sources": [
+        "คณะกรรมการบริหารงานเทศกาลฤดูหนาวทะเลสาบโทวาดะ - ประกาศอย่างเป็นทางการ",
+        "โทวาโคเมียว \"โทวาดะ ปริศนา ~ตามหาเทพมังกร~\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "source": {
+    "slug": "taps-tea-towada-20270130",
+    "category": "お茶会",
+    "title": "美術館カフェで新春呈茶会　1月30日は予約不要、抹茶とお菓子は150人分",
+    "summary": "十和田市現代美術館で1月30日（土）、美術館を支援するTAPSのメンバーが抹茶をたてます。呈茶券はお菓子付きで500円。茶席ごとにミュージアムグッズが当たるくじ引きもあります。",
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "startTime": "10:00",
+    "endTime": "14:00",
+    "hours": "10:00～14:00。お菓子がなくなり次第終了",
+    "venue": "十和田市現代美術館 カフェ",
+    "address": "青森県十和田市西二番町10-9",
+    "fee": "呈茶券500円（抹茶とお菓子のセット）",
+    "booking": "事前申込不要。当日、会場内の受付で呈茶券を購入",
+    "sections": [
+      {
+        "heading": "カフェに着いたら受付へ",
+        "text": "会場はマイケル・リンの花柄の作品が床に広がるカフェです。当日はカフェの中にある受付で呈茶券を購入します。150人分のお菓子がなくなると、午後2時を待たずに終了します。"
+      },
+      {
+        "heading": "くじの当たりは丸・三角・四角",
+        "text": "「アートと抹茶で始まる〇△□の新春呈茶会」の題材は、江戸時代の禅僧・仙厓義梵が描いた三つの図形です。各茶席でくじを引き、いずれかの形が出ると美術館のオリジナルグッズを受け取れます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市現代美術館「アートと抹茶で始まる〇△□の新春呈茶会」",
+        "url": "https://towadaartcenter.com/events/taps_tea_0130_2027/"
+      },
+      {
+        "name": "十和田市現代美術館の所在地と利用案内",
+        "url": "https://towadaartcenter.com/overview/"
+      },
+      {
+        "name": "とわこみゅ・関連イベント案内",
+        "url": "https://towakomyu.com/events/taps-shinshun-tea-towada/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Tea Ceremony",
+      "title": "New Year's Tea Ceremony at the Museum Cafe. No reservation required on January 30th. Matcha and sweets for 150 people.",
+      "summary": "At Towada Art Center on January 30th (Sat), members of TAPS, which supports the museum, will prepare matcha. Tea ceremony tickets with sweets are 500 yen. There will also be a lottery at each tea ceremony where you can win museum goods.",
+      "hours": "10:00-14:00. Ends when sweets run out",
+      "venue": "Towada Art Center Cafe",
+      "address": "10-9 Nishi-Nibanchō, Towada City, Aomori Prefecture",
+      "fee": "Tea Ceremony Ticket 500 yen (Set of matcha and sweets)",
+      "booking": "No advance registration required. Purchase a tea ceremony ticket at the reception inside the venue on the day.",
+      "sections": [
+        {
+          "heading": "Go to the reception upon arrival at the cafe.",
+          "text": "The venue is a cafe with Michael Lin's floral artwork spread across the floor. On the day, purchase a tea ceremony ticket at the reception inside the cafe. The event will end before 2 PM once the sweets for 150 people are gone."
+        },
+        {
+          "heading": "Lottery Prizes: Circle, Triangle, Square",
+          "text": "The theme of the \"New Year's Tea Ceremony with Art and Matcha: Circle, Triangle, and Square\" is the three geometric shapes drawn by Sengai Gibon, a Zen monk from the Edo period. Draw a lottery ticket at each tea ceremony, and if you draw one of these shapes, you will receive original museum merchandise."
+        }
+      ],
+      "sources": [
+        "Towada Art Center: \"New Year's Tea Ceremony Beginning with Art and Matcha\"",
+        "Location and Visitor Information for Towada Art Center",
+        "Towakomyu Related Events Information"
+      ]
+    },
+    "ko": {
+      "category": "다과회",
+      "title": "미술관 카페에서 신춘 정차회 1월 30일은 예약 불필요, 말차와 과자는 150명분",
+      "summary": "도와다시 현대 미술관에서 1월 30일(토), 미술관을 지원하는 TAPS의 멤버가 말차를 세웁니다. 정차권은 과자 첨부로 500엔. 다석마다 뮤지엄 상품이 맞는 복권도 있습니다.",
+      "hours": "10:00~14:00. 과자가 없어지는 대로 종료",
+      "venue": "도와다시 현대 미술관 카페",
+      "address": "아오모리현 도와다시 니시니반초 10-9",
+      "fee": "정차권 500엔(말차와 과자 세트)",
+      "booking": "사전 신청 불필요. 당일, 회장내의 접수로 정차권을 구입",
+      "sections": [
+        {
+          "heading": "카페에 도착하면 접수에",
+          "text": "회장은 마이클 린의 꽃무늬의 작품이 바닥에 펼쳐지는 카페입니다. 당일은 카페안에 있는 접수로 정차권을 구입합니다. 150인분의 과자가 없어지면 오후 2시를 기다리지 않고 종료됩니다."
+        },
+        {
+          "heading": "복권의 당은 원·삼각·사각",
+          "text": "「아트와 말차로 시작되는 〇△□의 신춘 정차회」의 소재는, 에도시대의 선승·센고 요시카즈가 그린 3개의 도형입니다. 각 차석에서 복권을 당기고, 어느 한 형태가 나오면 미술관의 오리지널 상품을 받을 수 있습니다."
+        }
+      ],
+      "sources": [
+        "도와다시 현대 미술관 「아트와 말차로 시작되는 〇△□의 신춘 정차회」",
+        "도와다시 현대 미술관의 소재지와 이용 안내",
+        "도와 코뮤 · 관련 이벤트 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "茶道",
+      "title": "博物馆咖啡厅新年茶道。1月30日无需预约。提供150份抹茶及点心。",
+      "summary": "1月30日（周六），支持十和田美术馆的TAPS会员将在十和田美术馆准备抹茶。茶道体验券包含点心，售价500日元。每次茶道体验活动均设有抽奖环节，奖品为美术馆纪念品。",
+      "hours": "10:00-14:00。点心送完即止。",
+      "venue": "十和田美术馆咖啡厅",
+      "address": "青森县十和田市西二番町10-9",
+      "fee": "茶道体验券 500日元（抹茶及点心套餐）",
+      "booking": "无需提前预约。当天可在活动场地内的接待处购买茶道体验券。",
+      "sections": [
+        {
+          "heading": "到达咖啡厅后请前往接待处。",
+          "text": "活动场地为咖啡厅，地面铺满了Michael Lin的花卉艺术作品。当天可在咖啡厅内的接待处购买茶道体验券。活动将于下午2点前结束，150份点心送完即止。"
+        },
+        {
+          "heading": "抽奖奖品：圆形、三角形、正方形",
+          "text": "“新年茶道：艺术与抹茶——圆形、三角形、正方形”的主题是江户时代禅宗僧人仙盖义本所绘的三种几何图形。每次茶道活动均可抽取一张抽奖券，若抽中上述图形之一，即可获得博物馆原创纪念品。"
+        }
+      ],
+      "sources": [
+        "十和田美术馆：“以艺术与抹茶开启的新年茶道”",
+        "十和田美术馆地址及参观信息",
+        "十和田美术馆相关活动信息"
+      ]
+    },
+    "zh-TW": {
+      "category": "茶道",
+      "title": "博物館咖啡廳新年茶道。 1月30日無需預約。提供150份抹茶及點心。",
+      "summary": "1月30日（週六），支援十和田美術館的TAPS會員將在十和田美術館準備抹茶。茶道體驗券包含點心，售價500日圓。每次茶道體驗活動均設有抽獎環節，獎品為美術館紀念品。",
+      "hours": "10:00-14:00。點心送完為止。",
+      "venue": "十和田美術館咖啡廳",
+      "address": "青森縣十和田市西二番町10-9",
+      "fee": "茶道體驗券 500日圓（抹茶及點心套餐）",
+      "booking": "無需提前預約。當天可於活動場地內的接待處購買茶道體驗券。",
+      "sections": [
+        {
+          "heading": "到達咖啡廳後請前往接待處。",
+          "text": "活動場地為咖啡廳，地面鋪滿了Michael Lin的花卉藝術作品。當天可在咖啡廳內的接待處購買茶道體驗券。活動將於下午2點前結束，150份點心送完為止。"
+        },
+        {
+          "heading": "抽獎獎品：圓形、三角形、正方形",
+          "text": "「新年茶道：藝術與抹茶－圓形、三角形、方形」的主題是江戶時代禪宗僧人仙蓋義本所繪的三種幾何圖形。每次茶道活動可抽出一張抽獎券，若抽中上述圖形之一，即可獲得博物館原創紀念品。"
+        }
+      ],
+      "sources": [
+        "十和田美術館：“以藝術與抹茶開啟的新年茶道”",
+        "十和田美術館地址及參觀資訊",
+        "十和田美術館相關活動信息"
+      ]
+    },
+    "th": {
+      "category": "พิธีชงชา",
+      "title": "พิธีชงชาปีใหม่ที่คาเฟ่ของพิพิธภัณฑ์ ไม่จำเป็นต้องจองล่วงหน้าในวันที่ 30 มกราคม ชาเขียวมัทฉะและขนมหวานสำหรับ 150 ท่าน",
+      "summary": "ณ ศูนย์ศิลปะโทวาดะ ในวันที่ 30 มกราคม (วันเสาร์) สมาชิกของ TAPS ซึ่งเป็นองค์กรสนับสนุนพิพิธภัณฑ์ จะร่วมกันชงชาเขียวมัทฉะ บัตรเข้าร่วมพิธีชงชาพร้อมขนมราคา 500 เยน นอกจากนี้ยังมีการจับฉลากชิงรางวัลของที่ระลึกจากพิพิธภัณฑ์ในแต่ละพิธีชงชาด้วย",
+      "hours": "เวลา 10:00-14:00 น. สิ้นสุดเมื่อขนมหมด",
+      "venue": "คาเฟ่ ศูนย์ศิลปะโทวาดะ",
+      "address": "10-9 นิชิ-นิบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "บัตรเข้าร่วมพิธีชงชา 500 เยน (ชุดชาเขียวมัทฉะและขนม)",
+      "booking": "ไม่ต้องลงทะเบียนล่วงหน้า ซื้อบัตรเข้าร่วมพิธีชงชาได้ที่แผนกต้อนรับภายในสถานที่จัดงานในวันนั้น",
+      "sections": [
+        {
+          "heading": "ไปที่แผนกต้อนรับเมื่อมาถึงคาเฟ่",
+          "text": "สถานที่จัดงานเป็นคาเฟ่ที่ตกแต่งด้วยผลงานศิลปะดอกไม้ของไมเคิล ลิน ซื้อบัตรเข้าร่วมพิธีชงชาได้ที่แผนกต้อนรับภายในคาเฟ่ในวันนั้น กิจกรรมจะสิ้นสุดก่อนเวลา 14:00 น. เมื่อขนมสำหรับ 150 ท่านหมด"
+        },
+        {
+          "heading": "รางวัลจากการจับฉลาก: วงกลม สามเหลี่ยม สี่เหลี่ยม",
+          "text": "ธีมของ \"พิธีชงชาปีใหม่พร้อมศิลปะและมัทฉะ: วงกลม สามเหลี่ยม และสี่เหลี่ยม\" คือรูปทรงเรขาคณิตสามรูปที่วาดโดยเซ็นไก กิบอน พระภิกษุเซนจากยุคเอโดะ จับฉลากได้หนึ่งใบในพิธีชงชาแต่ละครั้ง และหากคุณจับได้รูปทรงใดรูปทรงหนึ่งเหล่านี้ คุณจะได้รับสินค้าที่ระลึกจากพิพิธภัณฑ์"
+        }
+      ],
+      "sources": [
+        "ศูนย์ศิลปะโทวาดะ: \"พิธีชงชาปีใหม่เริ่มต้นด้วยศิลปะและมัทฉะ\"",
+        "สถานที่ตั้งและข้อมูลสำหรับนักท่องเที่ยวของศูนย์ศิลปะโทวาดะ",
+        "ข้อมูลกิจกรรมที่เกี่ยวข้องกับโทวาโคมิว"
+      ]
+    }
+  }
+}

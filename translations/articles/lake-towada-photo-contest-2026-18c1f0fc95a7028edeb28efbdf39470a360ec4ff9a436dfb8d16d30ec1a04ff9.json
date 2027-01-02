@@ -1,0 +1,174 @@
+{
+  "source": {
+    "slug": "lake-towada-photo-contest-2026",
+    "category": "写真募集",
+    "title": "十和田湖の四季写真コンテストは12月31日必着　39歳以下はオンライン応募も",
+    "summary": "第40回の募集は十和田市全域が撮影対象に含まれます。一般部門はプリントの到着が必要ですが、応募時に39歳以下なら、U39部門にデジタル作品を送れます。",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "start": "2026-11-18",
+    "end": "2026-12-31",
+    "hours": "12月31日（木）必着。締切時刻の記載なし",
+    "venue": "十和田奥入瀬観光機構（一般部門の送付先）・オンライン（U39部門）",
+    "address": "青森県十和田市大字奥瀬字十和田湖畔休屋486",
+    "fee": "一般部門の送料は応募者負担。応募料の記載なし",
+    "booking": "一般は郵送または宅配便、U39は観光機構の案内ページにある専用フォームで応募",
+    "sections": [
+      {
+        "heading": "応募できるのは2026年に撮影した未発表作",
+        "text": "十和田湖周辺の四季が伝わる自然や観光の写真を、プロ・アマを問わず1人10点まで応募できます。撮影範囲には十和田八甲田地区や湖につながる山間部も含まれます。過度な色補正や合成は認められず、人物が写っている場合は本人の同意が必要です。"
+      },
+      {
+        "heading": "年内に届ける方法を部門ごとに確認",
+        "text": "U39部門はファイル転送サービスなどに作品をアップロードし、専用フォームから応募します。一般部門はA4のカラープリントの裏に応募票を貼り、観光機構の「写真コンテスト」係へ。12月31日までに届くよう配送日数を確認してください。プリントは返却されません。"
+      },
+      {
+        "heading": "入賞後の作品の扱い",
+        "text": "入賞作の著作権は撮影者に残ります。応募にあたっては、主催者とその許可を受けた第三者が入賞作を広報などに無償で期限を設けずに使える条件を確認してください。審査結果は2027年1月中旬ごろに発表予定です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田奥入瀬観光機構「第40回 十和田湖の四季写真コンテスト」応募要項・応募票・U39応募窓口",
+        "url": "https://www.towada.travel/events/photo-compe2026"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Photo Submissions",
+      "title": "Lake Towada Four Seasons Photo Contest: Deadline is December 31st. Online submissions are also accepted for those 39 years old and under.",
+      "summary": "The 40th contest includes the entire city of Towada as the subject area. Prints are required for the general category, but those 39 years old and under at the time of submission can submit digital works to the U39 category.",
+      "hours": "Entries must arrive by Thursday, December 31. No specific cutoff time is stated.",
+      "venue": "Towada Oirase Tourism Organization (General Category Submission Address) / Online (U39 Category)",
+      "address": "486, Yasumiya, Towadako-han, Okuze, Towada City, Aomori Prefecture",
+      "fee": "General Category: Shipping costs are the responsibility of the applicant. No application fee specified.",
+      "booking": "General Category: Submit by mail or courier; U39 Category: Submit via the dedicated form on the Tourism Organization's information page.",
+      "sections": [
+        {
+          "heading": "Only unpublished works taken in 2026 are eligible.",
+          "text": "Professional and amateur photographers may each submit up to 10 photos showcasing the four seasons, nature and tourism around Lake Towada. Eligible locations also include the Towada–Hakkoda area and mountainous areas leading to the lake. Excessive colour correction or compositing is not permitted. If people appear in the image, obtain their consent."
+        },
+        {
+          "heading": "Check the submission method by category for delivery by the end of the year.",
+          "text": "For the U39 category, upload your work to a file transfer service and submit it via the dedicated form. For the General category, attach the application form to the back of an A4 color print and send it to the Tourism Organization's \"Photo Contest\" section. Please check the delivery time to ensure it arrives by December 31st. Prints will not be returned."
+        },
+        {
+          "heading": "Handling of winning entries",
+          "text": "The copyright of winning entries remains with the photographer. When submitting, please check the conditions under which the organizer and authorized third parties may use the winning entries for publicity and other purposes free of charge and without time limits. The results of the judging are scheduled to be announced around mid-January 2027."
+        }
+      ],
+      "sources": [
+        "Towada Oirase Tourism Organization \"40th Lake Towada Four Seasons Photo Contest\" Application Guidelines, Application Form, and U39 Application Window"
+      ]
+    },
+    "ko": {
+      "category": "사진 모집",
+      "title": "도와다호의 사계 사진 콘테스트는 12월 31일 필착 39세 이하는 온라인 응모도",
+      "summary": "제40회의 모집은 도와다시 전역이 촬영 대상에 포함됩니다. 일반 부문은 프린트의 도착이 필요합니다만, 응모시에 39세 이하이면, U39 부문에 디지털 작품을 보낼 수 있습니다.",
+      "hours": "12월 31일(목) 필착. 마감 시간의 기재 없음",
+      "venue": "도와다 오이라세 관광 기구(일반 부문의 송부처)·온라인(U39 부문)",
+      "address": "아오모리현 도와다시 대자 오쿠세 자 도와다 호반 휴게소 486",
+      "fee": "일반 부문의 우송료는 응모자 부담. 응모료의 기재 없음",
+      "booking": "일반은 우송 또는 택배, U39는 관광 기구의 안내 페이지에 있는 전용 폼으로 응모",
+      "sections": [
+        {
+          "heading": "응모할 수 있는 것은 2026년에 촬영한 미발표작",
+          "text": "도와다호 주변의 사계절이 전해지는 자연이나 관광의 사진을, 프로·아마를 불문하고 1명 10점까지 응모할 수 있습니다. 촬영 범위에는 도와다 핫코다 지구와 호수로 이어지는 산간부도 포함됩니다. 과도한 색 보정이나 합성은 인정되지 않고, 인물이 비치고 있는 경우는 본인의 동의가 필요합니다."
+        },
+        {
+          "heading": "연내에 전달하는 방법을 부문별로 확인",
+          "text": "U39 부서는 파일 전송 서비스 등에 작품을 업로드하여 전용 양식에서 응모합니다. 일반 부문은 A4의 컬러 프린트의 뒤에 응모표를 붙여, 관광 기구의 「사진 콘테스트」계에. 12월 31일까지 도착하는 배송 일수를 확인하십시오. 인쇄는 반환되지 않습니다."
+        },
+        {
+          "heading": "입상 후 작품 취급",
+          "text": "입상작의 저작권은 촬영자에게 남아 있습니다. 응모에 있어서는, 주최자와 그 허가를 받은 제삼자가 입상작을 홍보 등에 무상으로 기한을 마련하지 않고 사용할 수 있는 조건을 확인해 주세요. 심사 결과는 2027년 1월 중순경에 발표 예정입니다."
+        }
+      ],
+      "sources": [
+        "도와다 오이라세 관광 기구 “제40회 도와다호의 사계 사진 콘테스트” 응모 요항·응모 표·U39 응모 창구"
+      ]
+    },
+    "zh-CN": {
+      "category": "摄影作品征集",
+      "title": "十和田湖四季摄影大赛：截止日期为12月31日。39岁及以下人士可在线投稿。",
+      "summary": "第40届大赛的主题范围为整个十和田市。普通类作品需提交纸质版，但39岁及以下的参赛者可提交电子版作品至U39类。",
+      "hours": "截止日期为12月31日（星期四）。未指定截止日期。",
+      "venue": "十和田奥入濑观光机构（普通类作品提交地址）/ 在线提交（U39类）",
+      "address": "青森县十和田市奥世十和田湖藩安宫486",
+      "fee": "普通类：邮寄费用由参赛者承担。未指定申请费。",
+      "booking": "普通类：邮寄或快递提交；U39类：通过观光机构信息页面上的专用表格提交。",
+      "sections": [
+        {
+          "heading": "仅限2026年拍摄的未发表作品参赛。",
+          "text": "摄影师无论专业或业余，均可提交最多10张照片，展现十和田湖周边四季的自然风光和旅游资源。拍摄区域必须包含十和田-八甲田地区以及通往十和田湖的山区。禁止过度进行色彩校正或合成处理，如照片中出现人物，需事先征得其同意。"
+        },
+        {
+          "heading": "请按类别查看作品提交方式，确保作品在年底前送达。",
+          "text": "U39组别，请将作品上传至文件传输服务平台，并通过指定表格提交。普通组别，请将申请表粘贴在A4彩色打印件背面，并寄送至旅游机构的“摄影比赛”栏目。请确认寄送时间，确保作品在12月31日前送达。打印件恕不退还。"
+        },
+        {
+          "heading": "获奖作品的处理",
+          "text": "获奖作品的版权归摄影师所有。提交作品时，请仔细阅读主办方及授权第三方可免费且无时间限制地将获奖作品用于宣传及其他用途的相关条款。评选结果预计将于2027年1月中旬公布。"
+        }
+      ],
+      "sources": [
+        "十和田奥入濑观光机构“第40届十和田湖四季摄影大赛”报名指南、报名表及U39报名窗口"
+      ]
+    },
+    "zh-TW": {
+      "category": "攝影作品徵集",
+      "title": "十和田湖四季攝影比賽：截止日期為12月31日。 39歲及以下人士可在線上投稿。",
+      "summary": "第40屆大賽的主題範圍為整個十和田市。普通類作品需提交紙本版，但39歲及以下的參賽者可提交電子版作品至U39類。",
+      "hours": "截止日期為12月31日（星期四）。未指定截止日期。",
+      "venue": "十和田奧入瀨觀光機構（普通類作品提交地址）/ 線上提交（U39類）",
+      "address": "青森縣十和田市奧世十和田湖藩安宮486",
+      "fee": "普通類：郵寄費用由參賽者負擔。未指定申請費。",
+      "booking": "普通類：郵寄或快遞提交；U39類：透過觀光機構資訊頁面上的專用表格提交。",
+      "sections": [
+        {
+          "heading": "僅限2026年拍攝的未發表作品參賽。",
+          "text": "攝影師無論專業或業餘，均可提交最多10張照片，展現十和田湖周邊四季的自然風光和旅遊資源。拍攝區域必須包含十和田-八甲田地區以及通往十和田湖的山區。禁止過度進行色彩校正或合成處理，如照片中出現人物，需事先徵得其同意。"
+        },
+        {
+          "heading": "請依類別查看作品提交方式，確保作品在年底前送達。",
+          "text": "U39組別，請將作品上傳至文件傳輸服務平台，並透過指定表格提交。普通組別，請將申請表貼在A4彩色列印件背面，並寄送至旅遊機構的「攝影比賽」欄位。請確認寄送時間，確保作品在12月31日前送達。列印件恕不退還。"
+        },
+        {
+          "heading": "得獎作品的處理",
+          "text": "獲獎作品的版權歸攝影師所有。提交作品時，請仔細閱讀主辦單位及授權第三方可免費且無時間限制地將獲獎作品用於宣傳及其他用途的相關條款。評選結果預計2027年1月中旬公佈。"
+        }
+      ],
+      "sources": [
+        "十和田奧入瀨觀光機構「第40屆十和田湖四季攝影大賽」報名指南、報名表及U39報名窗口"
+      ]
+    },
+    "th": {
+      "category": "การส่งภาพถ่าย",
+      "title": "การประกวดภาพถ่ายสี่ฤดูของทะเลสาบโทวาดะ: กำหนดส่งภายในวันที่ 31 ธันวาคม รับสมัครส่งทางออนไลน์สำหรับผู้ที่มีอายุ 39 ปีลงมา",
+      "summary": "การประกวดครั้งที่ 40 ครอบคลุมพื้นที่เมืองโทวาดะทั้งหมดเป็นหัวข้อ สำหรับประเภททั่วไป ต้องส่งภาพพิมพ์ แต่ผู้ที่มีอายุ 39 ปีหรือต่ำกว่า ณ เวลาที่ส่งผลงาน สามารถส่งผลงานดิจิทัลในประเภท U39 ได้",
+      "hours": "กำหนดส่งภายในวันที่ 31 ธันวาคม (วันพฤหัสบดี) ไม่มีการระบุวันปิดรับสมัคร",
+      "venue": "องค์การส่งเสริมการท่องเที่ยวโทวาดะ โออิราเสะ (ที่อยู่สำหรับส่งผลงานประเภททั่วไป) / ส่งออนไลน์ (ประเภท U39)",
+      "address": "486 ถนนยาซูมิยะ ตำบลโทวาดาโกะ อำเภอโอคุเซะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ประเภททั่วไป: ผู้สมัครเป็นผู้รับผิดชอบค่าใช้จ่ายในการจัดส่ง ไม่มีการระบุค่าธรรมเนียมการสมัคร",
+      "booking": "ประเภททั่วไป: ส่งทางไปรษณีย์หรือบริการจัดส่งพัสดุ; ประเภท U39: ส่งผ่านแบบฟอร์มเฉพาะในหน้าข้อมูลขององค์การส่งเสริมการท่องเที่ยว",
+      "sections": [
+        {
+          "heading": "เฉพาะผลงานที่ยังไม่ได้รับการตีพิมพ์และถ่ายในปี 2026 เท่านั้นที่มีสิทธิ์",
+          "text": "ช่างภาพสามารถส่งภาพได้สูงสุด 10 ภาพ ไม่ว่าจะเป็นมืออาชีพหรือมือสมัครเล่น โดยต้องแสดงให้เห็นถึงธรรมชาติและแหล่งท่องเที่ยวในสี่ฤดูกาลรอบทะเลสาบโทวาดะ พื้นที่ถ่ายภาพต้องครอบคลุมบริเวณโทวาดะ-ฮักโคดะ และพื้นที่ภูเขาที่นำไปสู่ทะเลสาบ ไม่อนุญาตให้มีการปรับแต่งสีหรือตัดต่อภาพมากเกินไป และต้องได้รับความยินยอมหากมีบุคคลปรากฏในภาพ"
+        },
+        {
+          "heading": "ตรวจสอบวิธีการส่งผลงานตามหมวดหมู่เพื่อให้ส่งได้ภายในสิ้นปี",
+          "text": "สำหรับหมวดหมู่ U39 ให้อัปโหลดผลงานของคุณไปยังบริการถ่ายโอนไฟล์และส่งผ่านแบบฟอร์มที่กำหนด สำหรับหมวดหมู่ทั่วไป ให้แนบแบบฟอร์มใบสมัครไว้ด้านหลังภาพพิมพ์สีขนาด A4 และส่งไปยังส่วน \"การประกวดภาพถ่าย\" ขององค์การการท่องเที่ยว โปรดตรวจสอบเวลาจัดส่งเพื่อให้แน่ใจว่าผลงานจะมาถึงภายในวันที่ 31 ธันวาคม จะไม่ส่งคืนภาพพิมพ์"
+        },
+        {
+          "heading": "การจัดการผลงานที่ชนะการประกวด",
+          "text": "ลิขสิทธิ์ของผลงานที่ชนะการประกวดจะยังคงเป็นของช่างภาพ เมื่อส่งผลงาน โปรดตรวจสอบเงื่อนไขที่ผู้จัดงานและบุคคลที่สามที่ได้รับอนุญาตอาจใช้ผลงานที่ชนะการประกวดเพื่อการประชาสัมพันธ์และวัตถุประสงค์อื่น ๆ โดยไม่คิดค่าใช้จ่ายและไม่มีกำหนดเวลา ผลการตัดสินมีกำหนดประกาศประมาณกลางเดือนมกราคม 2027"
+        }
+      ],
+      "sources": [
+        "องค์กรการท่องเที่ยวโทวาดะ โออิราเสะ \"การประกวดภาพถ่ายสี่ฤดูทะเลสาบโทวาดะ ครั้งที่ 40\" แนวทางการสมัคร แบบฟอร์มใบสมัคร และช่วงเวลารับสมัคร U39"
+      ]
+    }
+  }
+}

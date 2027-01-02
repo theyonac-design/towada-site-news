@@ -1,0 +1,128 @@
+{
+  "source": {
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "slug": "towada-energy-hiroba-20270207",
+    "category": "体験・学習",
+    "title": "十和田湖冬物語でエネルギーのひろば ひみつ研究所　2月7日",
+    "summary": "休屋の一の宮休憩所で、クイズや体験を通してエネルギーを学べる企画が行われます。",
+    "start": "2027-02-07",
+    "end": "2027-02-07",
+    "startTime": "11:00",
+    "endTime": "20:00",
+    "hours": "11:00～20:00",
+    "venue": "一の宮休憩所（信州屋1階）",
+    "address": "青森県十和田市奥瀬字十和田湖畔休屋（冬物語会場内）",
+    "fee": "参加料金は公式案内に記載なし",
+    "booking": "詳細は公式開催案内を確認",
+    "sections": [
+      {
+        "heading": "クイズや体験コーナーで学ぶ",
+        "text": "第29回十和田湖冬物語の2月7日の企画です。エネレンジャーズのキャラクターとともに、エネルギーについて知ることができます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田湖冬物語実行委員会・公式開催案内",
+        "url": "https://towadako-fes.com/winter/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Experience & Learning",
+      "title": "Energy Plaza Secret Research Institute at Lake Towada Winter Festival, February 7th",
+      "summary": "An event where you can learn about energy through quizzes and experiences will be held at the Ichinomiya Rest Area in Yasumiya.",
+      "hours": "11:00-20:00",
+      "venue": "Ichinomiya Rest Area (Shinshuya 1st Floor)",
+      "address": "Yasumiya, Lake Towada, Okuse, Towada City, Aomori Prefecture (within the Winter Story venue)",
+      "fee": "Participation fee not listed in the official guide",
+      "booking": "Check the official event guide for details",
+      "sections": [
+        {
+          "heading": "Learn through quizzes and experience corners",
+          "text": "This is an event for February 7th at the 29th Lake Towada Winter Festival. Learn about energy with the characters of the Enerangers."
+        }
+      ],
+      "sources": [
+        "Lake Towada Winter Festival Executive Committee - Official Event Announcement"
+      ]
+    },
+    "ko": {
+      "category": "체험·학습",
+      "title": "도와다 호 겨울 이야기에서 에너지의 광장 비밀 연구소 2월 7일",
+      "summary": "휴게소의 이치노미야 휴게소에서, 퀴즈나 체험을 통해 에너지를 배울 수 있는 기획이 행해집니다.",
+      "hours": "11:00～20:00",
+      "venue": "이치노미야 휴게소(신슈야 1층)",
+      "address": "아오모리현 도와다시 오쿠세자 도와다 호반 휴게소(겨울 이야기 회장내)",
+      "fee": "참가 요금은 공식 안내에 기재 없음",
+      "booking": "자세한 것은 공식 개최 안내를 확인",
+      "sections": [
+        {
+          "heading": "퀴즈와 체험 코너에서 배우기",
+          "text": "제29회 도와다호 겨울 이야기의 2월 7일의 기획입니다. 에너 레인저스 캐릭터와 함께 에너지에 대해 알 수 있습니다."
+        }
+      ],
+      "sources": [
+        "도와다호 겨울 이야기 실행 위원회·공식 개최 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "体验与学习",
+      "title": "十和田湖能量广场秘密研究所冬季故事，2月7日",
+      "summary": "在安宫市一之宫休息区将举办一场通过问答和体验来学习能量的活动。",
+      "hours": "11:00-20:00",
+      "venue": "一之宫休息区（信州屋1楼）",
+      "address": "青森县十和田市奥濑十和田湖畔安宫（冬季故事会场内）",
+      "fee": "官方指南中未列出参与费用",
+      "booking": "详情请查看官方活动指南",
+      "sections": [
+        {
+          "heading": "通过问答和体验角学习",
+          "text": "这是2月7日举行的第29届十和田湖冬季故事会活动。与能量战队（Enerangers）的角色一起了解能量。"
+        }
+      ],
+      "sources": [
+        "十和田湖冬季故事执行委员会 - 活动公告"
+      ]
+    },
+    "zh-TW": {
+      "category": "體驗與學習",
+      "title": "十和田湖能量廣場秘密研究所冬季故事，2月7日",
+      "summary": "在安宮市一之宮休息區將舉辦一場透過問答和體驗來學習能量的活動。",
+      "hours": "11:00-20:00",
+      "venue": "一之宮休息區（信州屋1樓）",
+      "address": "青森縣十和田市奧瀨十和田湖畔安宮（冬季故事會場內）",
+      "fee": "官方指南中未列出參與費用",
+      "booking": "詳情請查看官方活動指南",
+      "sections": [
+        {
+          "heading": "透過問答與體驗角學習",
+          "text": "這是2月7日舉行的第29屆十和田湖冬季故事會活動。與能量戰隊（Enerangers）的角色一起了解能量。"
+        }
+      ],
+      "sources": [
+        "十和田湖冬季故事執行委員會 - 活動公告"
+      ]
+    },
+    "th": {
+      "category": "ประสบการณ์และการเรียนรู้",
+      "title": "สถาบันวิจัยลับพลังงาน ณ ทะเลสาบโทวาดะ เรื่องราวฤดูหนาว 7 กุมภาพันธ์",
+      "summary": "กิจกรรมที่คุณสามารถเรียนรู้เกี่ยวกับพลังงานผ่านแบบทดสอบและประสบการณ์ จะจัดขึ้นที่จุดพักรถอิจิโนมิยะ ในยาซูมิยะ",
+      "hours": "11:00-20:00",
+      "venue": "จุดพักรถอิจิโนมิยะ (ชั้น 1 ชินชูยะ)",
+      "address": "ยาสุมิยะ ทะเลสาบโทวาดะ โอคุเสะ เมืองโทวาดะ จังหวัดอาโอโมริ (ภายในบริเวณงาน Winter Story)",
+      "fee": "ค่าธรรมเนียมการเข้าร่วมไม่ได้ระบุไว้ในคู่มืออย่างเป็นทางการ",
+      "booking": "ตรวจสอบรายละเอียดเพิ่มเติมได้ในคู่มืออย่างเป็นทางการ",
+      "sections": [
+        {
+          "heading": "เรียนรู้ผ่านแบบทดสอบและมุมประสบการณ์",
+          "text": "กิจกรรมนี้จัดขึ้นในวันที่ 7 กุมภาพันธ์ ในงาน Towada Lake Winter Story ครั้งที่ 29 เรียนรู้เกี่ยวกับพลังงานกับตัวละคร Enerangers"
+        }
+      ],
+      "sources": [
+        "คณะกรรมการบริหารงานเทศกาลฤดูหนาวทะเลสาบโทวาดะ - ประกาศอย่างเป็นทางการ"
+      ]
+    }
+  }
+}

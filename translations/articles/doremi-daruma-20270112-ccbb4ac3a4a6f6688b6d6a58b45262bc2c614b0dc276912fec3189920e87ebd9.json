@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "doremi-daruma-20270112",
+    "category": "子育て",
+    "title": "手形・足形でだるまのアート　1月12日にまるくこども園で",
+    "summary": "ドレミサークルの1月の手形・足形アートは「だるまさんの」がテーマです。新年に子どもの成長を形に残せます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "hours": "活動の開始時刻はセンターへご確認ください。",
+    "venue": "まるくこども園 ドレミルーム",
+    "address": "青森県十和田市深持字佐々木平234-1",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "園のホームページで予約状況を確認。",
+    "sections": [
+      {
+        "heading": "開始時刻を予約時に確認",
+        "text": "この日は通常の室内遊びとは活動開始時刻が異なります。部屋が開く9時30分とは区別して、参加する時間を園に確認してからお出かけください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "まるくこども園のホームページで「子育て支援センター」を開くと、当日の活動内容と予約状況を確認できます。申し込みはできるだけ同ページから。問い合わせは0176-25-7015へ。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "まるくこども園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_maruku.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Handprint and footprint Daruma art at Maruku Children's Garden on January 12th",
+      "summary": "The theme for the January handprint and footprint art at the Doremi Circle is \"Daruma-san.\" You can create a lasting record of your child's growth in the new year.",
+      "hours": "Please check with the center for the start time of the activity.",
+      "venue": "Maruku Children's Garden Doremi Room",
+      "address": "234-1 Sasakidaira, Fukamochi, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Check the reservation status on the garden's website.",
+      "sections": [
+        {
+          "heading": "Please confirm the start time when making a reservation.",
+          "text": "The activity start time on this day is different from the usual indoor play time. Please confirm the participation time with the nursery school before coming, distinct from the 9:30 AM when the room opens."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "You can check the day's activities and reservation status by opening \"Childcare Support Center\" on the Maruku Children's Garden website. Please apply from that page whenever possible. For inquiries, please call 0176-25-7015."
+        }
+      ],
+      "sources": [
+        "Maruku Children's Garden/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "손도장과 발도장으로 다루마 그림 만들기: 1월 12일 마루쿠 어린이집",
+      "summary": "도레미 서클의 1월의 손도장・족형 아트는 「다루마씨의」가 테마입니다. 새해에 아이의 성장을 형태로 남길 수 있습니다.",
+      "hours": "활동 시작 시간은 센터로 확인하십시오.",
+      "venue": "마루코 어린이원 도레미룸",
+      "address": "아오모리현 도와다시 후카치자 사사키히라 234-1",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "원의 홈페이지에서 예약 상황을 확인.",
+      "sections": [
+        {
+          "heading": "예약 시간 예약시 확인",
+          "text": "이 날은 통상의 실내 놀이와는 활동 개시 시각이 다릅니다. 방이 열리는 9시 30분과는 구별해, 참가하는 시간을 원에 확인하고 나서 외출해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "마루쿠도 아이원의 홈페이지에서 「육아 지원 센터」를 열면, 당일의 활동 내용과 예약 상황을 확인할 수 있습니다. 신청은 가능한 한 동 페이지로부터. 문의는 0176-25-7015에."
+        }
+      ],
+      "sources": [
+        "마루코 어린이원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "1月12日在丸久儿童花园举办手印和脚印达摩艺术活动",
+      "summary": "1月份在多蕾米圈举办的手印和脚印艺术活动的主题是“达摩先生”。您可以为孩子在新的一年里留下珍贵的成长记录。",
+      "hours": "请向中心确认活动开始时间。",
+      "venue": "丸久儿童花园 Doremi 房间",
+      "address": "青森县十和田市深持笹木平234-1",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "请在花园官网查询预约状态。",
+      "sections": [
+        {
+          "heading": "预约时请确认开始时间。",
+          "text": "当日活动开始时间与通常的室内游玩时间不同。请在前往之前与幼儿园确认参与时间，与房间开放时间（上午9:30）不同。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "您可以通过丸久儿童花园官网的“儿童保育支援中心”查看当日活动及预约状态。请尽可能通过该页面进行预约。如有疑问，请致电0176-25-7015。"
+        }
+      ],
+      "sources": [
+        "丸久儿童花园/托儿所支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "1月12日在丸久兒童花園舉辦手印與腳印達摩藝術活動",
+      "summary": "1月在多蕾米圈舉辦的手印和腳印藝術活動的主題是「達摩先生」。您可以為孩子在新的一年留下珍貴的成長記錄。",
+      "hours": "請向中心確認活動開始時間。",
+      "venue": "丸久兒童花園 Doremi 房間",
+      "address": "青森縣十和田市深持笹木平234-1",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "請在庭園官網查詢預約狀態。",
+      "sections": [
+        {
+          "heading": "預約時請確認開始時間。",
+          "text": "當日活動開始時間與平常的室內遊玩時間不同。請在前往前與幼兒園確認參與時間，與房間開放時間（上午9:30）不同。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "您可以透過丸久兒童花園官網的「兒童照顧支援中心」查看當日活動及預約狀態。請盡可能透過該頁面進行預約。如有疑問，請致電0176-25-7015。"
+        }
+      ],
+      "sources": [
+        "丸久兒童花園/托兒所支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "ศิลปะดารุมะจากรอยมือและรอยเท้าที่สวนเด็กมารุคุ วันที่ 12 มกราคม",
+      "summary": "หัวข้อสำหรับศิลปะรอยมือและรอยเท้าในเดือนมกราคมที่ Doremi Circle คือ \"ดารุมะซัง\" คุณสามารถสร้างบันทึกที่ยั่งยืนของการเติบโตของลูกน้อยของคุณในปีใหม่ได้",
+      "hours": "กรุณาติดต่อศูนย์เพื่อสอบถามเวลาเริ่มกิจกรรม",
+      "venue": "สวนเด็กมารุคุ ห้องโดเรมิ",
+      "address": "234-1 ซาซากิไดระ ฟุคาโมจิ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "ตรวจสอบสถานะการจองได้ที่เว็บไซต์ของสวน",
+      "sections": [
+        {
+          "heading": "กรุณายืนยันเวลาเริ่มต้นเมื่อทำการจอง",
+          "text": "เวลาเริ่มต้นกิจกรรมในวันนี้จะแตกต่างจากเวลาเล่นในร่มปกติ กรุณายืนยันเวลาเข้าร่วมกับโรงเรียนอนุบาลก่อนมา ซึ่งแตกต่างจากเวลา 9:30 น. ที่ห้องเปิด"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "คุณสามารถตรวจสอบกิจกรรมประจำวันและสถานะการจองได้โดยเปิด \"ศูนย์สนับสนุนการดูแลเด็ก\" บนเว็บไซต์ของสวนเด็กมารุคุ กรุณาสมัครจากหน้านั้นทุกครั้งที่ทำได้ สำหรับสอบถามข้อมูลเพิ่มเติม กรุณาโทร 0176-25-7015"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของสวนเด็ก/ศูนย์สนับสนุนการดูแลเด็กมารุคุ (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

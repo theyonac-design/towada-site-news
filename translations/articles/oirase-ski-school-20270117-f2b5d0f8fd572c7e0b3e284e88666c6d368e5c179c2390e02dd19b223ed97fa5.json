@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "oirase-ski-school-20270117",
+    "category": "スポーツ",
+    "title": "奥入瀬渓流温泉スキー場のレベルアップスキー教室　1月17日、小学生以上の市民対象",
+    "summary": "十和田市スキー協会が参加者を募集しています。講習料は1日1,000円で、リフト券は別に必要です。17日は1月の初回です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "hours": "開始時刻と集合場所は協会にご確認ください。",
+    "venue": "奥入瀬渓流温泉スキー場",
+    "address": "青森県十和田市法量焼山64-122",
+    "fee": "1日1,000円、リフト券別。",
+    "booking": "1月13日（水）までに広報の二次元コードから申し込み。募集定員15人。",
+    "sections": [
+      {
+        "heading": "対象と日程を確認",
+        "text": "十和田市内に住む小学生以上の方が対象です。開催日は1月17日と24日のいずれも日曜日です。申し込み時に参加する日と、必要な用具について確認してください。"
+      },
+      {
+        "heading": "広報の申し込み欄を開く",
+        "text": "広報とわだ1月号18ページの左下にある「レベルアップスキー教室」の二次元コードを使用してください。同じページの別の講習のコードと取り違えないよう、見出しが目印です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市スキー協会「広報とわだ」2027年1月号・18ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=10"
+      },
+      {
+        "name": "十和田奥入瀬観光機構・奥入瀬渓流温泉スキー場",
+        "url": "https://www.towada.travel/local/oirase-gorge-onsen-skiarea"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Sports",
+      "title": "Oirase Keiryu Onsen Ski Resort Level-Up Ski Class, January 17th, for citizens aged elementary school and above",
+      "summary": "Towada City Ski Association is recruiting participants. The lesson fee is 1,000 yen per day; a lift ticket is required separately. The 17th is the first session in January.",
+      "hours": "Please confirm the start time and meeting place with the association.",
+      "venue": "Oirase Keiryu Onsen Ski Resort",
+      "address": "64-122 Horyo Yakiyama, Towada City, Aomori Prefecture",
+      "fee": "1,000 yen per day, lift ticket not included.",
+      "booking": "Apply by Wednesday, January 13th using the QR code in the public relations magazine. Limited to 15 participants.",
+      "sections": [
+        {
+          "heading": "Check eligibility and dates.",
+          "text": "Open to elementary school students and older residing in Towada City. The event will be held on Sundays, January 17th and 24th. Please confirm the date you wish to participate and the necessary equipment when applying."
+        },
+        {
+          "heading": "Open the application section in the public relations magazine.",
+          "text": "Use the QR code for \"Level Up Ski Class\" located in the lower left corner of page 18 of the January issue of Towada Public Relations. The heading is a guide to avoid confusing it with the code for another course on the same page."
+        }
+      ],
+      "sources": [
+        "Towada City Ski Association \"Towada Public Relations\" January 2027 issue, page 18",
+        "Towada Oirase Tourism Organization - Oirase Keiryu Onsen Ski Resort"
+      ]
+    },
+    "ko": {
+      "category": "스포츠",
+      "title": "오이라세 계류 온천 스키장의 레벨 업 스키 교실 1월 17일, 초등학생 이상의 시민 대상",
+      "summary": "도와다시 스키 협회가 참가자를 모집하고 있습니다. 강습료는 1일 1,000엔으로, 리프트권은 별도로 필요합니다. 17일은 1월의 첫회입니다.",
+      "hours": "시작 시간과 집합 장소는 협회에 확인하십시오.",
+      "venue": "오이라세 계류 온천 스키장",
+      "address": "아오모리현 도와다시 법량 야마야마 64-122",
+      "fee": "1일 1,000엔, 리프트권별.",
+      "booking": "1월 13일(수)까지 홍보의 2차원 코드로부터 신청. 모집 정원 15명.",
+      "sections": [
+        {
+          "heading": "대상 및 일정 확인",
+          "text": "도와다시내에 사는 초등학생 이상이 대상입니다. 개최일은 1월 17일과 24일 모두 일요일입니다. 신청시에 참가하는 날과 필요한 공구에 대해 확인하십시오."
+        },
+        {
+          "heading": "홍보 신청란 열기",
+          "text": "홍보와 와다 1월호 18페이지의 좌하에 있는 「레벨 업 스키 교실」의 2차원 코드를 사용해 주세요. 같은 페이지의 다른 강습의 코드와 틀리지 않게, 표제가 표지입니다."
+        }
+      ],
+      "sources": [
+        "도와다시 스키 협회 「홍보와 와다」2027년 1월호・18페이지",
+        "도와다 오이라세 관광 기구·오쿠이세 계류 온천 스키장"
+      ]
+    },
+    "zh-CN": {
+      "category": "体育",
+      "title": "奥入濑溪流温泉滑雪场进阶滑雪班，1月17日开课，面向小学生及以上年龄段市民",
+      "summary": "十和田市滑雪协会正在招募学员。课程费用为每日1000日元，需另购缆车票。1月17日为第一期课程。",
+      "hours": "请与协会确认课程开始时间和集合地点。",
+      "venue": "奥入濑溪流温泉滑雪场",
+      "address": "青森县十和田市法凉山 64-122",
+      "fee": "每日1000日元，不含缆车票。",
+      "booking": "请于1月13日（周三）前使用宣传杂志上的二维码报名。名额仅限15人。",
+      "sections": [
+        {
+          "heading": "查看报名资格及日期。",
+          "text": "面向居住在十和田市的小学生及以上人士开放。活动将于1月17日和24日（周日）举行。请在申请时确认您希望参加的日期以及所需装备。"
+        },
+        {
+          "heading": "请在公关杂志上查找申请信息。",
+          "text": "请扫描位于《十和田公关》1月刊第18页左下角的“进阶滑雪课程”二维码。标题仅供参考，避免与同一页上其他课程的二维码混淆。"
+        }
+      ],
+      "sources": [
+        "十和田市滑雪协会《十和田公关》2027年1月刊，第18页",
+        "十和田奥入濑观光机构 - 奥入濑溪流温泉滑雪场"
+      ]
+    },
+    "zh-TW": {
+      "category": "體育",
+      "title": "奧入瀨溪流溫泉滑雪場進階滑雪班，1月17日開課，專為小學生及以上年齡層市民",
+      "summary": "十和田市滑雪協會正在招募學員。課程費用為每日1000日元，需另購纜車票。 1月17日為第一期課程。",
+      "hours": "請與協會確認課程開始時間和集合地點。",
+      "venue": "奧入瀨溪流溫泉滑雪場",
+      "address": "青森縣十和田市法涼山 64-122",
+      "fee": "每日1000日元，不含纜車票。",
+      "booking": "請於1月13日（週三）前使用宣傳雜誌上的二維碼報名。名額僅限15人。",
+      "sections": [
+        {
+          "heading": "查看報名資格及日期。",
+          "text": "開放給居住在十和田市的小學生以上人士。活動將於1月17日和24日（週日）舉行。請在申請時確認您希望參加的日期以及所需裝備。"
+        },
+        {
+          "heading": "請在公關雜誌上尋找申請資訊。",
+          "text": "請掃描位於《十和田公關》1月刊第18頁左下角的「進階滑雪課程」二維碼。標題僅供參考，避免與同一頁其他課程的二維碼混淆。"
+        }
+      ],
+      "sources": [
+        "十和田市滑雪協會《十和田公關》2027年1月刊，第18頁",
+        "十和田奧入瀨觀光機構 - 奧入瀨溪流溫泉滑雪場"
+      ]
+    },
+    "th": {
+      "category": "กีฬา",
+      "title": "คลาสเรียนสกีระดับขั้นสูง รีสอร์ทสกีโออิราเสะ เคียริว ออนเซ็น วันที่ 17 มกราคม สำหรับประชาชนอายุตั้งแต่ประถมศึกษาขึ้นไป",
+      "summary": "สมาคมสกีเมืองโทวาดะกำลังรับสมัครผู้เข้าร่วม ค่าเรียน 1,000 เยนต่อวัน ต้องซื้อตั๋วลิฟต์แยกต่างหาก วันที่ 17 เป็นรอบแรกของเดือนมกราคม",
+      "hours": "โปรดยืนยันเวลาเริ่มต้นและสถานที่นัดพบกับสมาคม",
+      "venue": "รีสอร์ทสกีโออิราเสะ เคียริว ออนเซ็น",
+      "address": "64-122 โฮริโย ยากิยามะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "1,000 เยนต่อวัน ไม่รวมตั๋วลิฟต์",
+      "booking": "สมัครภายในวันพุธที่ 13 มกราคม โดยใช้คิวอาร์โค้ดในนิตยสารประชาสัมพันธ์ จำกัดจำนวนผู้เข้าร่วม 15 คน",
+      "sections": [
+        {
+          "heading": "ตรวจสอบคุณสมบัติและวันที่",
+          "text": "เปิดรับสมัครนักเรียนระดับประถมศึกษาขึ้นไปที่อาศัยอยู่ในเมืองโทวาดะ กิจกรรมจะจัดขึ้นในวันอาทิตย์ที่ 17 และ 24 มกราคม โปรดยืนยันวันที่ต้องการเข้าร่วมและอุปกรณ์ที่จำเป็นเมื่อสมัคร"
+        },
+        {
+          "heading": "เปิดส่วนการสมัครในนิตยสารประชาสัมพันธ์",
+          "text": "ใช้คิวอาร์โค้ดสำหรับ \"Level Up Ski Class\" ที่อยู่มุมล่างซ้ายของหน้า 18 ในนิตยสารประชาสัมพันธ์เมืองโทวาดะฉบับเดือนมกราคม หัวข้อเป็นเพียงแนวทางเพื่อหลีกเลี่ยงความสับสนกับโค้ดของหลักสูตรอื่นในหน้าเดียวกัน"
+        }
+      ],
+      "sources": [
+        "สมาคมสกีเมืองโทวาดะ \"ฝ่ายประชาสัมพันธ์โทวาดะ\" ฉบับเดือนมกราคม 2027 หน้า 18",
+        "องค์การท่องเที่ยวโทวาดะโออิราเสะ - รีสอร์ทสกีโออิราเสะเคียริวออนเซ็น"
+      ]
+    }
+  }
+}

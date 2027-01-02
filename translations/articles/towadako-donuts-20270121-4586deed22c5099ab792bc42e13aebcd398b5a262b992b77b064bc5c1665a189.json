@@ -1,0 +1,160 @@
+{
+  "source": {
+    "slug": "towadako-donuts-20270121",
+    "category": "子育て",
+    "title": "とわだこ中央保育園で揚げないドーナツ作り　1月21日は6組限定",
+    "summary": "餅とホットケーキミックスを材料に使う「もちもちドーナツ」の調理体験です。午前10時から始まります。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "startTime": "10:00",
+    "hours": "10:00開始。終了時刻の記載なし",
+    "venue": "とわだこ中央保育園 地域子育て支援センター",
+    "address": "青森県十和田市奥瀬字中平211",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要予約、6組限定。",
+    "sections": [
+      {
+        "heading": "エプロンと三角巾を用意",
+        "text": "調理に使うエプロンと三角巾をお持ちください。調理体験の対象年齢や食材について確認したいことがあれば、参加予約の前にセンターへお問い合わせください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "予約はとわだこ中央保育園の支援センター（0176-70-3062）へ。開放時間は祝日を除く月曜から金曜の9時～16時です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "とわだこ中央保育園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_towadakotyuou.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "No-fry donut making at Towadako Chuo Nursery School: Limited to 6 groups on January 21st",
+      "summary": "A cooking experience making \"chewy donuts\" using mochi and pancake mix. Starts at 10:00 AM.",
+      "hours": "Starts at 10:00 AM. End time not specified.",
+      "venue": "Towadako Chuo Nursery School Community Childcare Support Center",
+      "address": "211 Nakadaira, Okuse, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Reservation required, limited to 6 groups.",
+      "sections": [
+        {
+          "heading": "Please bring an apron and headscarf.",
+          "text": "Please bring an apron and headscarf for cooking. If you have any questions about the target age or ingredients for the cooking experience, please contact the center before making a reservation."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "Reservations should be made at the Towadako Chuo Nursery School Support Center (0176-70-3062). Opening hours are 9:00 AM to 4:00 PM, Monday through Friday, excluding holidays."
+        }
+      ],
+      "sources": [
+        "Towada Central Nursery School/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "도와다코 중앙 보육원에서 튀김 없는 도넛 만들기 1월 21일은 6조 한정",
+      "summary": "떡과 핫 케이크 믹스를 재료로 사용하는 「떡도치 도넛」의 조리 체험입니다. 오전 10시부터 시작됩니다.",
+      "hours": "10:00 시작. 종료 시간의 기재 없음",
+      "venue": "도와다코 중앙 보육원 지역 육아 지원 센터",
+      "address": "아오모리현 도와다시 오쿠세자 나카히라 211",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "예약 필요, 6 세트 한정.",
+      "sections": [
+        {
+          "heading": "앞치마와 삼각건을 준비",
+          "text": "조리에 사용하는 앞치마와 삼각건을 가지고 가십시오. 조리 체험의 대상 연령이나 재료에 대해 확인하고 싶은 경우는, 참가 예약 전에 센터에 문의해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "예약은 도와다코 중앙 보육원의 지원 센터(0176-70-3062)에. 개방 시간은 공휴일을 제외한 월요일부터 금요일 9시~16시입니다."
+        }
+      ],
+      "sources": [
+        "도와다코 중앙 보육원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "十和田湖中央幼儿园无油炸甜甜圈制作体验：1月21日，限6组。",
+      "summary": "使用麻糬和煎饼粉制作“软糯甜甜圈”的烹饪体验。上午10:00开始。",
+      "hours": "上午10:00开始，结束时间未定。",
+      "venue": "十和田湖中央幼儿园社区儿童保育支援中心",
+      "address": "青森县十和田市奥濑中平211号",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "需预约，限6组。",
+      "sections": [
+        {
+          "heading": "请自带围裙和头巾。",
+          "text": "请自带围裙和头巾参加烹饪体验。如果您对烹饪体验的目标年龄或食材有任何疑问，请在预约前联系中心。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "请在十和田湖中央幼儿园支援中心（0176-70-3062）进行预约。办公时间为周一至周五上午9:00至下午4:00（节假日除外）。"
+        }
+      ],
+      "sources": [
+        "十和田中央托儿所/儿童保育支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "十和田湖中央幼兒園無炸甜甜圈製作體驗：1月21日，限6組。",
+      "summary": "使用麻糬和煎餅粉製作「軟糯甜甜圈」的烹飪體驗。上午10:00開始。",
+      "hours": "上午10:00開始，結束時間未定。",
+      "venue": "十和田湖中央幼兒園社區兒童照顧支援中心",
+      "address": "青森縣十和田市奧瀨中平211號",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "需預約，限6組。",
+      "sections": [
+        {
+          "heading": "請自備圍裙和頭巾。",
+          "text": "請自備圍裙和頭巾參加烹飪體驗。如果您對烹飪體驗的目標年齡或食材有任何疑問，請在預約前聯繫中心。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "請於十和田湖中央幼兒園支援中心（0176-70-3062）預約。辦公時間為週一至週五上午9:00至下午4:00（假日除外）。"
+        }
+      ],
+      "sources": [
+        "十和田中央托兒所/兒童照顧支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "การทำโดนัทแบบไม่ทอดที่โรงเรียนอนุบาลโทวาดาโกะ ชูโอ: จำกัดเพียง 6 กลุ่ม ในวันที่ 21 มกราคม",
+      "summary": "ประสบการณ์การทำอาหาร \"โดนัทเหนียวนุ่ม\" โดยใช้แป้งโมจิและแป้งแพนเค้ก เริ่มเวลา 10:00 น.",
+      "hours": "เริ่มเวลา 10:00 น. ไม่ระบุเวลาสิ้นสุด",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กชุมชนโรงเรียนอนุบาลโทวาดาโกะ ชูโอ",
+      "address": "211 นากาไดระ โอคุเสะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "ต้องจองล่วงหน้า จำกัดเพียง 6 กลุ่ม",
+      "sections": [
+        {
+          "heading": "โปรดนำผ้ากันเปื้อนและผ้าคลุมศีรษะมาด้วย",
+          "text": "โปรดนำผ้ากันเปื้อนและผ้าคลุมศีรษะมาด้วยสำหรับการทำอาหาร หากมีข้อสงสัยเกี่ยวกับช่วงอายุที่เหมาะสมหรือส่วนผสมสำหรับประสบการณ์การทำอาหาร โปรดติดต่อศูนย์ก่อนทำการจอง"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "การจองควรทำที่ศูนย์สนับสนุนโรงเรียนอนุบาลโทวาดาโกะ ชูโอ (0176-70-3062) เวลาทำการ 9:00 น. - 16:00 น. วันจันทร์ - วันศุกร์ ยกเว้นวันหยุดนักขัตฤกษ์"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของโรงเรียนอนุบาลกลางโทวาดะ/ศูนย์สนับสนุนการดูแลเด็ก (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

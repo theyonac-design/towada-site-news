@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-inbody-20270120",
+    "category": "暮らし・健康",
+    "title": "筋肉量や体脂肪率を測れる体組成計、十和田市保健センターで1月20日に無料開放",
+    "summary": "市の体組成計「Inbody」の無料開放日です。筋肉量や体脂肪率を知りたい方が利用できます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "startTime": "09:30",
+    "endTime": "16:00",
+    "hours": "09:30～16:00",
+    "venue": "十和田市保健センター",
+    "address": "青森県十和田市西十三番町4-37",
+    "fee": "無料",
+    "booking": "予約の要否は市健康増進課へご確認ください。",
+    "sections": [
+      {
+        "heading": "測定できない場合があります",
+        "text": "市の案内ではペースメーカーを装着している方は測定できません。利用条件について確認したい方は、来場前に市健康増進課（0176-51-6791）へお問い合わせください。"
+      },
+      {
+        "heading": "栄養相談とは別の日程",
+        "text": "体組成計の開放は1月20日（水）です。同じ保健センターで行う栄養相談は1月13日（水）で、1月8日（金）までに予約が必要です。食生活について相談したい方は日程にご注意ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市健康増進課「広報とわだ」2027年1月号・23ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+      },
+      {
+        "name": "十和田市・保健センター所在地（健康増進課の案内）",
+        "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Lifestyle & Health",
+      "title": "Body composition analyzers that can measure muscle mass and body fat percentage will be available for free at the Towada City Health Center on January 20th.",
+      "summary": "This is a free day for using the city's \"Inbody\" body composition analyzer. It's available for anyone who wants to know their muscle mass and body fat percentage.",
+      "hours": "09:30-16:00",
+      "venue": "Towada City Health Center",
+      "address": "4-37 Nishi-Jusanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "Please check with the City Health Promotion Division regarding reservation requirements.",
+      "sections": [
+        {
+          "heading": "Measurement may not be possible in some cases.",
+          "text": "According to the city's guidelines, individuals with pacemakers cannot be measured. If you would like to confirm the usage conditions, please contact the City Health Promotion Division (0176-51-6791) before visiting."
+        },
+        {
+          "heading": "This is a different date from the nutrition consultation.",
+          "text": "The body composition analyzer will be open on January 20th (Wednesday). Nutrition consultations, held at the same health center, will be on January 13th (Wednesday), and reservations are required by January 8th (Friday). Please pay attention to the dates if you wish to consult about your diet."
+        }
+      ],
+      "sources": [
+        "Towada City Health Promotion Division, \"Towada Public Relations\" January 2027 issue, page 23.",
+        "Towada City Health Center Location (Information from the Health Promotion Division)"
+      ]
+    },
+    "ko": {
+      "category": "생활 · 건강",
+      "title": "근육량이나 체지방률을 측정할 수 있는 체조성계, 도와다시 보건 센터에서 1월 20일에 무료 개방",
+      "summary": "시의 신체 조성계 「Inbody」의 무료 개방일입니다. 근육량과 체지방률을 알고 싶은 분이 이용하실 수 있습니다.",
+      "hours": "09:30～16:00",
+      "venue": "도와다시 보건 센터",
+      "address": "아오모리현 도와다시 니시토산반초 4-37",
+      "fee": "무료",
+      "booking": "예약의 필요 여부는 시 건강 증진과에 확인해 주세요.",
+      "sections": [
+        {
+          "heading": "측정할 수 없는 경우가 있습니다",
+          "text": "시의 안내에서는 페이스 메이커를 장착하고 있는 분은 측정할 수 없습니다. 이용 조건에 대해서 확인하고 싶은 분은, 입장전에 시 건강 증진과(0176-51-6791)에 문의해 주세요."
+        },
+        {
+          "heading": "영양 상담과는 다른 일정",
+          "text": "체조성계의 개방은 1월 20일(수)입니다. 같은 보건 센터에서 실시하는 영양 상담은 1월 13일(수)로, 1월 8일(금)까지 예약이 필요합니다. 식생활에 대해 상담하고 싶은 분은 일정에 주의해 주십시오."
+        }
+      ],
+      "sources": [
+        "도와다시 건강 증진과 “홍보와 와다” 2027년 1월호·23페이지",
+        "도와다시·보건 센터 소재지(건강 증진과의 안내)"
+      ]
+    },
+    "zh-CN": {
+      "category": "生活方式与健康",
+      "title": "1月20日，十和田市健康中心将免费提供可测量肌肉量和体脂率的身体成分分析仪。",
+      "summary": "今日免费使用市府“Inbody”体脂分析仪。任何想要了解自身肌肉量和体脂率的人士均可使用。",
+      "hours": "9:30-16:00",
+      "venue": "十和田市保健中心",
+      "address": "青森县十和田市西十三番町4-37",
+      "fee": "免费",
+      "booking": "请向市卫生促进科咨询预约要求。",
+      "sections": [
+        {
+          "heading": "部分情况下可能无法进行测量。",
+          "text": "根据市府规定，佩戴心脏起搏器的人士无法进行测量。如需确认使用条件，请在前往之前联系市卫生促进科（0176-51-6791）。"
+        },
+        {
+          "heading": "此日期与营养咨询日期不同。",
+          "text": "体脂分析仪将于1月20日（星期三）开放。营养咨询将于1月13日（星期三）在同一健康中心进行，需在1月8日（星期五）前预约。如果您想咨询饮食方面的信息，请注意以下日期。"
+        }
+      ],
+      "sources": [
+        "十和田市健康促进科，《十和田市公共关系》2027年1月刊，第23页。",
+        "十和田市保健中心地址（健康促进科提供的信息）"
+      ]
+    },
+    "zh-TW": {
+      "category": "生活方式與健康",
+      "title": "1月20日，十和田市健康中心將免費提供可測量肌肉量和體脂率的身體組成分析儀。",
+      "summary": "今日免費使用市府「Inbody」體脂分析儀。任何想要了解自身肌肉量和體脂率的人士均可使用。",
+      "hours": "9:30-16:00",
+      "venue": "十和田市保健中心",
+      "address": "青森縣十和田市西十三番町4-37",
+      "fee": "免費",
+      "booking": "請向市府衛生促進科諮詢預約要求。",
+      "sections": [
+        {
+          "heading": "部分情況下可能無法進行測量。",
+          "text": "根據市府規定，配戴心臟起搏器的人士無法進行測量。如需確認使用條件，請在前往之前聯絡市府衛生促進科（0176-51-6791）。"
+        },
+        {
+          "heading": "此日期與營養諮詢日期不同。",
+          "text": "體脂分析儀將於1月20日（星期三）開放。營養諮詢將於1月13日（星期三）在同一健康中心進行，需在1月8日（星期五）前預約。如果您想諮詢飲食方面的信息，請注意以下日期。"
+        }
+      ],
+      "sources": [
+        "十和田市健康促進科，《十和田市公共關係》2027年1月刊，第23頁。",
+        "十和田市健康中心地址（健康促進科提供的資訊）"
+      ]
+    },
+    "th": {
+      "category": "ไลฟ์สไตล์และสุขภาพ",
+      "title": "เครื่องวิเคราะห์องค์ประกอบร่างกายที่สามารถวัดมวลกล้ามเนื้อและเปอร์เซ็นต์ไขมันในร่างกาย จะมีให้บริการฟรีที่ศูนย์สุขภาพเมืองโทวาดะในวันที่ 20 มกราคม",
+      "summary": "วันนี้เป็นวันใช้บริการเครื่องวิเคราะห์องค์ประกอบร่างกาย \"Inbody\" ของเมืองได้ฟรี สำหรับทุกคนที่ต้องการทราบมวลกล้ามเนื้อและเปอร์เซ็นต์ไขมันในร่างกาย",
+      "hours": "09:30-16:00 น.",
+      "venue": "ศูนย์สุขภาพเมืองโทวาดะ",
+      "address": "4-37 นิชิ-จูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "โปรดตรวจสอบข้อกำหนดในการจองกับฝ่ายส่งเสริมสุขภาพของเมือง",
+      "sections": [
+        {
+          "heading": "การวัดอาจไม่สามารถทำได้ในบางกรณี",
+          "text": "ตามแนวทางของเมือง ผู้ที่มีเครื่องกระตุ้นหัวใจไม่สามารถเข้ารับการวัดได้ หากท่านต้องการยืนยันเงื่อนไขการใช้งาน โปรดติดต่อฝ่ายส่งเสริมสุขภาพของเมือง (0176-51-6791) ก่อนเข้าใช้บริการ"
+        },
+        {
+          "heading": "วันนี้เป็นวันที่ต่างจากวันให้คำปรึกษาด้านโภชนาการ",
+          "text": "เครื่องวิเคราะห์องค์ประกอบร่างกายจะเปิดให้บริการในวันที่ 20 มกราคม (วันพุธ) การให้คำปรึกษาด้านโภชนาการ ซึ่งจัดขึ้นที่ศูนย์สุขภาพเดียวกัน จะจัดขึ้นในวันที่ 13 มกราคม (วันพุธ) และต้องจองล่วงหน้าภายในวันที่ 8 มกราคม (วันศุกร์) โปรดสังเกตวันที่หากต้องการปรึกษาเกี่ยวกับเรื่องอาหารการกิน"
+        }
+      ],
+      "sources": [
+        "กองส่งเสริมสุขภาพเมืองโทวาดะ \"ประชาสัมพันธ์เมืองโทวาดะ\" ฉบับเดือนมกราคม 2027 หน้า 23",
+        "ที่ตั้งศูนย์สุขภาพเมืองโทวาดะ (ข้อมูลจากกองส่งเสริมสุขภาพ)"
+      ]
+    }
+  }
+}

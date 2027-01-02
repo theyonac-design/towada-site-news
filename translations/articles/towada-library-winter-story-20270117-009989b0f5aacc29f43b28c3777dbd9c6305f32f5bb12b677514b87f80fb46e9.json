@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-library-winter-story-20270117",
+    "category": "子ども・読書",
+    "title": "十和田市民図書館 冬のおはなし会　1月17日",
+    "summary": "1月17日（日）午後2時から十和田市民図書館の多目的研修室で、子ども向けの読み聞かせや音楽などを楽しむ冬のおはなし会が予定されています。予約不要ですが混雑時は入場が制限される場合があります。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "hours": "14:00～15:00",
+    "venue": "十和田市民図書館 多目的研修室",
+    "address": "青森県十和田市西十三番町2-18",
+    "fee": "公式広報に参加費の記載なし",
+    "booking": "申込不要（混雑時は入場制限の場合あり）",
+    "sections": [
+      {
+        "heading": "絵本と音楽を楽しむ1時間",
+        "text": "幼児と小学生などを対象とする冬のおはなし会です。市の広報では読み聞かせに加えて歌や音楽などが予定されています。開催時間は14時から15時までです。"
+      },
+      {
+        "heading": "参加方法",
+        "text": "事前申込は不要です。当日の混雑によっては入場制限が行われます。変更の有無は十和田市民図書館（0176-23-7808）へご確認ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市公式広報 2026年12月号18ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202612all.pdf"
+      },
+      {
+        "name": "引用元：とわこみゅ",
+        "url": "https://towakomyu.com/events/towada-library-yomikikase-january-2027-20270117-1400/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Children and Reading",
+      "title": "Towada City Library Winter Storytelling Session, January 17th",
+      "summary": "On Sunday, January 17th, from 2 PM, a winter storytelling session featuring children's readings and music is scheduled in the multipurpose training room of the Towada City Library. Reservations are not required, but entry may be restricted during peak hours.",
+      "hours": "14:00-15:00",
+      "venue": "Towada City Library, Multipurpose Training Room",
+      "address": "2-18 Nishi-Jusanbancho, Towada City, Aomori Prefecture",
+      "fee": "No participation fee mentioned in official announcement",
+      "booking": "No registration required (entry may be restricted if crowded)",
+      "sections": [
+        {
+          "heading": "One hour to enjoy picture books and music",
+          "text": "A winter storytelling session for preschoolers and elementary school children. The city's announcement mentions reading aloud, songs, and music. The event will be held from 14:00 to 15:00."
+        },
+        {
+          "heading": "How to participate",
+          "text": "No advance registration is required. Entry may be restricted depending on the crowd on the day. Please check with Towada City Library (0176-23-7808) for any changes."
+        }
+      ],
+      "sources": [
+        "Towada City Official Newsletter, December 2026 Issue, Page 18",
+        "Source: Towakomyu"
+      ]
+    },
+    "ko": {
+      "category": "아이・독서",
+      "title": "도와다 시민 도서관 겨울의 이야기회 1월 17일",
+      "summary": "1월 17일(일) 오후 2시부터 도와다 시민 도서관의 다목적 연수실에서, 아이들을 위한 읽어 듣기나 음악 등을 즐기는 겨울의 이야기회가 예정되어 있습니다. 예약 불필요하지만 혼잡 시 입장이 제한될 수 있습니다.",
+      "hours": "14:00～15:00",
+      "venue": "도와다 시민 도서관 다목적 연수실",
+      "address": "아오모리현 도와다시 니시토산반초 2-18",
+      "fee": "공식 홍보에 참가비의 기재 없음",
+      "booking": "신청 불필요(혼잡시는 입장 제한의 경우 있음)",
+      "sections": [
+        {
+          "heading": "그림책과 음악을 즐기는 1시간",
+          "text": "유아와 초등학생등을 대상으로 하는 겨울의 이야기회입니다. 시의 홍보에서는 읽어 들려주어에 가세해 노래나 음악등이 예정되고 있습니다. 개최 시간은 14시부터 15시까지입니다."
+        },
+        {
+          "heading": "참가 방법",
+          "text": "사전 신청은 불필요합니다. 당일 혼잡에 따라 입장 제한이 이루어집니다. 변경의 유무는 도와다 시민 도서관(0176-23-7808)에 확인해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다시 공식 홍보 2026년 12월호 18페이지",
+        "인용처：토와코뮤"
+      ]
+    },
+    "zh-CN": {
+      "category": "儿童与阅读",
+      "title": "十和田市立图书馆冬季故事会，1月17日",
+      "summary": "1月17日（星期日）下午2点起，十和田市立图书馆多功能培训室将举办冬季故事会，届时将有儿童朗读和音乐表演。无需预约，但高峰时段可能会限制入场。",
+      "hours": "14:00-15:00",
+      "venue": "十和田市图书馆多功能培训室",
+      "address": "青森县十和田市西十三番町2-18",
+      "fee": "官方公告中未提及参与费用",
+      "booking": "无需注册（如人多拥挤，可能会限制入场）",
+      "sections": [
+        {
+          "heading": "一小时绘本和音乐欣赏",
+          "text": "为学龄前儿童和小学生举办的冬季故事会。公告中提到将有朗读、歌曲和音乐表演。活动时间为14:00至15:00。"
+        },
+        {
+          "heading": "如何参与",
+          "text": "无需提前注册。根据当日人多拥挤情况，可能会限制入场。如有任何变更，请咨询十和田市图书馆（0176-23-7808）。"
+        }
+      ],
+      "sources": [
+        "十和田市官方简报，2026年12月刊，第18页",
+        "来源：十和田市"
+      ]
+    },
+    "zh-TW": {
+      "category": "兒童與閱讀",
+      "title": "十和田市立圖書館冬季故事會，1月17日",
+      "summary": "1月17日（星期日）下午2點起，十和田市立圖書館多功能訓練室將舉辦冬季故事會，屆時將有兒童朗讀和音樂表演。無需預約，但高峰時段可能會限制入場。",
+      "hours": "14:00-15:00",
+      "venue": "十和田市圖書館多功能訓練室",
+      "address": "青森縣十和田市西十三番町2-18",
+      "fee": "官方公告中未提及參與費用",
+      "booking": "無需註冊（如人多擁擠，可能會限制入場）",
+      "sections": [
+        {
+          "heading": "一小時繪本與音樂欣賞",
+          "text": "為學齡前兒童和小學生舉辦的冬季故事會。公告中提到將有朗讀、歌曲和音樂表演。活動時間為14:00至15:00。"
+        },
+        {
+          "heading": "如何參與",
+          "text": "無需提前註冊。根據當日人多擁擠情況，可能會限制入場。如有任何變更，請諮詢十和田市圖書館（0176-23-7808）。"
+        }
+      ],
+      "sources": [
+        "十和田市官方簡報，2026年12月刊，第18頁",
+        "來源：十和田市"
+      ]
+    },
+    "th": {
+      "category": "เด็กและการอ่าน",
+      "title": "กิจกรรมเล่านิทานฤดูหนาว ห้องสมุดเมืองโทวาดะ วันที่ 17 มกราคม",
+      "summary": "ในวันอาทิตย์ที่ 17 มกราคม ตั้งแต่เวลา 14.00 น. เป็นต้นไป จะมีการจัดกิจกรรมเล่านิทานฤดูหนาว โดยมีการอ่านนิทานและดนตรีสำหรับเด็ก ในห้องฝึกอบรมอเนกประสงค์ของห้องสมุดเมืองโทวาดะ ไม่จำเป็นต้องจองล่วงหน้า แต่การเข้าชมอาจถูกจำกัดในช่วงเวลาที่มีผู้คนหนาแน่น",
+      "hours": "14:00-15:00",
+      "venue": "ห้องฝึกอบรมอเนกประสงค์ ห้องสมุดเมืองโทวาดะ",
+      "address": "2-18 นิชิ-จูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ไม่มีค่าธรรมเนียมการเข้าร่วมตามประกาศอย่างเป็นทางการ",
+      "booking": "ไม่ต้องลงทะเบียนล่วงหน้า (อาจมีการจำกัดจำนวนผู้เข้าร่วมหากมีผู้คนหนาแน่น)",
+      "sections": [
+        {
+          "heading": "หนึ่งชั่วโมงแห่งการเพลิดเพลินกับหนังสือภาพและดนตรี",
+          "text": "กิจกรรมเล่านิทานฤดูหนาวสำหรับเด็กก่อนวัยเรียนและเด็กประถมศึกษา ประกาศของเมืองระบุว่ามีการอ่านออกเสียง ร้องเพลง และดนตรี กิจกรรมจะจัดขึ้นระหว่างเวลา 14:00 ถึง 15:00 น."
+        },
+        {
+          "heading": "วิธีการเข้าร่วม",
+          "text": "ไม่ต้องลงทะเบียนล่วงหน้า จำนวนผู้เข้าร่วมอาจถูกจำกัดขึ้นอยู่กับจำนวนผู้คนในวันนั้น โปรดตรวจสอบกับห้องสมุดเมืองโทวาดะ (0176-23-7808) สำหรับการเปลี่ยนแปลงใดๆ"
+        }
+      ],
+      "sources": [
+        "จดหมายข่าวอย่างเป็นทางการของเมืองโทวาดะ ฉบับเดือนธันวาคม 2026 หน้า 18",
+        "ที่มา: โทวาโคเมียว"
+      ]
+    }
+  }
+}

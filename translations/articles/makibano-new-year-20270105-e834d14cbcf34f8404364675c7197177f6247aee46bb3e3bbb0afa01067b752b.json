@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "makibano-new-year-20270105",
+    "category": "子育て",
+    "title": "まきばのこども園で親子の正月遊び　1月5日はかるたやこまに挑戦",
+    "summary": "新年の親子遊びで、かるたやこま、お手玉など昔ながらの遊びに触れられます。午前10時からの30分間に続いて自由遊びもあります。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "startTime": "10:00",
+    "endTime": "10:30",
+    "hours": "10:00～10:30",
+    "venue": "まきばのこども園 地域子育て支援センター",
+    "address": "青森県十和田市東二十三番町10-8",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "参加方法・空き状況はセンターに事前にご確認ください。",
+    "sections": [
+      {
+        "heading": "小さな子は大人が遊ぶ様子を見ても",
+        "text": "園は、まだ自分で遊ぶのが難しい子にも、まず大人が楽しんでいる様子を見せることを勧めています。雪遊びもできるよう、天候に応じて防寒着や着替えがあると便利です。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "問い合わせ先はまきばのこども園（0176-22-1641）です。月・火・水曜の午後1時から3時には、0歳から幼児までの親子が過ごせる「くつろぎのひろば」も開いています。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "まきばのこども園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_makibano.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Parent-Child New Year's Games at Makiba Children's Garden: Try Karuta and Spinning Tops on January 5th",
+      "summary": "Experience traditional New Year's games like Karuta, spinning tops, and beanbag juggling with your child. Free play will follow the 30-minute session starting at 10:00 AM.",
+      "hours": "10:00-10:30",
+      "venue": "Makiba Children's Garden Regional Childcare Support Center",
+      "address": "10-8 Higashi-Nijusanbancho, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Please check with the center in advance regarding participation methods and availability.",
+      "sections": [
+        {
+          "heading": "Even young children can learn by watching adults play",
+          "text": "The garden recommends that even children who have difficulty playing on their own should first show adults enjoying themselves. It is convenient to bring warm clothing and a change of clothes depending on the weather, so that snow play is also possible."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "For inquiries, please contact Makiba Children's Garden (0176-22-1641). On Mondays, Tuesdays, and Wednesdays from 1 PM to 3 PM, a \"Relaxation Area\" is open for parents and children from infants to toddlers."
+        }
+      ],
+      "sources": [
+        "Makiba Children's Garden/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "마키바의 아이원에서 부모와 자식의 새해 놀이 1월 5일은 카루타야코마에 도전",
+      "summary": "새해의 부모와 자식 놀이로, 카루타야코마, 手玉 등 구식 놀이에 접할 수 있습니다. 오전 10시부터 30분에 이어 자유 놀이도 있습니다.",
+      "hours": "10:00～10:30",
+      "venue": "마키바의 어린이 원 지역 육아 지원 센터",
+      "address": "일본 아오모리현 도와다시 히가시니주산반초 10-8",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "참가 방법・빈 상황은 센터에 사전에 확인해 주십시오.",
+      "sections": [
+        {
+          "heading": "어린 아이는 어른이 노는 모습을 봐도",
+          "text": "원은, 아직 스스로 놀기가 어려운 아이에게도, 우선 어른이 즐기고 있는 모습을 보이는 것을 추천하고 있습니다. 눈놀이도 할 수 있도록 날씨에 따라 방한 옷과 갈아 입기가 있으면 편리합니다."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "문의처는 마키바의 어린이원(0176-22-1641)입니다. 월·화·수요일의 오후 1시부터 3시에는, 0세부터 유아까지의 부모와 자식이 보낼 수 있는 “안락한 광장”도 열려 있습니다."
+        }
+      ],
+      "sources": [
+        "마키바의 어린이원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "牧场儿童花园亲子新年游戏：1月5日体验歌留多和陀螺",
+      "summary": "与您的孩子一起体验歌留多、陀螺和沙包杂耍等传统新年游戏。上午10:00开始的30分钟体验结束后，可自由玩耍。",
+      "hours": "10:00-10:30",
+      "venue": "牧场儿童花园地区儿童保育支援中心",
+      "address": "青森县十和田市东二十三番町10-8",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "请提前与中心确认参与方式和名额。",
+      "sections": [
+        {
+          "heading": "即使是年幼的孩子也能通过观看大人玩耍来学习。",
+          "text": "花园建议，即使是难以独立玩耍的孩子，也应该先观看大人玩耍。建议携带保暖衣物和换洗衣物，以便根据天气情况进行雪地游戏。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "如有疑问，请联系牧场儿童花园（0176-22-1641）。每周一、周二和周三下午1点至3点，设有“休闲区”，供家长和婴幼儿使用。"
+        }
+      ],
+      "sources": [
+        "牧场儿童花园/托儿支援中心一月日程安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "牧場兒童花園親子新年遊戲：1月5日體驗歌留多與陀螺",
+      "summary": "與您的孩子一起體驗歌留多、陀螺和沙包雜耍等傳統新年遊戲。上午10:00開始的30分鐘體驗結束後，可自由玩耍。",
+      "hours": "10:00-10:30",
+      "venue": "牧場兒童花園地區兒童照顧支援中心",
+      "address": "青森縣十和田市東二十三番町10-8",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "請提前與中心確認參與方式及名額。",
+      "sections": [
+        {
+          "heading": "即使是年幼的孩子也能透過觀看大人玩耍來學習。",
+          "text": "花園建議，即使是難以獨立玩耍的孩子，也應該先觀看大人玩耍。建議攜帶保暖衣物和換洗衣物，以便依照天氣狀況進行雪地遊戲。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "如有疑問，請聯絡牧場兒童花園（0176-22-1641）。每週一、二、三下午1點至3點，設有“休閒區”，供家長和嬰幼兒使用。"
+        }
+      ],
+      "sources": [
+        "牧場兒童花園/托兒支援中心一月行程（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "เกมปีใหม่สำหรับพ่อแม่และลูกที่สวนเด็กมากิบะ: ลองเล่นคารุตะและลูกข่างในวันที่ 5 มกราคม",
+      "summary": "สัมผัสประสบการณ์เกมปีใหม่แบบดั้งเดิม เช่น คารุตะ ลูกข่าง และการโยนถุงถั่วกับลูกของคุณ จะมีช่วงเล่นอิสระหลังจากการเล่น 30 นาที เริ่มเวลา 10:00 น.",
+      "hours": "10:00-10:30",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาค สวนเด็กมากิบะ",
+      "address": "10-8 ฮิกาชิ-นิจูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "โปรดตรวจสอบกับศูนย์ล่วงหน้าเกี่ยวกับวิธีการเข้าร่วมและจำนวนที่ว่าง",
+      "sections": [
+        {
+          "heading": "แม้แต่เด็กเล็กก็สามารถเรียนรู้ได้จากการดูผู้ใหญ่เล่น",
+          "text": "ทางสวนแนะนำว่าแม้แต่เด็กที่มีปัญหาในการเล่นด้วยตนเอง ควรแสดงให้ผู้ใหญ่เห็นว่าพวกเขาสนุกอย่างไรก่อน ควรนำเสื้อผ้าที่อบอุ่นและเสื้อผ้าสำรองมาด้วย เพื่อให้สามารถเล่นหิมะได้"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "สำหรับสอบถามข้อมูล กรุณาติดต่อ สวนเด็กมากิบะ (0176-22-1641) วันจันทร์ อังคาร และพุธ ตั้งแต่เวลา 13.00 น. ถึง 15.00 น. จะมี \"พื้นที่พักผ่อน\" เปิดให้บริการสำหรับผู้ปกครองและเด็ก ๆ ตั้งแต่ทารกจนถึงเด็กวัยหัดเดิน"
+        }
+      ],
+      "sources": [
+        "ตารางเวลาเดือนมกราคมของสวนเด็กมากิบะ/ศูนย์สนับสนุนการดูแลเด็ก (ไฟล์ PDF ที่เผยแพร่โดยเทศบาลเมือง)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

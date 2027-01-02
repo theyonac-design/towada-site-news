@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "angel-flea-market-20270114",
+    "category": "子育て",
+    "title": "子ども服を次の家庭へ　スタジオエンゼルで1月14日・15日にフリーマーケット",
+    "summary": "サイズが合わなくなった子ども服などの出品を募っています。当日会場にいられない保護者も、無人販売で参加できます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-14",
+    "end": "2027-01-15",
+    "startTime": "10:00",
+    "endTime": "14:00",
+    "hours": "両日とも10:00～14:00",
+    "venue": "子育て支援センターエンゼル（スタジオエンゼル）",
+    "address": "青森県十和田市西三番町22-8",
+    "fee": "センター利用無料。商品の購入代金は別途。",
+    "booking": "出入り自由。出品方法はスタジオへお問い合わせください。",
+    "sections": [
+      {
+        "heading": "販売は午前10時から",
+        "text": "スタジオの開放は朝9時からですが、フリーマーケットは両日とも10時から14時までです。初めて利用する方や妊娠中の方も立ち寄れます。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "問い合わせ先はスタジオエンゼル（0176-25-0441）です。センターでは離乳食や昼食を持ち込んで食べることもできます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田めぐみ保育園・エンゼルだより1月号（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_megumi.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Children's clothes to the next family: Flea market at Studio Angel on January 14th and 15th",
+      "summary": "We are accepting donations of children's clothes that no longer fit. Parents who cannot be present at the venue on the day can participate through unmanned sales.",
+      "hours": "10:00-14:00 on both days",
+      "venue": "Childcare Support Center Angel (Studio Angel)",
+      "address": "22-8 Nishisanbancho, Towada City, Aomori Prefecture",
+      "fee": "Center use is free. Purchase of goods is separate.",
+      "booking": "Free entry and exit. Please inquire with the studio regarding how to submit items.",
+      "sections": [
+        {
+          "heading": "Sales start at 10:00 AM",
+          "text": "The studio opens at 9:00 AM, but the flea market is from 10:00 AM to 2:00 PM on both days. First-time users and pregnant women are welcome."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "For inquiries, please contact Studio Angel (0176-25-0441). You can bring your own baby food and lunch to eat at the center."
+        }
+      ],
+      "sources": [
+        "Towada Megumi Nursery School/Angel Newsletter January Issue (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "아이 옷을 다음 가정에 스튜디오 엔젤로 1월 14일·15일에 프리마켓",
+      "summary": "사이즈가 맞지 않게 된 아이 옷등의 출품을 모집하고 있습니다. 당일 회장에 있을 수 없는 보호자도, 무인 판매로 참가할 수 있습니다.",
+      "hours": "양일 모두 10:00~14:00",
+      "venue": "육아 지원 센터 엔젤(스튜디오 엔젤)",
+      "address": "아오모리현 도와다시 니시산반초 22-8",
+      "fee": "센터 이용 무료. 상품의 구입 대금은 별도.",
+      "booking": "출입 자유. 출품 방법은 스튜디오에 문의하십시오.",
+      "sections": [
+        {
+          "heading": "판매는 오전 10시부터",
+          "text": "스튜디오의 개방은 아침 9시부터입니다만, 프리마켓은 양일 모두 10시부터 14시까지입니다. 처음 이용하는 분이나 임신중인 분들도 들릴 수 있습니다."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "문의처는 스튜디오 엔젤(0176-25-0441)입니다. 센터에서는 이유식이나 점심을 반입하여 먹을 수도 있습니다."
+        }
+      ],
+      "sources": [
+        "도와다 메구미 보육원·엔젤 소식 1월호(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "儿童服装捐赠：1月14日和15日在Studio Angel举办跳蚤市场",
+      "summary": "我们接受不再合身的儿童服装捐赠。当天无法到场的家长可以通过自助销售参与。",
+      "hours": "两天均为10:00-14:00",
+      "venue": "天使儿童保育支援中心（天使工作室）",
+      "address": "青森县十和田市西三番町22-8",
+      "fee": "中心免费使用。商品需另行购买。",
+      "booking": "免费入场和离场。请向工作室咨询物品提交方式。",
+      "sections": [
+        {
+          "heading": "上午 10:00 开始销售",
+          "text": "工作室上午 9:00 开放，但跳蚤市场两天的开放时间为上午 10:00 至下午 2:00。欢迎首次使用者和孕妇。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "如有任何疑问，请联系 Studio Angel（0176-25-0441）。您可以自带婴儿食品和午餐在中心用餐。"
+        }
+      ],
+      "sources": [
+        "十和田惠幼儿园/Angel通讯一月刊（市政府出版的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "兒童服飾捐贈：1月14日和15日在Studio Angel舉辦跳蚤市場",
+      "summary": "我們接受不再合身的兒童服裝捐贈。當天無法到場的家長可以透過自助銷售參與。",
+      "hours": "兩天皆為10:00-14:00",
+      "venue": "天使兒童照顧支援中心（天使工作室）",
+      "address": "青森縣十和田市西三番町22-8",
+      "fee": "中心免費使用。商品需另行購買。",
+      "booking": "免費入場和離場。請向工作室諮詢物品提交方式。",
+      "sections": [
+        {
+          "heading": "上午 10:00 開始販售",
+          "text": "工作室上午 9:00 開放，但跳蚤市場的兩天開放時間為上午 10:00 至下午 2:00。歡迎首次使用者和孕婦。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "如有任何疑問，請聯絡 Studio Angel（0176-25-0441）。您可以自備嬰兒食品和午餐在中心用餐。"
+        }
+      ],
+      "sources": [
+        "十和田惠幼兒園/Angel通訊一月號（市政府出版的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "เสื้อผ้าเด็กส่งต่อให้ครอบครัวต่อไป: ตลาดนัดที่ Studio Angel วันที่ 14 และ 15 มกราคม",
+      "summary": "เรารับบริจาคเสื้อผ้าเด็กที่ไม่พอดีตัวแล้ว ผู้ปกครองที่ไม่สามารถมาเข้าร่วมงานในวันนั้นได้ สามารถเข้าร่วมได้โดยการขายแบบไร้คนดูแล",
+      "hours": "เวลา 10:00-14:00 น. ทั้งสองวัน",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กแองเจิล (สตูดิโอแองเจิล)",
+      "address": "22-8 นิชิซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฯ ฟรี การซื้อสินค้าเป็นค่าใช้จ่ายแยกต่างหาก",
+      "booking": "เข้าและออกฟรี กรุณาสอบถามทางสตูดิโอเกี่ยวกับวิธีการนำสิ่งของมาส่ง",
+      "sections": [
+        {
+          "heading": "เริ่มจำหน่ายเวลา 10:00 น.",
+          "text": "สตูดิโอเปิดเวลา 9:00 น. แต่ตลาดนัดเปิดตั้งแต่ 10:00 น. ถึง 14:00 น. ทั้งสองวัน ยินดีต้อนรับผู้ใช้ครั้งแรกและสตรีมีครรภ์"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "สำหรับสอบถามข้อมูลเพิ่มเติม กรุณาติดต่อ Studio Angel (0176-25-0441) ท่านสามารถนำอาหารเด็กและอาหารกลางวันมารับประทานที่ศูนย์ได้"
+        }
+      ],
+      "sources": [
+        "โรงเรียนอนุบาลโทวาดะ เมงุมิ/จดหมายข่าว Angel ฉบับเดือนมกราคม (ไฟล์ PDF ที่เผยแพร่โดยเทศบาลเมือง)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

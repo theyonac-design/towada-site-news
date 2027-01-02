@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-machinaka-night-market-20270110",
+    "category": "マルシェ",
+    "title": "十和田まちなか夜市　1月10日、六・七・八丁目商店街で冬の買い物",
+    "summary": "1月10日（日）16時から19時まで、十和田市の中心商店街で夜市が開かれます。地域の店舗を巡る機会で、同日は美術館主催のまち歩き企画もあります。",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "hours": "16:00～19:00",
+    "venue": "六・七・八丁目商店街",
+    "address": "青森県十和田市稲生町周辺",
+    "fee": "入場の料金案内なし。商品や飲食は各店で確認",
+    "booking": "夜市への事前申し込みの案内なし。参加店舗や最新情報は主催者案内を確認",
+    "sections": [
+      {
+        "heading": "商店街で過ごす日曜日の夕方",
+        "text": "十和田市商店街エリアビジョン策定検討会による催しです。稲生町周辺で買い物や交流を楽しめます。同日の美術館の無料ガイドツアーは15時30分出発、16時45分に夜市会場で終了予定です。夜市だけの来場もできます。"
+      },
+      {
+        "heading": "お出かけ前に",
+        "text": "冬の屋外を歩くため、防寒着と滑りにくい靴で出かけましょう。会場専用の駐車場は案内されていません。近隣駐車場の利用条件や当日の参加店は、主催者の案内をご確認ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市現代美術館・夜市と関連企画の開催案内",
+        "url": "https://towadaartcenter.com/events/machiaruki_machinaka_270110/"
+      },
+      {
+        "name": "引用元：とわこみゅ（十和田まちなか夜市）",
+        "url": "https://towakomyu.com/events/machinaka-yoichi/"
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02"
+  },
+  "translations": {
+    "en": {
+      "category": "Market",
+      "title": "Towada Downtown Night Market: Winter shopping on January 10th in the Roku-Nana-Hachichome shopping district.",
+      "summary": "On January 10th (Sun), from 4 PM to 7 PM, a night market will be held in the central shopping district of Towada City. It's an opportunity to visit local shops, and on the same day, there will also be a town walking event organized by the art museum.",
+      "hours": "4:00 PM - 7:00 PM",
+      "venue": "Roku-Nana-Hachichome Shopping District",
+      "address": "Around Inao-cho, Towada City, Aomori Prefecture",
+      "fee": "No information on admission fees. Please check with each store for product and food prices.",
+      "booking": "No information on advance registration for the night market. Please check the organizer's information for participating stores and the latest updates.",
+      "sections": [
+        {
+          "heading": "A Sunday Evening in the Shopping District",
+          "text": "This event is organized by the Towada City Shopping District Area Vision Planning Committee. Enjoy shopping and socializing around Inao-cho. The free guided tour of the art museum on the same day departs at 3:30 PM and is scheduled to end at the night market venue at 4:45 PM. You can also visit only the night market."
+        },
+        {
+          "heading": "Before You Go Out",
+          "text": "Since you will be walking outdoors in winter, please wear warm clothing and non-slip shoes. There is no designated parking lot for the venue. Please check the organizer's information for parking conditions in nearby parking lots and participating stores on the day."
+        }
+      ],
+      "sources": [
+        "Towada Art Center Night Market and Related Event Announcement",
+        "Source: Towakomyu (Towada Downtown Night Market)"
+      ]
+    },
+    "ko": {
+      "category": "마르쉐",
+      "title": "도와다 도심 야시장: 1월 10일 6·7·8초메 상점가에서 겨울 쇼핑",
+      "summary": "1월 10일(일) 16시부터 19시까지, 도와다시의 중심 상가에서 야시장이 열립니다. 지역의 점포를 둘러싼 기회로, 같은 날은 미술관 주최의 거리 걷기 기획도 있습니다.",
+      "hours": "16:00～19:00",
+      "venue": "6·7·8초메 상가",
+      "address": "아오모리현 도와다시 이나쿠초 주변",
+      "fee": "입장 요금 안내 없음. 상품이나 음식은 각 가게에서 확인",
+      "booking": "야시장에의 사전 신청의 안내 없음. 참가 점포나 최신 정보는 주최자 안내를 확인",
+      "sections": [
+        {
+          "heading": "상가에서 보내는 일요일 저녁",
+          "text": "도와다시 상점가 에리어 비전 책정 검토회에 의한 행사입니다. 이나쿠초 주변에서 쇼핑과 교류를 즐길 수 있습니다. 이날 미술관의 무료 가이드 투어는 15시 30분 출발, 16시 45분에 야시장 회장에서 종료 예정입니다. 야시장만의 입장도 가능합니다."
+        },
+        {
+          "heading": "외출하기 전에",
+          "text": "겨울 옥외를 걷기 위해 방한 옷과 미끄러지기 어려운 신발로 나가십시오. 회장 전용 주차장은 안내되지 않습니다. 인근 주차장의 이용 조건이나 당일의 참가점은, 주최자의 안내를 확인해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다시 현대 미술관·야시장과 관련 기획의 개최 안내",
+        "인용원：토와코뮤(도와다 마치나카 야시장)"
+      ]
+    },
+    "zh-CN": {
+      "category": "市集",
+      "title": "十和田市中心夜市：1月10日在六七八丁目商店街举办冬季购物活动。",
+      "summary": "1月10日（星期日）下午4点至7点，十和田市中心商店街将举办夜市。这是一个逛逛当地商店的好机会。当天，美术馆还将组织城市漫步活动。",
+      "hours": "16:00–19:00",
+      "venue": "六七八丁目商店街",
+      "address": "青森县十和田市稻尾町周边",
+      "fee": "暂无入场费信息。请向各店铺咨询商品及食品价格。",
+      "booking": "暂无夜市预售信息。请查看主办方信息了解参与店铺及最新动态。",
+      "sections": [
+        {
+          "heading": "周日夜游商店街",
+          "text": "本活动由十和田市商店街区域愿景规划委员会主办。欢迎在稻尾町周边享受购物和社交的乐趣。当日下午 3:30 出发的美术馆免费导览游预计于下午 4:45 到达夜市。您也可以选择仅游览夜市。"
+        },
+        {
+          "heading": "出行前须知",
+          "text": "由于冬季需要在户外步行，请穿着保暖衣物和防滑鞋。活动场地没有指定停车场。请于活动当天查看主办方提供的附近停车场和参与活动的店铺的停车信息。"
+        }
+      ],
+      "sources": [
+        "十和田艺术中心夜市及相关活动公告",
+        "信息来源：十和田夜市（Towakomyu）"
+      ]
+    },
+    "zh-TW": {
+      "category": "市集",
+      "title": "十和田市中心夜市：1月10日在六七八丁目商店街舉辦冬季購物活動。",
+      "summary": "1月10日（星期日）下午4點至7點，十和田市中心商店街將舉辦夜市。這是一個逛逛當地商店的好機會。當天，美術館還將舉辦城市漫步活動。",
+      "hours": "16:00–19:00",
+      "venue": "六七八丁目商店街",
+      "address": "青森縣十和田市稻尾町週邊",
+      "fee": "暫無入場費資訊。請向各店家諮詢商品及食品價格。",
+      "booking": "暫無夜市預售資料。請查看主辦單位資訊以了解參與店鋪及最新動態。",
+      "sections": [
+        {
+          "heading": "週日夜遊商店街",
+          "text": "本活動由十和田市商店街區域願景規劃委員會主辦。歡迎在稻尾町週邊享受購物和社交的樂趣。當天下午 3:30 出發的美術館免費導覽遊預計於下午 4:45 抵達夜市。您也可以選擇僅遊覽夜市。"
+        },
+        {
+          "heading": "出遊前須知",
+          "text": "由於冬季需要在戶外步行，請穿著保暖衣物和防滑鞋。活動場地沒有指定停車場。請於活動當天查看主辦單位提供的附近停車場和參與活動的店舖的停車資訊。"
+        }
+      ],
+      "sources": [
+        "十和田藝術中心夜市及相關活動公告",
+        "資料來源：十和田夜市（Towakomyu）"
+      ]
+    },
+    "th": {
+      "category": "ตลาดนัด",
+      "title": "ตลาดนัดกลางคืนใจกลางเมืองโทวาดะ: ช้อปปิ้งฤดูหนาววันที่ 10 มกราคม ในย่านช้อปปิ้ง Roku-Nana-Hachichome",
+      "summary": "วันที่ 10 มกราคม (วันอาทิตย์) ตั้งแต่เวลา 16.00 น. ถึง 19.00 น. จะมีตลาดนัดกลางคืนจัดขึ้นในย่านช้อปปิ้งใจกลางเมืองโทวาดะ เป็นโอกาสดีที่จะได้เยี่ยมชมร้านค้าท้องถิ่น และในวันเดียวกันนั้น ยังมีกิจกรรมเดินชมเมืองที่จัดโดยพิพิธภัณฑ์ศิลปะอีกด้วย",
+      "hours": "16.00 น. - 19.00 น.",
+      "venue": "ย่านช้อปปิ้ง Roku-Nana-Hachichome",
+      "address": "บริเวณรอบๆ Inao-cho เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ไม่มีข้อมูลเกี่ยวกับค่าเข้าชม โปรดตรวจสอบราคาผลิตภัณฑ์และอาหารกับแต่ละร้าน",
+      "booking": "ไม่มีข้อมูลเกี่ยวกับการลงทะเบียนล่วงหน้าสำหรับตลาดกลางคืน โปรดตรวจสอบข้อมูลจากผู้จัดงานสำหรับร้านค้าที่เข้าร่วมและข้อมูลอัปเดตล่าสุด",
+      "sections": [
+        {
+          "heading": "ค่ำคืนวันอาทิตย์ในย่านช้อปปิ้ง",
+          "text": "กิจกรรมนี้จัดโดยคณะกรรมการวางแผนวิสัยทัศน์พื้นที่ย่านช้อปปิ้งเมืองโทวาดะ เพลิดเพลินกับการช้อปปิ้งและพบปะสังสรรค์รอบๆ อินาโอะโช ทัวร์นำชมพิพิธภัณฑ์ศิลปะฟรีในวันเดียวกัน ออกเดินทางเวลา 15:30 น. และกำหนดสิ้นสุดที่สถานที่จัดงานตลาดกลางคืนเวลา 16:45 น. คุณสามารถเยี่ยมชมเฉพาะตลาดกลางคืนได้เช่นกัน"
+        },
+        {
+          "heading": "ก่อนออกไปข้างนอก",
+          "text": "เนื่องจากคุณจะต้องเดินกลางแจ้งในฤดูหนาว โปรดสวมเสื้อผ้าที่อบอุ่นและรองเท้ากันลื่น ไม่มีที่จอดรถสำหรับสถานที่จัดงาน โปรดตรวจสอบข้อมูลจากผู้จัดงานเกี่ยวกับสภาพการจอดรถในที่จอดรถใกล้เคียงและร้านค้าที่เข้าร่วมในวันนั้น"
+        }
+      ],
+      "sources": [
+        "ประกาศเกี่ยวกับตลาดกลางคืนศูนย์ศิลปะโทวาดะและกิจกรรมที่เกี่ยวข้อง",
+        "ที่มา: Towakomyu (ตลาดกลางคืนใจกลางเมืองโทวาดะ)"
+      ]
+    }
+  }
+}

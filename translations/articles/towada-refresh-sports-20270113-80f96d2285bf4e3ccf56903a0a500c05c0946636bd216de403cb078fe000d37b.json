@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "towada-refresh-sports-20270113",
+    "category": "スポーツ",
+    "title": "総合体育センターでリフレッシュスポーツ教室　1月13日から水曜の全6回",
+    "summary": "18歳以上の十和田市民を対象に、軽スポーツを楽しむ第3期の教室です。参加申し込みは終了しています。午前と午後で時間が異なります。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-13",
+    "end": "2027-02-17",
+    "hours": "水曜のみ。午前の部10:00～12:00、午後の部13:30～15:30",
+    "venue": "十和田市総合体育センター",
+    "address": "青森県十和田市西三番町6-6",
+    "fee": "65歳未満2,600円、65歳以上1,800円（保険料込み）。第2期参加者はそれぞれ650円、600円。",
+    "booking": "2026年12月24日で募集終了。各部先着25人。",
+    "sections": [
+      {
+        "heading": "1月と2月の開催日",
+        "text": "1月13日・20日・27日、2月3日・10日・17日の計6回です。いずれも水曜日で、申し込んだ時間帯に合わせて会場へお越しください。"
+      },
+      {
+        "heading": "持参するものと問い合わせ先",
+        "text": "飲み物とタオルを持参してください。会場は西三番町の総合体育センターです。日程や参加についての確認は十和田市スポーツ協会（0176-25-8282）へ。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市スポーツ協会・リフレッシュスポーツ教室第3期",
+        "url": "https://www.towada-sport.or.jp/sports-class/616/"
+      },
+      {
+        "name": "十和田市スポーツ協会・総合体育センター",
+        "url": "https://www.towada-sport.or.jp/facilities/general-sports-center/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Sports",
+      "title": "Refreshing Sports Class at the General Gymnasium: 6 sessions on Wednesdays starting January 13th",
+      "summary": "This is the third term of a light sports class for Towada citizens aged 18 and over. Registration is closed. There are different times for the morning and afternoon sessions.",
+      "hours": "Wednesdays only. Morning session: 10:00-12:00, Afternoon session: 13:30-15:30",
+      "venue": "Towada City General Gymnasium",
+      "address": "6-6 Nishisanbancho, Towada City, Aomori Prefecture",
+      "fee": "2,600 yen for those under 65, 1,800 yen for those 65 and over (insurance included). 650 yen and 600 yen respectively for participants of the second term.",
+      "booking": "Registration closes December 24, 2026. Limited to the first 25 applicants for each session.",
+      "sections": [
+        {
+          "heading": "Dates for January and February",
+          "text": "A total of 6 sessions: January 13th, 20th, and 27th; February 3rd, 10th, and 17th. All sessions are on Wednesdays. Please come to the venue according to your registered time slot."
+        },
+        {
+          "heading": "What to bring and contact information",
+          "text": "Please bring a drink and a towel. The venue is the General Gymnasium in Nishisanbancho. For confirmation of dates and participation, please contact the Towada City Sports Association (0176-25-8282)."
+        }
+      ],
+      "sources": [
+        "Towada City Sports Association - Refresh Sports Class, 3rd Term",
+        "Towada City Sports Association - General Gymnasium"
+      ]
+    },
+    "ko": {
+      "category": "스포츠",
+      "title": "종합 체육 센터에서 리프레시 스포츠 교실 1월 13일부터 수요일의 총 6회",
+      "summary": "18세 이상의 도와다 시민을 대상으로 경스포츠를 즐기는 제3기의 교실입니다. 참가 신청은 종료하고 있습니다. 오전과 오후에 시간이 다릅니다.",
+      "hours": "수요일에만. 오전 부 10:00~12:00, 오후 부 13:30~15:30",
+      "venue": "도와다시 종합 체육 센터",
+      "address": "아오모리현 도와다시 니시산반초 6-6",
+      "fee": "65세 미만 2,600엔, 65세 이상 1,800엔(보험료 포함). 제2기 참가자는 각각 650엔, 600엔.",
+      "booking": "2026년 12월 24일에 모집 종료. 각부 선착 25명.",
+      "sections": [
+        {
+          "heading": "1월과 2월 개최일",
+          "text": "1월 13일・20일・27일, 2월 3일・10일・17일의 총 6회입니다. 모두 수요일에, 신청한 시간대에 맞추어 회장에 와 주세요."
+        },
+        {
+          "heading": "지참하는 것과 문의처",
+          "text": "음료와 수건을 지참하십시오. 회장은 니시산반초의 종합 체육 센터입니다. 일정이나 참가에 대한 확인은 도와다시 스포츠 협회(0176-25-8282)에."
+        }
+      ],
+      "sources": [
+        "도와다시 스포츠 협회·리프레쉬 스포츠 교실 제3기",
+        "도와다시 스포츠 협회·종합 체육 센터"
+      ]
+    },
+    "zh-CN": {
+      "category": "体育",
+      "title": "综合体育馆活力运动课：1月13日起，每周三举办，共6节课。",
+      "summary": "这是面向十和田市18岁及以上市民的轻运动课程的第三期。报名已截止。上午场和下午场的上课时间不同。",
+      "hours": "仅限周三。上午场：10:00-12:00，下午场：13:30-15:30",
+      "venue": "十和田市综合体育馆",
+      "address": "青森县十和田市西三番町6-6",
+      "fee": "65岁以下人士2600日元，65岁及以上人士1800日元（含保险）。第二期学员费用分别为650日元和600日元。",
+      "booking": "报名截止日期为2026年12月24日。每期限前25名报名者。",
+      "sections": [
+        {
+          "heading": "一月和二月的课程安排",
+          "text": "共6期：1月13日、20日和27日；2月3日、10日和17日。所有课程均在周三进行。请按您预约的时间段到达活动地点。"
+        },
+        {
+          "heading": "携带物品及联系方式",
+          "text": "请携带饮用水和毛巾。活动地点为西三番町综合体育馆。如需确认日期及参与方式，请联系十和田市体育协会（0176-25-8282）。"
+        }
+      ],
+      "sources": [
+        "十和田市体育协会 - 活力运动班，第三期",
+        "十和田市体育协会 - 综合体育馆"
+      ]
+    },
+    "zh-TW": {
+      "category": "體育",
+      "title": "綜合體育館活力運動課：1月13日起，每週三舉辦，共6節課。",
+      "summary": "這是十和田市18歲及以上市民的輕運動課程的第三期。報名已截止。上午場和下午場的上課時間不同。",
+      "hours": "僅限週三。上午場：10:00-12:00，下午場：13:30-15:30",
+      "venue": "十和田市綜合體育館",
+      "address": "青森縣十和田市西三番町6-6",
+      "fee": "65歲以下人士2600日元，65歲以上人士1800日圓（含保險）。第二期學員費用分別為650日圓和600日圓。",
+      "booking": "報名截止日期為2026年12月24日。每期限前25名報名者。",
+      "sections": [
+        {
+          "heading": "一月和二月的課程安排",
+          "text": "共6期：1月13日、20日及27日；2月3日、10日及17日。所有課程均在周三進行。請依照您預約的時段到達活動地點。"
+        },
+        {
+          "heading": "攜帶物品及聯絡方式",
+          "text": "請攜帶飲用水和毛巾。活動地點為西三番町綜合體育館。如需確認日期及參與方式，請聯絡十和田市體育協會（0176-25-8282）。"
+        }
+      ],
+      "sources": [
+        "十和田市體育協會 - 活力運動班，第三期",
+        "十和田市體育協會 - 綜合體育館"
+      ]
+    },
+    "th": {
+      "category": "กีฬา",
+      "title": "คลาสกีฬาเพื่อความสดชื่นที่โรงยิมทั่วไป: 6 ครั้งในวันพุธ เริ่มตั้งแต่วันที่ 13 มกราคม",
+      "summary": "นี่คือภาคเรียนที่ 3 ของคลาสกีฬาเบา ๆ สำหรับพลเมืองโทวาดะที่มีอายุ 18 ปีขึ้นไป ปิดรับสมัครแล้ว มีเวลาเรียนที่แตกต่างกันสำหรับรอบเช้าและรอบบ่าย",
+      "hours": "เฉพาะวันพุธเท่านั้น รอบเช้า: 10:00-12:00 น. รอบบ่าย: 13:30-15:30 น.",
+      "venue": "โรงยิมทั่วไปเมืองโทวาดะ",
+      "address": "6-6 นิชิซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ราคา 2,600 เยนสำหรับผู้ที่มีอายุต่ำกว่า 65 ปี 1,800 เยนสำหรับผู้ที่มีอายุ 65 ปีขึ้นไป (รวมประกันภัยแล้ว) ราคา 650 เยนและ 600 เยนตามลำดับสำหรับผู้เข้าร่วมในรอบที่สอง",
+      "booking": "ปิดรับสมัครวันที่ 24 ธันวาคม 2026 จำกัดเพียง 25 คนแรกในแต่ละรอบ",
+      "sections": [
+        {
+          "heading": "วันที่สำหรับเดือนมกราคมและกุมภาพันธ์",
+          "text": "รวมทั้งหมด 6 รอบ: วันที่ 13, 20 และ 27 มกราคม; วันที่ 3, 10 และ 17 กุมภาพันธ์ ทุกรอบเรียนจัดขึ้นในวันพุธ โปรดมาถึงสถานที่ตามช่วงเวลาที่คุณลงทะเบียนไว้"
+        },
+        {
+          "heading": "สิ่งที่ต้องนำมาและข้อมูลติดต่อ",
+          "text": "โปรดนำเครื่องดื่มและผ้าเช็ดตัวมาด้วย สถานที่คือโรงยิมทั่วไปในนิชิซันบันโช สำหรับการยืนยันวันและรายละเอียดการเข้าร่วม กรุณาติดต่อสมาคมกีฬาเมืองโทวาดะ (0176-25-8282)"
+        }
+      ],
+      "sources": [
+        "สมาคมกีฬาเมืองโทวาดะ - คลาสเรียนกีฬาฟื้นฟู เทอม 3",
+        "สมาคมกีฬาเมืองโทวาดะ - โรงยิมทั่วไป"
+      ]
+    }
+  }
+}

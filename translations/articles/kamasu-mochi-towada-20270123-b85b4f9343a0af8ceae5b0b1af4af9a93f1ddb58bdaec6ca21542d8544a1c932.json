@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "kamasu-mochi-towada-20270123",
+    "category": "食文化",
+    "title": "こびりっこ「かます餅」作りを体験　1月23日に東コミュニティセンターで",
+    "summary": "十和田発酵食文化協会のかます餅作り教室です。初めての方も参加でき、先着12人を受け付けます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "startTime": "09:30",
+    "endTime": "12:30",
+    "hours": "9:30～12:30",
+    "venue": "東コミュニティセンター",
+    "address": "青森県十和田市大字三本木字里ノ沢1-240",
+    "fee": "2,500円",
+    "booking": "開催日の3日前まで。先着12人。",
+    "sections": [
+      {
+        "heading": "当日の持ち物",
+        "text": "エプロン、三角巾、手拭き、筆記用具を持参します。かます餅作りではデジタルはかりも必要です。味噌作りとは準備する道具が違います。"
+      },
+      {
+        "heading": "申込期限は1月20日",
+        "text": "広報とわだ1月号21ページの右上に、十和田発酵食文化協会の連絡先が載っています。「こびりっこ（かます餅）作り教室」を希望すると伝えてください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田発酵食文化協会・市民の広場「広報とわだ」2027年1月号・21ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+      },
+      {
+        "name": "十和田市・東コミュニティセンター",
+        "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Food culture",
+      "title": "Experience Making Kobirikko \"Kamasu Mochi\" at Higashi Community Center on January 23rd",
+      "summary": "This is a Kamasu Mochi making class by the Towada Fermented Food Culture Association. Beginners are welcome, and we accept the first 12 applicants.",
+      "hours": "9:30 AM - 12:30 PM",
+      "venue": "Higashi Community Center",
+      "address": "1-240, Satonosawa, Sanbongi, Towada City, Aomori Prefecture",
+      "fee": "2,500 yen",
+      "booking": "Apply by 3 days before the event. First 12 applicants.",
+      "sections": [
+        {
+          "heading": "What to Bring on the Day",
+          "text": "Please bring an apron, headscarf, hand towel, and writing utensils. A digital scale is also necessary for making Kamasu Mochi. The tools you need are different from those for making miso."
+        },
+        {
+          "heading": "Application Deadline: January 20th",
+          "text": "The contact information for the Towada Fermented Food Culture Association is listed on the upper right of page 21 of the January issue of Towada Public Relations. Please indicate that you wish to participate in the \"Kobirikko (Kamasu Mochi) Making Class.\""
+        }
+      ],
+      "sources": [
+        "Towada Fermented Food Culture Association, Citizens' Plaza \"Towada Public Relations\" January 2027 issue, page 21",
+        "Towada City, Higashi Community Center"
+      ]
+    },
+    "ko": {
+      "category": "음식 문화",
+      "title": "코비리코 「카스카모치」만들기를 체험 1월 23일에 동쪽 커뮤니티 센터에서",
+      "summary": "도와다 발효식 문화 협회의 떡 만들기 교실입니다. 첫 분도 참가할 수 있어 선착 12명을 접수합니다.",
+      "hours": "9:30～12:30",
+      "venue": "동쪽 커뮤니티 센터",
+      "address": "아오모리현 도와다시 오아자 미혼키자리 노자와 1-240",
+      "fee": "2,500엔",
+      "booking": "개최일 3일 전까지. 선착 12명.",
+      "sections": [
+        {
+          "heading": "당일의 소지품",
+          "text": "앞치마, 삼각건, 손 닦아, 필기 도구를 지참합니다. 떡 만들기에서는 디지털 저울도 필요합니다. 된장 만들기와는 준비하는 도구가 다릅니다."
+        },
+        {
+          "heading": "신청 기한은 1월 20일",
+          "text": "홍보와 와다 1월호 21페이지의 오른쪽 위에, 도와다 발효식 문화 협회의 연락처가 실려 있습니다. 「코비리코(카스시모치) 만들기 교실」을 희망한다고 전해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다 발효식 문화 협회·시민의 광장 “홍보와 와다” 2027년 1월호·21페이지",
+        "도와다시·히가시 커뮤니티 센터"
+      ]
+    },
+    "zh-CN": {
+      "category": "饮食文化",
+      "title": "1月23日在东社区中心体验制作Kobirikko“镰饼”",
+      "summary": "这是由十和田发酵食品文化协会举办的镰饼制作课程。欢迎初学者，名额有限，仅限前12名报名者。",
+      "hours": "上午9:30 - 下午12:30",
+      "venue": "东社区中心",
+      "address": "青森县十和田市三本木里之泽1-240",
+      "fee": "2,500日元",
+      "booking": "请于活动开始前3天报名。名额有限，仅限前12名报名者。",
+      "sections": [
+        {
+          "heading": "活动当天需携带物品",
+          "text": "请携带围裙、头巾、毛巾和书写工具。制作镰饼还需要电子秤。所需工具与制作味噌的工具不同。"
+        },
+        {
+          "heading": "申请截止日期：1月20日",
+          "text": "十和田发酵食品文化协会的联系方式刊登在《十和田公报》1月刊第21页右上角。请注明您希望参加“镰饼（Kobirikko）制作课程”。"
+        }
+      ],
+      "sources": [
+        "十和田发酵食品文化协会，市民广场，《十和田公报》2027年1月刊，第21页",
+        "十和田市，东社区中心"
+      ]
+    },
+    "zh-TW": {
+      "category": "飲食文化",
+      "title": "1月23日在東社區中心體驗製作Kobirikko“鐮餅”",
+      "summary": "這是由十和田發酵食品文化協會舉辦的鐮餅製作課程。歡迎初學者，名額有限，僅限前12名報名者。",
+      "hours": "上午9:30 - 下午12:30",
+      "venue": "東社區中心",
+      "address": "青森縣十和田市三本木里之澤1-240",
+      "fee": "2,500日圓",
+      "booking": "請於活動開始前3天報名。名額有限，僅限前12名報名者。",
+      "sections": [
+        {
+          "heading": "活動當天需攜帶物品",
+          "text": "請攜帶圍裙、頭巾、毛巾和書寫工具。製作鐮餅還需要電子秤。所需工具與製作味噌的工具不同。"
+        },
+        {
+          "heading": "申請截止日期：1月20日",
+          "text": "十和田發酵食品文化協會的聯絡方式刊登在《十和田公報》1月刊第21頁右上角。請註明您希望參加「鐮餅（Kobirikko）製作課程」。"
+        }
+      ],
+      "sources": [
+        "十和田發酵食品文化協會，市民廣場，《十和田公報》2027年1月刊，第21頁",
+        "十和田市，東社區中心"
+      ]
+    },
+    "th": {
+      "category": "วัฒนธรรมอาหาร",
+      "title": "สัมผัสประสบการณ์การทำโคบิริคโกะ \"คามะสุโมจิ\" ที่ศูนย์ชุมชนฮิกาชิ ในวันที่ 23 มกราคม",
+      "summary": "นี่คือคลาสสอนทำคามะสุโมจิ โดยสมาคมวัฒนธรรมอาหารหมักดองโทวาดะ ยินดีต้อนรับผู้เริ่มต้น และเรารับผู้สมัคร 12 ท่านแรกเท่านั้น",
+      "hours": "9:30 - 12:30 น.",
+      "venue": "ศูนย์ชุมชนฮิกาชิ",
+      "address": "1-240 ซาโตโนซาวะ ซันบงงิ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "2,500 เยน",
+      "booking": "สมัครก่อนวันงาน 3 วัน รับผู้สมัคร 12 ท่านแรกเท่านั้น",
+      "sections": [
+        {
+          "heading": "สิ่งที่ต้องนำมาในวันงาน",
+          "text": "โปรดนำผ้ากันเปื้อน ผ้าคลุมศีรษะ ผ้าเช็ดมือ และปากกามาด้วย นอกจากนี้ยังจำเป็นต้องใช้เครื่องชั่งดิจิทัลในการทำคามะสุโมจิ อุปกรณ์ที่ต้องใช้แตกต่างจากอุปกรณ์ทำมิโซะ"
+        },
+        {
+          "heading": "กำหนดส่งใบสมัคร: 20 มกราคม",
+          "text": "ข้อมูลติดต่อของสมาคมวัฒนธรรมอาหารหมักดองโทวาดะ อยู่ในมุมบนขวาของหน้า 21 ของนิตยสารประชาสัมพันธ์โทวาดะฉบับเดือนมกราคม โปรดระบุว่าท่านประสงค์จะเข้าร่วม \"ชั้นเรียนทำโคบิริโกะ (คามาสุโมจิ)\""
+        }
+      ],
+      "sources": [
+        "สมาคมวัฒนธรรมอาหารหมักดองโทวาดะ จัตุรัสประชาชน นิตยสารประชาสัมพันธ์โทวาดะ ฉบับเดือนมกราคม 2027 หน้า 21",
+        "เมืองโทวาดะ ศูนย์ชุมชนฮิกาชิ"
+      ]
+    }
+  }
+}

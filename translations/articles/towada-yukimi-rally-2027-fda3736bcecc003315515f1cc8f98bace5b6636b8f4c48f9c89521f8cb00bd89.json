@@ -1,0 +1,170 @@
+{
+  "source": {
+    "slug": "towada-yukimi-rally-2027",
+    "category": "食・まち歩き",
+    "title": "2027 とわだ雪見ラリー",
+    "summary": "十和田市街地の飲食店4軒を巡り、各店の確認印を集める夜のイベントです。十和田商工会館で17時から受付を開始し、20時までにゴールすると抽選に参加できます。",
+    "published": "2026-12-29",
+    "updated": "2027-01-02",
+    "start": "2027-02-17",
+    "end": "2027-02-17",
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "hours": "17:00受付開始、18:00スタート、20:00ゴール締切",
+    "venue": "十和田商工会館（受付・抽選）と市街地の指定飲食店4軒",
+    "address": "青森県十和田市西二番町4-11",
+    "fee": "前売券3,500円、当日券4,000円。前売券が残った場合のみ当日販売",
+    "booking": "参加券が必要。十和田商工会議所や十和田奥入瀬観光機構などの窓口で購入。売り切れ次第終了",
+    "sections": [
+      {
+        "heading": "商工会館に戻る時間も含めて2時間",
+        "text": "指定された4軒でそれぞれ対象の飲み物を1杯選び、飲み終えたら店の確認印をもらいます。ソフトドリンクも選べます。抽選の条件は、印を4つそろえて20時までにゴールすること。最後の店から十和田商工会館に戻る時間も見込んでおきましょう。"
+      },
+      {
+        "heading": "前売券の取り扱いと問い合わせ先",
+        "text": "参加券はカラオケスナック花うさぎ、Noël〜ノエル〜、遠田酒店でも取り扱います。各店で現金を払ってラリーに参加することはできません。販売状況は十和田商工会議所の担当窓口（0176-24-1111）にお問い合わせください。飲酒する方は帰りの交通手段も先に決めておきましょう。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田商工会議所の開催案内と参加券販売窓口",
+        "url": "https://www.towada.or.jp/news/event-seminar/4888"
+      },
+      {
+        "name": "十和田奥入瀬観光機構のとわだ雪見ラリー参加ルール",
+        "url": "https://www.towada.travel/events/towada-snowrally2027"
+      },
+      {
+        "name": "引用元：とわこみゅ（イベント詳細）",
+        "url": "https://towakomyu.com/events/towada-yukimi-rally/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Food & Walking Tour",
+      "title": "2027 Towada Snow Viewing Rally",
+      "summary": "A night event where you visit 4 restaurants in downtown Towada and collect confirmation stamps from each establishment. Registration starts at 5 PM at the Towada Chamber of Commerce and Industry Hall, and those who finish by 8 PM can participate in a lottery.",
+      "hours": "Registration starts at 17:00, start at 18:00, finish deadline at 20:00",
+      "venue": "Towada Chamber of Commerce and Industry Hall (registration and lottery) and 4 designated restaurants in the city center",
+      "address": "4-11 Nishi-Nibanchō, Towada City, Aomori Prefecture",
+      "fee": "Advance tickets 3,500 yen, same-day tickets 4,000 yen. Same-day tickets will only be sold if advance tickets remain.",
+      "booking": "Participation ticket required. Purchase at the counters of the Towada Chamber of Commerce and Industry, Towada Oirase Tourism Organization, etc. Sales end when sold out.",
+      "sections": [
+        {
+          "heading": "2 hours including time to return to the Chamber of Commerce and Industry Hall.",
+          "text": "Choose one drink from each of the 4 designated establishments and get a confirmation stamp from the store after finishing. Soft drinks are also available. The condition for the lottery is to collect all 4 stamps and finish by 20:00. Please also allow time to return to the Towada Chamber of Commerce and Industry Hall from the last store."
+        },
+        {
+          "heading": "Advance Ticket Sales and Inquiries",
+          "text": "Participation tickets are also available at Karaoke Snack Hana Usagi, Noël, and Tōda Sake Shop. You cannot pay cash at these shops to participate in the rally. Please contact the Towada Chamber of Commerce and Industry (0176-24-1111) for sales information. Those planning to drink should also decide on their return transportation in advance."
+        }
+      ],
+      "sources": [
+        "Towada Chamber of Commerce and Industry: Event Information and Ticket Sales Window",
+        "Towada Oirase Tourism Organization: Towada Snow Viewing Rally Participation Rules",
+        "Source: Towakomyu (Event Details)"
+      ]
+    },
+    "ko": {
+      "category": "음식·거리 산책",
+      "title": "2027 도와다 유키미 랠리",
+      "summary": "도와다 시가지의 음식점 4채를 둘러싸고, 각 가게의 확인표를 모으는 밤의 이벤트입니다. 도와다 상공회관에서 17시부터 접수를 개시해, 20시까지 골면 추첨에 참가할 수 있습니다.",
+      "hours": "17:00 접수 시작, 18:00 시작, 20:00 골 마감",
+      "venue": "도와다 상공회관(접수·추첨)과 시가지의 지정 음식점 4채",
+      "address": "아오모리현 도와다시 니시니반초 4-11",
+      "fee": "예매권 3,500엔, 당일권 4,000엔. 예매권이 남아있는 경우에만 당일 판매",
+      "booking": "참가권이 필요. 도와다 상공 회의소나 도와다 오이라세 관광 기구 등의 창구에서 구입. 매진되는 대로 종료",
+      "sections": [
+        {
+          "heading": "상공회관으로 돌아오는 시간을 포함해 2시간",
+          "text": "지정된 4채로 각각 대상의 음료를 1잔 선택해, 마신 후 가게의 확인표를 받습니다. 청량 음료도 선택할 수 있습니다. 추첨의 조건은, 표를 4개 갖추어 20시까지 골 하는 것. 마지막 가게에서 도와다 상공회관으로 돌아오는 시간도 예상해 둡시다."
+        },
+        {
+          "heading": "예매권 취급 및 문의처",
+          "text": "참가권은 가라오케 스낵 꽃 토끼, Noël~노엘~, 도다주점에서도 취급합니다. 각 상점에서 현금을 지불하면 랠리에 참가할 수 없습니다. 판매 상황은 도와다 상공 회의소의 담당 창구(0176-24-1111)에 문의해 주세요. 음주하는 분은 돌아오는 교통수단도 먼저 결정해 둡시다."
+        }
+      ],
+      "sources": [
+        "도와다 상공 회의소의 개최 안내와 참가권 판매 창구",
+        "도와다 오이라세 관광기구의 도와다 유키미 랠리 참가 규칙",
+        "인용원：토와코뮤(이벤트 상세)"
+      ]
+    },
+    "zh-CN": {
+      "category": "美食徒步之旅",
+      "title": "2027年十和田赏雪集会",
+      "summary": "夜间活动，前往十和田市中心4家餐厅，收集每家餐厅的确认印章。下午5点在十和田商工会议所开始登记，晚上8点前完成登记者可参加抽奖。",
+      "hours": "登记时间：17:00，活动开始时间：18:00，结束时间：20:00",
+      "venue": "十和田商工会议所会馆（登记及抽奖）及市中心4家指定餐厅",
+      "address": "青森县十和田市西二番町4-11",
+      "fee": "预售票3,500日元，当日票4,000日元。当日票仅在预售票剩余的情况下出售。",
+      "booking": "需凭票入场。请于十和田商工会议所、十和田奥入濑观光机构等售票处购买。售完即止。",
+      "sections": [
+        {
+          "heading": "活动时长2小时，包含返回商工会议所会馆的时间。",
+          "text": "从4家指定餐厅各选择一种饮品，并在用餐完毕后到店内盖章确认。另有软饮可供选择。抽奖条件为集齐4枚印章，并在20:00前完成。请预留时间从最后一家店铺返回十和田商工会议所会馆。"
+        },
+        {
+          "heading": "预售票及咨询",
+          "text": "卡拉OK小吃店Hana Usagi、Noël和十田清酒店也出售活动门票。这些店铺不接受现金购票。有关售票详情，请联系十和田商工会议所（0176-24-1111）。计划饮酒的参与者也请提前安排好返程交通。"
+        }
+      ],
+      "sources": [
+        "十和田商工会议所：活动信息及售票窗口",
+        "十和田奥入濑观光组织：十和田赏雪拉力赛参赛规则",
+        "资料来源：十和田宫（活动详情）"
+      ]
+    },
+    "zh-TW": {
+      "category": "美食健行之旅",
+      "title": "2027年十和田賞雪集會",
+      "summary": "夜間活動，前往十和田市中心4家餐廳，收集每家餐廳的確認印章。下午5點在十和田商工會議所開始登記，晚上8點前完成登記者可參加抽獎。",
+      "hours": "報名時間：17:00，活動開始時間：18:00，結束時間：20:00",
+      "venue": "十和田商工會議所會館（登記及抽獎）及市中心4家指定餐廳",
+      "address": "青森縣十和田市西二番町4-11",
+      "fee": "預售票3,500日圓，當日票4,000日圓。當日票僅在預售票剩餘的情況下出售。",
+      "booking": "需憑票入場。請於十和田商工會議所、十和田奧入瀨觀光機構等售票處購買。售完即止。",
+      "sections": [
+        {
+          "heading": "活動時長2小時，包含返回商工會議所會館的時間。",
+          "text": "從4家指定餐廳各選擇一種飲品，並在用餐完畢後到店內蓋章確認。另有軟飲可供選擇。抽獎條件為集齊4枚印章，並在20:00前完成。請預留時間從最後一家店家返回十和田商工會議所會館。"
+        },
+        {
+          "heading": "預售票及諮詢",
+          "text": "卡拉OK小吃店Hana Usagi、Noël和十田清酒店也出售活動門票。這些店家不接受現金購票。有關售票詳情，請聯絡十和田商工會議所（0176-24-1111）。計劃飲酒的參與者也請提前安排回程交通。"
+        }
+      ],
+      "sources": [
+        "十和田商工會議所：活動資訊及售票窗口",
+        "十和田奧入瀨觀光組織：十和田賞雪拉力賽參賽規則",
+        "資料來源：十和田宮（活動詳情）"
+      ]
+    },
+    "th": {
+      "category": "ทัวร์ชิมอาหารและเดินชมเมือง",
+      "title": "งานชมหิมะเมืองโทวาดะ ปี 2027",
+      "summary": "กิจกรรมยามค่ำคืนที่คุณจะได้เยี่ยมชมร้านอาหาร 4 แห่งในตัวเมืองโทวาดะ และสะสมตราประทับยืนยันจากแต่ละร้าน เริ่มลงทะเบียนเวลา 17.00 น. ที่หอการค้าและอุตสาหกรรมเมืองโทวาดะ และผู้ที่ลงทะเบียนเสร็จก่อน 20.00 น. สามารถเข้าร่วมการจับฉลากได้",
+      "hours": "ลงทะเบียนเริ่มเวลา 17:00 น. เริ่มกิจกรรมเวลา 18:00 น. สิ้นสุดเวลา 20:00 น.",
+      "venue": "สถานที่จัดกิจกรรม: หอการค้าและอุตสาหกรรมโทวาดะ (ลงทะเบียนและจับฉลาก) และร้านอาหารที่กำหนด 4 แห่งในใจกลางเมือง",
+      "address": "4-11 นิชิ-นิบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "บัตรล่วงหน้า 3,500 เยน บัตรหน้างาน 4,000 เยน บัตรหน้างานจะจำหน่ายเฉพาะเมื่อบัตรล่วงหน้าเหลืออยู่",
+      "booking": "ต้องมีบัตรเข้าร่วมกิจกรรม ซื้อได้ที่เคาน์เตอร์ของหอการค้าและอุตสาหกรรมโทวาดะ องค์การท่องเที่ยวโทวาดะโออิราเสะ ฯลฯ จำหน่ายจนหมด",
+      "sections": [
+        {
+          "heading": "ระยะเวลา 2 ชั่วโมง รวมเวลาเดินทางกลับไปยังหอการค้าและอุตสาหกรรม",
+          "text": "เลือกเครื่องดื่ม 1 แก้วจากร้านค้าที่กำหนด 4 แห่ง และรับตราประทับยืนยันจากร้านค้าหลังจากเสร็จสิ้น มีเครื่องดื่มไม่มีแอลกอฮอล์ให้บริการด้วย เงื่อนไขสำหรับการจับฉลากคือต้องสะสมตราประทับครบทั้ง 4 ร้าน และเสร็จสิ้นภายในเวลา 20:00 น. โปรดเผื่อเวลาในการเดินทางกลับไปยังหอการค้าและอุตสาหกรรมโทวาดะจากร้านค้าสุดท้ายด้วย"
+        },
+        {
+          "heading": "การจำหน่ายตั๋วล่วงหน้าและการสอบถามข้อมูล",
+          "text": "ตั๋วเข้าร่วมกิจกรรมมีจำหน่ายที่ร้านคาราโอเกะ Hana Usagi, Noël และร้าน Tōda Sake Shop ไม่สามารถชำระเงินสดที่ร้านเหล่านี้เพื่อเข้าร่วมกิจกรรมได้ โปรดติดต่อหอการค้าและอุตสาหกรรมโทวาดะ (0176-24-1111) สำหรับข้อมูลการจำหน่าย ผู้ที่วางแผนจะดื่มเครื่องดื่มแอลกอฮอล์ควรตัดสินใจเรื่องการเดินทางกลับล่วงหน้าด้วย"
+        }
+      ],
+      "sources": [
+        "หอการค้าและอุตสาหกรรมโทวาดะ: ข้อมูลกิจกรรมและจุดจำหน่ายตั๋ว",
+        "องค์การท่องเที่ยวโทวาดะโออิราเสะ: กฎการเข้าร่วมกิจกรรมชมหิมะโทวาดะ",
+        "ที่มา: โทวาโคเมียว (รายละเอียดกิจกรรม)"
+      ]
+    }
+  }
+}

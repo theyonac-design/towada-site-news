@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-karuta-20270109",
+    "category": "文化体験",
+    "title": "十和田市民文化センターで百人一首カルタ体験　1月9日は幼児から大人まで先着20人",
+    "summary": "新年に百人一首の札に触れてみたい人を、十和田百人一首愛好会が募っています。土曜の午前に開く2時間の体験です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "hours": "10:00～12:00",
+    "venue": "十和田市民文化センター",
+    "address": "青森県十和田市西三番町2-1",
+    "fee": "無料",
+    "booking": "先着20人。受付方法は広報21ページの愛好会窓口へご確認ください。",
+    "sections": [
+      {
+        "heading": "親子でも参加できる対象年齢",
+        "text": "幼児から一般までが対象です。世代を問わず参加でき、参加費はかかりません。札の持参や事前申し込みについては市の告知に記載がないため、愛好会にご確認ください。"
+      },
+      {
+        "heading": "会場までの行き方",
+        "text": "会場は西三番町の市民文化センターです。車での来場を予定する方は、市のアクセス案内で駐車場の位置を確認してからお越しください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田百人一首愛好会・市民の広場「広報とわだ」2027年1月号・21ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+      },
+      {
+        "name": "十和田市・市民文化センターへのアクセス",
+        "url": "https://www.city.towada.lg.jp/shisei/shisetsu/access.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Cultural Experience",
+      "title": "Hyakunin Isshu Karuta Experience at Towada Citizens' Cultural Center. January 9th: First 20 people, from toddlers to adults.",
+      "summary": "The Towada Hyakunin Isshu Enthusiasts' Association is recruiting people who want to try playing Hyakunin Isshu in the new year. This is a 2-hour experience held on Saturday mornings.",
+      "hours": "10:00-12:00",
+      "venue": "Towada Citizens' Cultural Center",
+      "address": "2-1 Nishisanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "First 20 people. Please check the registration method for the Enthusiasts' Association contact on page 21 of the public relations magazine.",
+      "sections": [
+        {
+          "heading": "Target age for parent-child participation",
+          "text": "Open to children to adults. Participation is free and open to all ages. Please contact the club regarding bringing cards or pre-registration, as this information is not included in the city's announcement."
+        },
+        {
+          "heading": "Directions to the venue",
+          "text": "The venue is the Civic Culture Center in Nishisanbancho. Those planning to come by car should check the city's access guide for parking information before arriving."
+        }
+      ],
+      "sources": [
+        "Towada Hyakunin Isshu Lovers' Association / Civic Plaza \"Towada Public Relations\" January 2027 issue, page 21",
+        "Access to Towada City Civic Culture Center"
+      ]
+    },
+    "ko": {
+      "category": "문화 체험",
+      "title": "도와다 시민 문화 센터에서 백인 일수 카르타 체험 1월 9일은 유아부터 어른까지 선착 20명",
+      "summary": "새해에 백인 일수의 지폐를 접하고 싶은 사람을, 도와다 백인 일수 애호회가 모집하고 있습니다. 토요일 오전에 열리는 2시간의 체험입니다.",
+      "hours": "10:00～12:00",
+      "venue": "도와다 시민 문화 센터",
+      "address": "아오모리현 도와다시 니시산반초 2-1",
+      "fee": "무료",
+      "booking": "선착 20명. 접수 방법은 홍보 21 페이지의 애호회 창구에 확인해 주세요.",
+      "sections": [
+        {
+          "heading": "부모와 자식이라도 참가할 수 있는 대상 연령",
+          "text": "유아부터 일반까지가 대상입니다. 세대를 불문하고 참가할 수 있어 참가비는 들지 않습니다. 지폐의 지참이나 사전 신청에 대해서는 시의 고지에 기재가 없기 때문에, 애호회에 확인해 주세요."
+        },
+        {
+          "heading": "회장까지 가는 방법",
+          "text": "회장은 니시산반초의 시민 문화 센터입니다. 차로의 입장을 예정하는 분은, 시의 액세스 안내에서 주차장의 위치를 확인하고 나서 와 주세요."
+        }
+      ],
+      "sources": [
+        "도와다 백인 일수 애호회·시민의 광장 “홍보와 와다” 2027년 1월호·21페이지",
+        "도와다시·시민 문화 센터에의 액세스"
+      ]
+    },
+    "zh-CN": {
+      "category": "文化体验",
+      "title": "十和田市民文化中心举办百人一首歌牌体验活动。1月9日：限前20名，从幼儿到成人均可参加。",
+      "summary": "十和田百人一首爱好者协会招募想在新年体验百人一首纸牌游戏的人士。这是周六上午举行、时长2小时的体验活动。",
+      "hours": "10:00-12:00",
+      "venue": "十和田市民文化中心",
+      "address": "青森县十和田市西三番町2-1",
+      "fee": "免费",
+      "booking": "名额有限，仅限前20名。请查阅宣传杂志第21页，了解爱好者协会的报名方式。",
+      "sections": [
+        {
+          "heading": "亲子参与年龄限制",
+          "text": "适合儿童至成人。活动免费，不限年龄。由于市府公告中未包含相关信息，请与俱乐部联系，了解是否需要携带会员卡或提前报名。"
+        },
+        {
+          "heading": "活动地点指南",
+          "text": "活动地点为西三番町市民文化中心。驾车前往者请在抵达前查阅市府交通指南，了解停车信息。"
+        }
+      ],
+      "sources": [
+        "十和田百人一首爱好者协会 / 市民广场《十和田市公关》2027年1月刊，第21页",
+        "十和田市市民文化中心交通指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "文化體驗",
+      "title": "十和田市民文化中心舉辦百人一首歌牌體驗活動。 1月9日：限前20名，從幼兒到成人均可參加。",
+      "summary": "十和田百人一首愛好者協會招募想在新年體驗百人一首紙牌遊戲的人士。這是週六上午舉行、時長2小時的體驗活動。",
+      "hours": "10:00-12:00",
+      "venue": "十和田市民文化中心",
+      "address": "青森縣十和田市西三番町2-1",
+      "fee": "免費",
+      "booking": "名額有限，僅限前20名。請查閱宣傳雜誌第21頁，以了解愛好者協會的報名方式。",
+      "sections": [
+        {
+          "heading": "親子參與年齡限制",
+          "text": "適合兒童至成人。活動免費，不限年齡。由於市政府公告中未包含相關信息，請與俱樂部聯繫，以了解是否需要攜帶會員卡或提前報名。"
+        },
+        {
+          "heading": "活動地點指南",
+          "text": "活動地點為西三番町市民文化中心。開車前往者請於抵達前查閱市府交通指南，以了解停車資訊。"
+        }
+      ],
+      "sources": [
+        "十和田百人一首愛好者協會 / 市民廣場《十和田市公關》2027年1月刊，第21頁",
+        "十和田市市民文化中心交通指南"
+      ]
+    },
+    "th": {
+      "category": "ประสบการณ์ทางวัฒนธรรม",
+      "title": "ประสบการณ์การเล่นคารุตะฮิยากุนิน อิชชู ที่ศูนย์วัฒนธรรมประชาชนโทวาดะ วันที่ 9 มกราคม: 20 คนแรกเท่านั้น ตั้งแต่เด็กเล็กจนถึงผู้ใหญ่",
+      "summary": "สมาคมผู้ชื่นชอบคารุตะฮิยากุนิน อิชชู โทวาดะ กำลังรับสมัครผู้ที่สนใจลองเล่นคารุตะฮิยากุนิน อิชชู ในปีใหม่นี้ เป็นประสบการณ์ 2 ชั่วโมง จัดขึ้นในเช้าวันเสาร์",
+      "hours": "10:00-12:00",
+      "venue": "ศูนย์วัฒนธรรมพลเมืองโทวาดะ",
+      "address": "2-1 นิชิซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "รับ 20 ท่านแรก โปรดตรวจสอบวิธีการลงทะเบียนสำหรับข้อมูลติดต่อสมาคมผู้สนใจในหน้า 21 ของนิตยสารประชาสัมพันธ์",
+      "sections": [
+        {
+          "heading": "กลุ่มเป้าหมายอายุสำหรับการเข้าร่วมกิจกรรมของผู้ปกครองและเด็ก",
+          "text": "เปิดรับตั้งแต่เด็กจนถึงผู้ใหญ่ การเข้าร่วมฟรีและเปิดกว้างสำหรับทุกเพศทุกวัย โปรดติดต่อชมรมเกี่ยวกับการนำบัตรหรือการลงทะเบียนล่วงหน้า เนื่องจากข้อมูลนี้ไม่ได้รวมอยู่ในประกาศของเมือง"
+        },
+        {
+          "heading": "เส้นทางไปยังสถานที่จัดงาน",
+          "text": "สถานที่จัดงานคือศูนย์วัฒนธรรมพลเมืองในนิชิซันบันโช ผู้ที่วางแผนจะเดินทางโดยรถยนต์ควรตรวจสอบคู่มือการเข้าถึงของเมืองสำหรับข้อมูลที่จอดรถก่อนเดินทางมาถึง"
+        }
+      ],
+      "sources": [
+        "สมาคมผู้รักศิลปะอิชชูแห่งเมืองโทวาดะ / ศูนย์ประชาสัมพันธ์เมืองโทวาดะ ฉบับเดือนมกราคม 2027 หน้า 21",
+        "การเข้าชมศูนย์วัฒนธรรมเมืองโทวาดะ"
+      ]
+    }
+  }
+}

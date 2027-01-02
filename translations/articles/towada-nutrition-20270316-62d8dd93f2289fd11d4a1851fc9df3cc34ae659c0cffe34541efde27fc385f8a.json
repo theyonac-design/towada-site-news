@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "towada-nutrition-20270316",
+    "category": "市民相談",
+    "title": "3月16日（火）の無料栄養相談　十和田市保健センターで年度内最後の実施",
+    "summary": "3月の相談日は火曜日。食事や栄養について、生活に合った工夫を管理栄養士と一緒に考えられます。対象は十和田市民です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-03-16",
+    "end": "2027-03-16",
+    "hours": "9:30、10:20、11:10、13:15、14:05、14:55開始。各約30分。",
+    "venue": "十和田市保健センター",
+    "address": "青森県十和田市西十三番町4-37",
+    "fee": "無料",
+    "booking": "健康増進課（0176-51-6791）に電話予約。実施日の2日前まで。",
+    "sections": [
+      {
+        "heading": "電話では「栄養相談の申し込み」と伝えてください",
+        "text": "年度内で最後の相談日です。予約期限となる2日前は3月14日（日）です。窓口が開いている12日（金）までの電話をおすすめします。"
+      },
+      {
+        "heading": "相談時間は申込状況に応じて決定",
+        "text": "市では食育SATシステムを使った食事のバランスチェックも行っています。相談したい内容と希望の時間帯を伝え、予約の際に実際の開始時刻を確認してください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市健康増進課・栄養相談の対象と予約方法",
+        "url": "https://www.city.towada.lg.jp/fukushi/soudan/eiyousoudan.html"
+      },
+      {
+        "name": "十和田市・令和8年度栄養相談の日程と相談枠",
+        "url": "https://www.city.towada.lg.jp/fukushi/soudan/files/R8eiyousoudan.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Citizen Consultation",
+      "title": "Free nutrition consultation on Tuesday, March 16th. Last session of the fiscal year at the Towada City Health Center.",
+      "summary": "Consultation days in March are Tuesdays. You can discuss diet and nutrition strategies tailored to your lifestyle with a registered dietitian. For Towada City residents only.",
+      "hours": "Start times: 9:30, 10:20, 11:10, 13:15, 14:05, 14:55. Each session is approximately 30 minutes.",
+      "venue": "Towada City Health Center",
+      "address": "4-37 Nishi-Jusanbancho, Towada City, Aomori Prefecture",
+      "fee": "Free",
+      "booking": "Make a reservation by phone with the Health Promotion Division (0176-51-6791). Reservations must be made at least two days before the event.",
+      "sections": [
+        {
+          "heading": "When calling, please state that you would like to \"apply for a nutrition consultation.\"",
+          "text": "This is the last consultation day of the fiscal year. The reservation deadline is two days prior, Sunday, March 14th. We recommend calling by Friday, March 12th, while the office is open."
+        },
+        {
+          "heading": "Consultation times will be determined based on the number of applicants.",
+          "text": "The city also offers a nutritional balance check using the Food Education SAT system. Please inform us of the topics you wish to discuss and your preferred time slot, and confirm the actual start time when making a reservation."
+        }
+      ],
+      "sources": [
+        "Towada City Health Promotion Division - Target and reservation method for nutrition consultations",
+        "Towada City - Schedule and consultation slots for nutrition consultations in FY2026"
+      ]
+    },
+    "ko": {
+      "category": "시민 상담",
+      "title": "3월 16일(화)의 무료 영양 상담 도와다시 보건 센터에서 연도 내 마지막 실시",
+      "summary": "3월의 상담일은 화요일. 식사와 영양에 대해 생활에 맞는 궁리를 관리 영양사와 함께 생각할 수 있습니다. 대상은 도와다 시민입니다.",
+      "hours": "9:30, 10:20, 11:10, 13:15, 14:05, 14:55 시작. 각 약 30분.",
+      "venue": "도와다시 보건 센터",
+      "address": "아오모리현 도와다시 니시토산반초 4-37",
+      "fee": "무료",
+      "booking": "건강 증진과(0176-51-6791)에 전화 예약. 실시일 2일 전까지.",
+      "sections": [
+        {
+          "heading": "전화로 「영양 상담의 신청」이라고 말해 주세요",
+          "text": "연도 내에서 마지막 상담일입니다. 예약 기한이 되기 2일 전은 3월 14일(일)입니다. 창구가 열려 있는 12일(금)까지의 전화를 추천합니다."
+        },
+        {
+          "heading": "상담 시간은 신청 상황에 따라 결정",
+          "text": "시에서는 식육 SAT 시스템을 사용한 식사의 밸런스 체크도 실시하고 있습니다. 상담하고 싶은 내용과 희망의 시간대를 전해, 예약시에 실제의 개시 시각을 확인해 주세요."
+        }
+      ],
+      "sources": [
+        "도와다시 건강 증진과·영양 상담의 대상과 예약 방법",
+        "도와다시·영화 8년도 영양 상담의 일정과 상담 프레임"
+      ]
+    },
+    "zh-CN": {
+      "category": "市民咨询",
+      "title": "3月16日（周二）提供免费营养咨询。这是十和田市保健中心本财年的最后一场咨询。",
+      "summary": "三月份的咨询日为每周二。您可以与注册营养师讨论适合您生活方式的饮食和营养策略。仅限十和田市居民参加。",
+      "hours": "开始时间：9:30、10:20、11:10、13:15、14:05、14:55。每次咨询时长约30分钟。",
+      "venue": "十和田市保健中心",
+      "address": "青森县十和田市西十三番町4-37",
+      "fee": "免费",
+      "booking": "请致电健康促进科（0176-51-6791）预约。预约需至少提前两天。",
+      "sections": [
+        {
+          "heading": "致电时，请说明您想“咨询营养问题”。",
+          "text": "本财年最后一次咨询日。预约截止日期为两天前，即3月14日星期日。建议您在3月12日星期五办公室开放期间致电预约。"
+        },
+        {
+          "heading": "咨询时间将根据申请人数确定。",
+          "text": "十和田市还提供使用“食品教育SAT”系统的营养均衡检查。请告知您希望讨论的主题和您偏好的时间段，并在预约时确认实际开始时间。"
+        }
+      ],
+      "sources": [
+        "十和田市健康促进科 - 营养咨询的目标人群及预约方式",
+        "十和田市 - 2026财年营养咨询安排及咨询时段"
+      ]
+    },
+    "zh-TW": {
+      "category": "市民諮詢",
+      "title": "3月16日（週二）提供免費營養諮詢。這是十和田市保健中心本財政年度的最後一場諮詢。",
+      "summary": "三月的諮詢日為每週二。您可以與註冊營養師討論適合您生活方式的飲食和營養策略。僅限十和田市居民參加。",
+      "hours": "開始時間：9:30、10:20、11:10、13:15、14:05、14:55。每次諮詢時間約30分鐘。",
+      "venue": "十和田市保健中心",
+      "address": "青森縣十和田市西十三番町4-37",
+      "fee": "免費",
+      "booking": "請致電健康促進科（0176-51-6791）預約。預約需至少提前兩天。",
+      "sections": [
+        {
+          "heading": "致電時，請說明您想「諮詢營養問題」。",
+          "text": "本財政年度最後一次諮詢日。預約截止日期為兩天前，即3月14日星期日。建議您在3月12日星期五辦公室開放期間致電預約。"
+        },
+        {
+          "heading": "諮詢時間將根據申請人數決定。",
+          "text": "十和田市也提供使用「食品教育SAT」系統的營養均衡檢查。請告知您希望討論的主題和您偏好的時間段，並在預約時確認實際開始時間。"
+        }
+      ],
+      "sources": [
+        "十及田市健康促進科 - 營養諮詢的目標族群及預約方式",
+        "十及田市 - 2026財政年度營養諮詢安排及諮詢時段"
+      ]
+    },
+    "th": {
+      "category": "การให้คำปรึกษาประชาชน",
+      "title": "ให้คำปรึกษาด้านโภชนาการฟรีในวันอังคารที่ 16 มีนาคม ครั้งสุดท้ายของปีงบประมาณ ณ ศูนย์สุขภาพเมืองโทวาดา",
+      "summary": "วันให้คำปรึกษาในเดือนมีนาคมคือวันอังคาร คุณสามารถพูดคุยเกี่ยวกับกลยุทธ์ด้านอาหารและโภชนาการที่เหมาะสมกับไลฟ์สไตล์ของคุณกับนักโภชนาการที่ขึ้นทะเบียนแล้ว สำหรับผู้อยู่อาศัยในเมืองโทวาดาเท่านั้น",
+      "hours": "เวลาเริ่มต้น: 9:30, 10:20, 11:10, 13:15, 14:05, 14:55 แต่ละรอบใช้เวลาประมาณ 30 นาที",
+      "venue": "ศูนย์สุขภาพเมืองโทวาดะ",
+      "address": "4-37 นิชิ-จูซันบันโช เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ฟรี",
+      "booking": "สำรองที่นั่งทางโทรศัพท์กับฝ่ายส่งเสริมสุขภาพ (0176-51-6791) ต้องสำรองที่นั่งล่วงหน้าอย่างน้อยสองวันก่อนวันจัดงาน",
+      "sections": [
+        {
+          "heading": "เมื่อโทรติดต่อ กรุณาแจ้งว่าต้องการ \"ขอรับคำปรึกษาด้านโภชนาการ\"",
+          "text": "นี่คือวันให้คำปรึกษาวันสุดท้ายของปีงบประมาณ กำหนดปิดรับจองคือสองวันก่อนวันงาน คือวันอาทิตย์ที่ 14 มีนาคม ขอแนะนำให้โทรจองภายในวันศุกร์ที่ 12 มีนาคม ในช่วงเวลาทำการของสำนักงาน"
+        },
+        {
+          "heading": "เวลาในการให้คำปรึกษาจะถูกกำหนดตามจำนวนผู้สมัคร",
+          "text": "เมืองโทวาดะยังมีบริการตรวจสอบสมดุลทางโภชนาการโดยใช้ระบบ Food Education SAT โปรดแจ้งหัวข้อที่คุณต้องการพูดคุยและช่วงเวลาที่คุณต้องการ และยืนยันเวลาเริ่มต้นจริงเมื่อทำการจอง"
+        }
+      ],
+      "sources": [
+        "ฝ่ายส่งเสริมสุขภาพเมืองโทวาดะ - กลุ่มเป้าหมายและวิธีการจองสำหรับการให้คำปรึกษาด้านโภชนาการ",
+        "เมืองโทวาดะ - ตารางเวลาและช่วงเวลาให้คำปรึกษาด้านโภชนาการในปีงบประมาณ 2026"
+      ]
+    }
+  }
+}

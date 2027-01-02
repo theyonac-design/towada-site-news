@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "towadako-album-20270127",
+    "category": "子育て",
+    "title": "とわだこ中央保育園で1月27日・28日にアルバム制作　参加は予約制",
+    "summary": "1月最後の水曜と木曜はアルバムを作る日です。会場は十和田市奥瀬のとわだこ中央保育園内にある支援センターです。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-27",
+    "end": "2027-01-28",
+    "hours": "両日とも活動の開始時刻はセンターへご確認ください。",
+    "venue": "とわだこ中央保育園 地域子育て支援センター",
+    "address": "青森県十和田市奥瀬字中平211",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要予約。",
+    "sections": [
+      {
+        "heading": "写真の用意は申し込み時に確認",
+        "text": "園の月間予定では27日と28日の両日に制作が予定されています。どちらか一日の参加ができるか、写真の枚数や大きさに指定があるかは、事前にお問い合わせください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "予約はとわだこ中央保育園の支援センター（0176-70-3062）へ。開放時間は祝日を除く月曜から金曜の9時～16時です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "とわだこ中央保育園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_towadakotyuou.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Album making at Towadako Chuo Nursery School on January 27th and 28th. Participation is by reservation only.",
+      "summary": "The last Wednesday and Thursday of January are album making days. The venue is the support center located within Towadako Chuo Nursery School in Okuse, Towada City.",
+      "hours": "Please check with the center for the start time of the activity on both days.",
+      "venue": "Towadako Chuo Nursery School Community Childcare Support Center",
+      "address": "211 Nakadaira, Okuse, Towada City, Aomori Prefecture",
+      "fee": "Use of the center is free. Please check for material fees etc. when making a reservation.",
+      "booking": "Reservation required.",
+      "sections": [
+        {
+          "heading": "Please confirm photo preparation when applying.",
+          "text": "The nursery school's monthly schedule includes album making on both the 27th and 28th. Please inquire in advance if you can participate on either day, and if there are any specifications regarding the number or size of photos."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "Reservations should be made at the Towadako Chuo Nursery School Support Center (0176-70-3062). Opening hours are 9:00 AM to 4:00 PM, Monday through Friday, excluding holidays."
+        }
+      ],
+      "sources": [
+        "Towada Central Nursery School/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "도와다코 중앙 보육원에서 1월 27일·28일에 앨범 제작 참가는 예약제",
+      "summary": "1월 마지막 수요일과 목요일은 앨범을 만드는 날입니다. 회장은 도와다시 오쿠세의 도와다코 중앙 보육원 내에 있는 지원 센터입니다.",
+      "hours": "양일 모두 활동의 개시 시각은 센터에 확인해 주세요.",
+      "venue": "도와다코 중앙 보육원 지역 육아 지원 센터",
+      "address": "아오모리현 도와다시 오쿠세자 나카히라 211",
+      "fee": "센터의 이용은 무료. 재료비등의 유무는 예약시에 확인해 주십시오.",
+      "booking": "예약 필요.",
+      "sections": [
+        {
+          "heading": "사진의 준비는 신청시에 확인",
+          "text": "원의 월간 예정에서는 27일과 28일의 양일에 제작이 예정되어 있습니다. 어느 날 하루에 참가할 수 있는지, 사진의 매수나 크기에 지정이 있는지는, 사전에 문의해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "예약은 도와다코 중앙 보육원의 지원 센터(0176-70-3062)에. 개방 시간은 공휴일을 제외한 월요일부터 금요일 9시~16시입니다."
+        }
+      ],
+      "sources": [
+        "도와다코 중앙 보육원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "1月27日和28日，十和田湖中央幼儿园将举办相册制作活动。需提前预约。",
+      "summary": "1月的最后一个星期三和星期四是相册制作日。地点位于十和田市奥濑町的十和田湖中央幼儿园内的支援中心。",
+      "hours": "请向支援中心咨询这两天活动的具体开始时间。",
+      "venue": "十和田湖中央幼儿园社区儿童保育支援中心",
+      "address": "青森县十和田市奥濑中平211号",
+      "fee": "中心免费使用。预约时请咨询材料费等相关费用。",
+      "booking": "需预约。",
+      "sections": [
+        {
+          "heading": "报名时请确认照片准备要求。",
+          "text": "幼儿园每月活动安排包括1月27日和28日的相册制作。请提前咨询您是否可以参加其中一天的活动，以及对照片数量或尺寸是否有任何要求。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "请在十和田湖中央幼儿园支援中心（0176-70-3062）进行预约。办公时间为周一至周五上午9:00至下午4:00（节假日除外）。"
+        }
+      ],
+      "sources": [
+        "十和田中央托儿所/儿童保育支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "1月27日和28日，十和田湖中央幼兒園將舉辦相簿製作活動。需提前預約。",
+      "summary": "1月的最後一個星期三和星期四是相簿製作日。地點位於十和田市奧瀨町的十和田湖中央幼兒園內的支援中心。",
+      "hours": "請向支援中心諮詢這兩天活動的具體開始時間。",
+      "venue": "十和田湖中央幼兒園社區兒童照顧支援中心",
+      "address": "青森縣十和田市奧瀨中平211號",
+      "fee": "中心免費使用。預約時請諮詢材料費等相關費用。",
+      "booking": "需預約。",
+      "sections": [
+        {
+          "heading": "報名時請確認照片準備要求。",
+          "text": "幼兒園每月活動安排包括1月27日和28日的相簿製作。請提前諮詢您是否可以參加其中一天的活動，以及對照片數量或尺寸是否有任何要求。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "請於十和田湖中央幼兒園支援中心（0176-70-3062）預約。辦公時間為週一至週五上午9:00至下午4:00（假日除外）。"
+        }
+      ],
+      "sources": [
+        "十和田中央托兒所/兒童照顧支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "กิจกรรมทำอัลบั้มภาพ ณ โรงเรียนอนุบาลโทวาดาโกะ ชูโอ ในวันที่ 27 และ 28 มกราคม ต้องจองล่วงหน้าเท่านั้น",
+      "summary": "วันพุธและพฤหัสบดีสุดท้ายของเดือนมกราคม เป็นวันทำอัลบั้มภาพ สถานที่คือศูนย์สนับสนุนซึ่งตั้งอยู่ภายในโรงเรียนอนุบาลโทวาดาโกะ ชูโอ ในโอคุเซะ เมืองโทวาดะ",
+      "hours": "โปรดตรวจสอบกับศูนย์ฯ เกี่ยวกับเวลาเริ่มต้นของกิจกรรมในทั้งสองวัน",
+      "venue": "ศูนย์สนับสนุนการดูแลเด็กชุมชนโรงเรียนอนุบาลโทวาดาโกะ ชูโอ",
+      "address": "211 นากาไดระ โอคุเสะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "การใช้ศูนย์ฟรี โปรดตรวจสอบค่าวัสดุอุปกรณ์ ฯลฯ เมื่อทำการจอง",
+      "booking": "ต้องทำการจองล่วงหน้า",
+      "sections": [
+        {
+          "heading": "โปรดยืนยันการเตรียมรูปถ่ายเมื่อสมัคร",
+          "text": "ตารางกิจกรรมประจำเดือนของโรงเรียนอนุบาลรวมถึงกิจกรรมทำอัลบั้มภาพในวันที่ 27 และ 28 โปรดสอบถามล่วงหน้าหากคุณสามารถเข้าร่วมได้ในวันใดวันหนึ่ง และหากมีข้อกำหนดใด ๆ เกี่ยวกับจำนวนหรือขนาดของรูปถ่าย"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "การจองควรทำที่ศูนย์สนับสนุนโรงเรียนอนุบาลโทวาดาโกะ ชูโอ (0176-70-3062) เวลาทำการ 9:00 น. - 16:00 น. วันจันทร์ - วันศุกร์ ยกเว้นวันหยุดนักขัตฤกษ์"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของโรงเรียนอนุบาลกลางโทวาดะ/ศูนย์สนับสนุนการดูแลเด็ก (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}

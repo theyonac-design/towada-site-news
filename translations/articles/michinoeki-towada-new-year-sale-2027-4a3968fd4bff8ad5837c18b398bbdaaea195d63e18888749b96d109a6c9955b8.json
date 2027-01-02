@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "michinoeki-towada-new-year-sale-2027",
+    "category": "初売り",
+    "title": "道の駅とわだ 新春初売フェア2027",
+    "summary": "2027年1月2日・3日、十和田市の道の駅とわだ「とわだぴあ」で新春初売フェア。福袋や特売品、抽選企画が予定されています。",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "start": "2027-01-02",
+    "end": "2027-01-03",
+    "hours": "両日10:00～18:00（施設の営業時間）。各企画の終了時刻・在庫は主催者案内を確認",
+    "venue": "道の駅とわだ とわだぴあ",
+    "address": "青森県十和田市伝法寺平窪37-2",
+    "fee": "入場料の記載なし。購入商品は有料。抽選参加には対象レシート3,000円以上が必要",
+    "booking": "一般の来場に事前予約の案内なし。企画の詳細は主催者へ確認",
+    "sections": [
+      {
+        "heading": "新年の買い物と抽選企画",
+        "text": "道の駅とわだの初売りは2日間。対象の買い物レシートで抽選に参加でき、飲食のレシートと食券は対象外です。お菓子や卵の福袋、子ども向けの無料ガチャも予定されています。"
+      },
+      {
+        "heading": "来場前に確認したいこと",
+        "text": "産直品を活用したふるまいや飲食利用者向けのサービスは、用意された分がなくなり次第終了します。施設の営業時間は両日10時から18時ですが、各企画が終日行われるとは限りません。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "道の駅とわだ 主催者公式発表",
+        "url": "https://www.towadapia.com/2026/12/22/new-year-sale-2027/"
+      },
+      {
+        "name": "とわこみゅ イベント詳細",
+        "url": "https://towakomyu.com/events/michinoeki-towada-shinshun-fair-2027/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "New Year's Sale",
+      "title": "Michi-no-Eki Towada New Year's First Sale Fair 2027",
+      "summary": "January 2nd and 3rd, 2027, Michi-no-Eki Towada \"Towada Pia\" in Towada City. Lucky bags, special sales, and raffle events are planned.",
+      "hours": "Both days 10:00-18:00 (facility hours). Check the organizer's information for the end time and availability of each event.",
+      "venue": "Michi-no-Eki Towada Towada Pia",
+      "address": "37-2 Denpoji Hirakubo, Towada City, Aomori Prefecture",
+      "fee": "No admission fee is listed. Purchased items are subject to a fee. A receipt of 3,000 yen or more is required to participate in the raffle.",
+      "booking": "No advance reservation information is provided for general visitors. Check with the organizer for details of the events.",
+      "sections": [
+        {
+          "heading": "New Year's shopping and raffle events.",
+          "text": "Michi-no-Eki Towada's New Year's sale is for two days. You can participate in the raffle with eligible shopping receipts; food and drink receipts and meal tickets are not eligible. Lucky bags of sweets and eggs, and a free gacha for children are also planned."
+        },
+        {
+          "heading": "Things to check before visiting",
+          "text": "The free samples and services for customers using locally sourced products will end once supplies run out. The facility's operating hours are from 10:00 to 18:00 on both days, but not all events will necessarily be held throughout the day."
+        }
+      ],
+      "sources": [
+        "Michi-no-Eki Towada Official Announcement from the Organizer",
+        "Towakomyu Event Details"
+      ]
+    },
+    "ko": {
+      "category": "첫판매",
+      "title": "미치노에키와 와다 신춘 초매 페어 2027",
+      "summary": "2027년 1월 2일 · 3일, 도와다시의 미치노에키와 와다 “도와다피아”로 신춘 초매 페어. 복주머니나 특매품, 추첨 기획이 예정되어 있습니다.",
+      "hours": "양일 10:00~18:00(시설의 영업시간). 각 기획의 종료 시각・재고는 주최자 안내를 확인",
+      "venue": "미치노에키와 와다 도와다 피아",
+      "address": "아오모리현 도와다시 덴호지 히라쿠보 37-2",
+      "fee": "입장료 기재 없음. 구입 상품은 유료. 추첨 참가에는 대상 영수증 3,000엔 이상이 필요",
+      "booking": "일반 방문에 사전 예약 안내 없음. 기획의 상세는 주최자에게 확인",
+      "sections": [
+        {
+          "heading": "새해 쇼핑과 추첨 기획",
+          "text": "미치노에키와 와다의 첫판매는 2일간. 대상의 쇼핑 영수증으로 추첨에 참가할 수 있으며, 음식의 영수증과 식권은 대상외입니다. 과자와 달걀 복주머니, 어린이용 무료 뽑기도 예정되어 있습니다."
+        },
+        {
+          "heading": "방문 전에 확인하고 싶은 것",
+          "text": "산직품을 활용한 행동이나 음식 이용자용의 서비스는, 준비된 분이 없어지는 대로 종료합니다. 시설의 영업 시간은 양일 10시부터 18시입니다만, 각 기획이 종일 행해지는 것은 아닙니다."
+        }
+      ],
+      "sources": [
+        "휴게소와 와다 주최자 공식 발표",
+        "도와코뮤 이벤트 상세"
+      ]
+    },
+    "zh-CN": {
+      "category": "新年促销",
+      "title": "十和田道之驿2027年新年首场促销活动",
+      "summary": "2027年1月2日和3日，十和田市道之驿“十和田Pia”将举办福袋、特价商品及抽奖活动。",
+      "hours": "活动时间：每日10:00-18:00（场馆开放时间）。请查阅主办方信息了解各项活动的具体结束时间和参与人数。",
+      "venue": "道之驿十和田店 Towada Pia",
+      "address": "青森县十和田市电宝寺平久保37-2",
+      "fee": "未列出入场费。购买商品需支付手续费。参与抽奖需凭3000日元以上的购物小票。",
+      "booking": "不提供普通游客的预约信息。活动详情请咨询主办方。",
+      "sections": [
+        {
+          "heading": "新年购物及抽奖活动。",
+          "text": "道之驿十和田店新年促销活动为期两天。可凭符合条件的购物小票参与抽奖；餐饮小票及餐券不参与抽奖。另将赠送糖果、彩蛋福袋，并为儿童提供免费扭蛋。"
+        },
+        {
+          "heading": "参观前须知",
+          "text": "使用本地产品提供的免费样品和服务数量有限，先到先得。场地开放时间为两天的10:00至18:00，但并非所有活动都会在当天举行。"
+        }
+      ],
+      "sources": [
+        "十和田道之驿 主办方官方公告",
+        "十和田美术馆活动详情"
+      ]
+    },
+    "zh-TW": {
+      "category": "新年促銷",
+      "title": "十和田道之驛2027新年首場促銷活動",
+      "summary": "2027年1月2日和3日，十和田市道之驛「十和田Pia」將舉辦福袋、特價商品及抽獎活動。",
+      "hours": "活動時間：每日10:00-18:00（場館開放時間）。請查閱主辦單位資訊以了解各項活動的特定結束時間及參與人數。",
+      "venue": "道之驛十和田店 Towada Pia",
+      "address": "青森縣十和田市電寶寺平久保37-2",
+      "fee": "未列出入場費。購買商品需支付手續費。參加抽獎需憑3000日圓以上的購物小票。",
+      "booking": "不提供一般遊客的預約資訊。活動詳情請洽主辦單位。",
+      "sections": [
+        {
+          "heading": "新年購物及抽獎活動。",
+          "text": "道之驛十和田店新年促銷活動為期兩天。可憑符合資格的購物小票參加抽獎；餐飲小票及餐券不參加抽獎。另將贈送糖果、彩蛋福袋，並提供兒童免費扭蛋。"
+        },
+        {
+          "heading": "參觀前須知",
+          "text": "使用本地產品提供的免費樣品和服務數量有限，先到先得。場地開放時間為兩天的10:00至18:00，但並非所有活動都會在當天舉行。"
+        }
+      ],
+      "sources": [
+        "十和田道之驛 主辦單位官方公告",
+        "十和田美術館活動詳情"
+      ]
+    },
+    "th": {
+      "category": "งานลดราคาปีใหม่",
+      "title": "งานลดราคาปีใหม่ครั้งแรก 2027 ณ ศูนย์การค้ามิชิโนะเอกิ เมืองโทวาดะ",
+      "summary": "วันที่ 2 และ 3 มกราคม 2027 ณ ศูนย์การค้ามิชิโนะเอกิ เมืองโทวาดะ \"โทวาดะเพีย\" มีกิจกรรมแจกถุงนำโชค ลดราคาพิเศษ และจับฉลาก",
+      "hours": "ทั้งสองวัน เวลา 10:00-18:00 น. (เวลาทำการของสถานที่) โปรดตรวจสอบข้อมูลของผู้จัดงานสำหรับเวลาสิ้นสุดและความพร้อมของแต่ละกิจกรรม",
+      "venue": "ศูนย์การค้ามิชิโนะเอคิ โทวาดะ โทวาดะ เพีย",
+      "address": "37-2 เดนโปจิ ฮิราคุโบะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ไม่มีค่าเข้าชมระบุไว้ แต่จะมีค่าธรรมเนียมสำหรับสินค้าที่ซื้อ ต้องมีใบเสร็จรับเงินมูลค่า 3,000 เยนขึ้นไปจึงจะมีสิทธิ์เข้าร่วมการจับฉลาก",
+      "booking": "ไม่มีข้อมูลการจองล่วงหน้าสำหรับผู้เข้าชมทั่วไป โปรดตรวจสอบรายละเอียดของกิจกรรมกับผู้จัดงาน",
+      "sections": [
+        {
+          "heading": "กิจกรรมช้อปปิ้งและจับฉลากปีใหม่",
+          "text": "ศูนย์การค้ามิชิโนะเอคิ โทวาดะ จัดงานลดราคาปีใหม่ 2 วัน สามารถเข้าร่วมการจับฉลากได้ด้วยใบเสร็จรับเงินที่ตรงตามเงื่อนไข ใบเสร็จอาหารและเครื่องดื่ม และบัตรรับประทานอาหารไม่สามารถใช้ได้ นอกจากนี้ยังมีถุงขนมและไข่นำโชค และกาชาปองฟรีสำหรับเด็กอีกด้วย"
+        },
+        {
+          "heading": "สิ่งที่ควรตรวจสอบก่อนเข้าชม",
+          "text": "ตัวอย่างสินค้าและบริการฟรีสำหรับลูกค้าที่ใช้ผลิตภัณฑ์ที่ผลิตในท้องถิ่นจะสิ้นสุดลงเมื่อสินค้าหมด เวลาทำการของสถานที่คือ 10:00 - 18:00 น. ในทั้งสองวัน แต่กิจกรรมบางอย่างอาจไม่ได้จัดขึ้นตลอดทั้งวัน"
+        }
+      ],
+      "sources": [
+        "ประกาศอย่างเป็นทางการจากผู้จัดงาน Michi-no-Eki Towada",
+        "รายละเอียดกิจกรรมโทวาโคเมียว"
+      ]
+    }
+  }
+}

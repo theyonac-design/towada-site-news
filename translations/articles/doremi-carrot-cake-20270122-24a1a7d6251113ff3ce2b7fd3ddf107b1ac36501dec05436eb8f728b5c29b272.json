@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "doremi-carrot-cake-20270122",
+    "category": "子育て",
+    "title": "まるくこども園でキャロットケーキ作り　1月22日のドレミサークルは6組限定",
+    "summary": "子育て支援センターの親子クッキングで、にんじんを使ったお菓子を作ります。参加費は100円です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "hours": "10:00～11:30",
+    "venue": "まるくこども園 ドレミルーム",
+    "address": "青森県十和田市深持字佐々木平234-1",
+    "fee": "参加費100円。",
+    "booking": "6組限定。園のホームページで予約状況を確認。",
+    "sections": [
+      {
+        "heading": "調理は10時からの90分",
+        "text": "ドレミルームは9時30分から開いていますが、調理は10時に始まります。使用する食材や持ち物については、参加前に園へお問い合わせください。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "まるくこども園のホームページで「子育て支援センター」を開くと、当日の活動内容と予約状況を確認できます。申し込みはできるだけ同ページから。問い合わせは0176-25-7015へ。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "まるくこども園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_maruku.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Carrot cake making at Maruku Children's Garden. Doremi Circle on January 22nd is limited to 6 groups.",
+      "summary": "We will be making sweets using carrots at the parent-child cooking class at the Childcare Support Center. Participation fee is 100 yen.",
+      "hours": "10:00-11:30",
+      "venue": "Maruku Children's Garden Doremi Room",
+      "address": "234-1 Sasakidaira, Fukamochi, Towada City, Aomori Prefecture",
+      "fee": "Participation fee: 100 yen.",
+      "booking": "Limited to 6 groups. Check the reservation status on the garden's website.",
+      "sections": [
+        {
+          "heading": "Cooking will be 90 minutes starting at 10:00.",
+          "text": "The Doremi Room opens at 9:30, but cooking starts at 10:00. Please contact the garden before participating regarding ingredients and what to bring."
+        },
+        {
+          "heading": "Confirmation and contact information before participation",
+          "text": "You can check the day's activities and reservation status by opening \"Childcare Support Center\" on the Maruku Children's Garden website. Please apply from that page whenever possible. For inquiries, please call 0176-25-7015."
+        }
+      ],
+      "sources": [
+        "Maruku Children's Garden/Childcare Support Center January Schedule (City-published PDF)",
+        "Towada City Regional Childcare Support Center Locations and Usage Guide"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "마루코 아이원에서 캐럿 케이크 만들기 1월 22일의 도레미 서클은 6조 한정",
+      "summary": "육아 지원 센터의 부모와 자식 요리에서 당근을 사용한 과자를 만듭니다. 참가비는 100엔입니다.",
+      "hours": "10:00～11:30",
+      "venue": "마루코 어린이원 도레미룸",
+      "address": "아오모리현 도와다시 후카치자 사사키히라 234-1",
+      "fee": "참가비 100엔.",
+      "booking": "6조 한정. 원의 홈페이지에서 예약 상황을 확인.",
+      "sections": [
+        {
+          "heading": "요리는 10시부터 90분",
+          "text": "도레미룸은 9시 30분부터 열려 있지만 요리는 10시에 시작됩니다. 사용하는 재료와 소지품에 대해서는, 참가 전에 원에 문의해 주세요."
+        },
+        {
+          "heading": "참가 전 확인 및 연락처",
+          "text": "마루쿠도 아이원의 홈페이지에서 「육아 지원 센터」를 열면, 당일의 활동 내용과 예약 상황을 확인할 수 있습니다. 신청은 가능한 한 동 페이지로부터. 문의는 0176-25-7015에."
+        }
+      ],
+      "sources": [
+        "마루코 어린이원·육아 지원 센터 1월의 예정(시 게재 PDF)",
+        "도와다시·지역 육아 지원 센터의 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "胡萝卜蛋糕制作，地点：丸久儿童花园。1月22日多蕾米圈活动限6组。",
+      "summary": "我们将在育儿支援中心举办亲子烹饪课，用胡萝卜制作甜点。参与费用为100日元。",
+      "hours": "10:00-11:30",
+      "venue": "丸久儿童花园 Doremi 房间",
+      "address": "青森县十和田市深持笹木平234-1",
+      "fee": "参与费用：100日元。",
+      "booking": "限6组。请在花园网站上查询预约情况。",
+      "sections": [
+        {
+          "heading": "烹饪课将于10:00开始，时长90分钟。",
+          "text": "Doremi Room于9:30开放，但烹饪课于10:00开始。请在参加前联系花园，了解所需食材和携带物品。"
+        },
+        {
+          "heading": "参与前的确认和联系方式",
+          "text": "您可以通过丸久儿童花园官网的“儿童保育支援中心”查看当日活动及预约状态。请尽可能通过该页面进行预约。如有疑问，请致电0176-25-7015。"
+        }
+      ],
+      "sources": [
+        "丸久儿童花园/托儿所支援中心一月活动安排（市府公布的PDF文件）",
+        "十和田市区域托儿支援中心地址及使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "胡蘿蔔蛋糕製作，地點：丸久兒童花園。 1月22日多蕾米圈活動限6組。",
+      "summary": "我們將在育兒支援中心舉辦親子烹飪課，用胡蘿蔔製作甜點。參與費用為100日元。",
+      "hours": "10:00-11:30",
+      "venue": "丸久兒童花園 Doremi 房間",
+      "address": "青森縣十和田市深持笹木平234-1",
+      "fee": "參與費用：100日圓。",
+      "booking": "限6組。請在花園網站查詢預約狀況。",
+      "sections": [
+        {
+          "heading": "烹飪課將於10:00開始，長度為90分鐘。",
+          "text": "Doremi Room於9:30開放，但烹飪課於10:00開始。請在參加前聯絡花園，以了解所需食材和攜帶物品。"
+        },
+        {
+          "heading": "參與前的確認與聯絡方式",
+          "text": "您可以透過丸久兒童花園官網的「兒童照顧支援中心」查看當日活動及預約狀態。請盡可能透過該頁面進行預約。如有疑問，請致電0176-25-7015。"
+        }
+      ],
+      "sources": [
+        "丸久兒童花園/托兒所支援中心一月活動安排（市府公佈的PDF文件）",
+        "十和田市區域托兒支援中心地址及使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "การทำเค้กแครอท ที่สวนเด็กมารุคุ วงโดเรมิ วันที่ 22 มกราคม จำกัดเพียง 6 กลุ่ม",
+      "summary": "เราจะทำขนมหวานจากแครอทในชั้นเรียนทำอาหารสำหรับผู้ปกครองและเด็กที่ศูนย์สนับสนุนการดูแลเด็ก ค่าเข้าร่วม 100 เยน",
+      "hours": "10:00-11:30 น.",
+      "venue": "สวนเด็กมารุคุ ห้องโดเรมิ",
+      "address": "234-1 ซาซากิไดระ ฟุคาโมจิ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ค่าเข้าร่วม: 100 เยน",
+      "booking": "จำกัดเพียง 6 กลุ่ม ตรวจสอบสถานะการจองได้ที่เว็บไซต์ของสวน",
+      "sections": [
+        {
+          "heading": "การทำอาหารจะใช้เวลา 90 นาที เริ่มเวลา 10:00 น.",
+          "text": "ห้องโดเรมิเปิดเวลา 9:30 น. แต่การทำอาหารเริ่มเวลา 10:00 น. กรุณาติดต่อสวนก่อนเข้าร่วมเพื่อสอบถามเกี่ยวกับส่วนผสมและสิ่งที่ต้องนำมา"
+        },
+        {
+          "heading": "ข้อมูลการยืนยันและการติดต่อก่อนเข้าร่วม",
+          "text": "คุณสามารถตรวจสอบกิจกรรมประจำวันและสถานะการจองได้โดยเปิด \"ศูนย์สนับสนุนการดูแลเด็ก\" บนเว็บไซต์ของสวนเด็กมารุคุ กรุณาสมัครจากหน้านั้นทุกครั้งที่ทำได้ สำหรับสอบถามข้อมูลเพิ่มเติม กรุณาโทร 0176-25-7015"
+        }
+      ],
+      "sources": [
+        "ตารางกิจกรรมเดือนมกราคมของสวนเด็ก/ศูนย์สนับสนุนการดูแลเด็กมารุคุ (ไฟล์ PDF ที่เผยแพร่โดยเทศบาล)",
+        "สถานที่ตั้งและคู่มือการใช้งานศูนย์สนับสนุนการดูแลเด็กประจำภูมิภาคเมืองโทวาดะ"
+      ]
+    }
+  }
+}
