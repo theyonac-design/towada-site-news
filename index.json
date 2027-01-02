@@ -3194,6 +3194,236 @@
       ],
       "published": "2027-01-02",
       "updated": "2027-01-02"
+    },
+    {
+      "slug": "oirase-saturday-night-20270109",
+      "category": "グルメ",
+      "title": "奥入瀬サタデーナイト　1月9日の特別夜営業",
+      "summary": "1月9日（土）18時から20時30分まで、奥入瀬の醸造所直営レストランが夜営業。市街地からの無料送迎バスは予約制です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "hours": "18:00～20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "sources": [
+        {
+          "name": "OIRASE BEER 主催施設の公式日程",
+          "url": "https://oirase.beer/saturday-night/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-saturday-night-20270109-1800/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-saturday-night-20270123",
+      "category": "グルメ",
+      "title": "奥入瀬サタデーナイト　1月23日の特別夜営業",
+      "summary": "1月23日（土）18時から20時30分まで、奥入瀬の醸造所直営レストランが夜営業。市街地からの無料送迎バスは予約制です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "hours": "18:00～20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "sources": [
+        {
+          "name": "OIRASE BEER 主催施設の公式日程",
+          "url": "https://oirase.beer/saturday-night/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-saturday-night-20270123-1800/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-saturday-night-20270213",
+      "category": "グルメ",
+      "title": "奥入瀬サタデーナイト　2月13日の特別夜営業",
+      "summary": "2月13日（土）18時から20時30分まで、奥入瀬の醸造所直営レストランが夜営業。市街地からの無料送迎バスは予約制です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "hours": "18:00～20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "sources": [
+        {
+          "name": "OIRASE BEER 主催施設の公式日程",
+          "url": "https://oirase.beer/saturday-night/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-saturday-night-20270213-1800/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-saturday-night-20270227",
+      "category": "グルメ",
+      "title": "奥入瀬サタデーナイト　2月27日の特別夜営業",
+      "summary": "2月27日（土）18時から20時30分まで、奥入瀬の醸造所直営レストランが夜営業。市街地からの無料送迎バスは予約制です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "hours": "18:00～20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "sources": [
+        {
+          "name": "OIRASE BEER 主催施設の公式日程",
+          "url": "https://oirase.beer/saturday-night/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-saturday-night-20270227-1800/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-saturday-night-20270327",
+      "category": "グルメ",
+      "title": "奥入瀬サタデーナイト　3月27日の特別夜営業",
+      "summary": "3月27日（土）18時から20時30分まで、奥入瀬の醸造所直営レストランが夜営業。市街地からの無料送迎バスは予約制です。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "hours": "18:00～20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "sources": [
+        {
+          "name": "OIRASE BEER 主催施設の公式日程",
+          "url": "https://oirase.beer/saturday-night/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-saturday-night-20270327-1800/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-autonomous-guide-20270109",
+      "category": "自然体験",
+      "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　1月9日～1月11日",
+      "summary": "1月9日～1月11日に奥入瀬渓流館を集合場所とする無料ツアーを実施予定。午前便と午後便で、ガイドと冬の渓流を体験します。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-09",
+      "end": "2027-01-11",
+      "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+      "venue": "奥入瀬渓流館（集合）",
+      "sources": [
+        {
+          "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+          "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270109-0930/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-autonomous-guide-20270206",
+      "category": "自然体験",
+      "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　2月6日～2月8日",
+      "summary": "2月6日～2月8日に奥入瀬渓流館を集合場所とする無料ツアーを実施予定。午前便と午後便で、ガイドと冬の渓流を体験します。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-02-06",
+      "end": "2027-02-08",
+      "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+      "venue": "奥入瀬渓流館（集合）",
+      "sources": [
+        {
+          "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+          "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+        },
+        {
+          "name": "引用元：とわこみゅ（開催回の個別案内）",
+          "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270206-0930/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-autonomous-guide-20270116",
+      "category": "自然体験",
+      "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　1月16日・17日",
+      "summary": "1月16日・17日は公式運行日カレンダーに掲載されています。奥入瀬渓流館に集合し、午前便または午後便で冬の奥入瀬を巡る無料ガイドツアーです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+      "venue": "奥入瀬渓流館（集合）",
+      "sources": [
+        {
+          "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+          "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+        },
+        {
+          "name": "参考・引用元：とわこみゅ（公式運行日程を優先）",
+          "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270116-0930/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-autonomous-guide-20270122",
+      "category": "自然体験",
+      "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　1月22日～1月24日",
+      "summary": "1月22日～1月24日は公式運行日カレンダーに掲載されています。奥入瀬渓流館に集合し、午前便または午後便で冬の奥入瀬を巡る無料ガイドツアーです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+      "venue": "奥入瀬渓流館（集合）",
+      "sources": [
+        {
+          "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+          "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+        },
+        {
+          "name": "参考・引用元：とわこみゅ（公式運行日程を優先）",
+          "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270123-0930/"
+        }
+      ]
+    },
+    {
+      "slug": "oirase-autonomous-guide-20270129",
+      "category": "自然体験",
+      "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　1月29日～2月5日",
+      "summary": "1月29日～2月5日は公式運行日カレンダーに掲載されています。奥入瀬渓流館に集合し、午前便または午後便で冬の奥入瀬を巡る無料ガイドツアーです。",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "start": "2027-01-29",
+      "end": "2027-02-05",
+      "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+      "venue": "奥入瀬渓流館（集合）",
+      "sources": [
+        {
+          "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+          "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+        },
+        {
+          "name": "参考・引用元：とわこみゅ（公式運行日程を優先）",
+          "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270130-0930/"
+        }
+      ]
     }
   ]
 }
