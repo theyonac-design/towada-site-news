@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "towada-moving-out-online-suspension-2026",
+    "category": "行政手続き",
+    "title": "十和田市外への転出届、オンライン申請の一時停止を市が案内　窓口と郵送の手続きは",
+    "summary": "十和田市は12月25日、マイナポータルの一部申請が止まっていると案内しました。市外へ引っ越す人の転出手続きも対象です。市役所は12月29日から1月3日まで閉庁します。",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "announced": "2026-12-25",
+    "sections": [
+      {
+        "heading": "申請済みで期限が迫っている場合",
+        "text": "市の発表によると、停止は12月19日午後11時30分ごろからで、発表時点で再開日は未定です。停止前に送信した申請でも市が内容を確認できない場合があります。期限が近い方は、担当部署に受け付け状況を確認してください。"
+      },
+      {
+        "heading": "窓口は市役所本館1階の市民課へ",
+        "text": "転出届は引っ越す日の14日前から出せます。受付は祝日と年末年始を除く平日の午前8時30分から午後5時15分まで。住民異動届出書と本人確認書類を用意し、マイナンバーカードをお持ちの方は持参してください。代理人の場合は委任状と代理人の本人確認書類が必要です。"
+      },
+      {
+        "heading": "郵送で転出証明書を請求するには",
+        "text": "市民課宛てに、新旧の住所、旧住所の世帯主、転出した人の氏名・生年月日、転出日と日中の連絡先を記した用紙を送ります。本人確認書類のコピーと切手を貼った返信用封筒を同封します。証明書の発行は無料です。登録証などの返却が必要な場合もあるため、市の郵送案内で同封物を確認してください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市「マイナポータルを利用したオンライン申請の一時停止について」",
+        "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/jyumintoroku/mainapotal.html"
+      },
+      {
+        "name": "十和田市の転出届の受付期間・必要書類",
+        "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/jyumintoroku/tensyutu.html"
+      },
+      {
+        "name": "十和田市の転出証明書の郵便請求と送付先",
+        "url": "https://www.city.towada.lg.jp/kurashi/koseki-jyuminhyounado/kakusyusyomeisyo/yuubinseikyuu.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Administrative services",
+      "title": "Towada City announces temporary suspension of online moving-out notifications; counter and postal procedures",
+      "summary": "On December 25, Towada City announced a suspension affecting some MyNa Portal applications, including notifications for moving outside the city. City hall is closed from December 29 through January 3.",
+      "sections": [
+        {
+          "heading": "If you already applied and the deadline is near",
+          "text": "According to the city, the suspension began around 11:30 p.m. on December 19, with no restart date determined at the time of the announcement. The city may be unable to review applications submitted before the suspension. Contact the responsible division to confirm receipt if the deadline is approaching."
+        },
+        {
+          "heading": "Visit the Citizen Services Division on the first floor of city hall",
+          "text": "Moving-out notifications can be submitted from 14 days before the move. Reception is weekdays 8:30 a.m.–5:15 p.m., excluding holidays and the New Year closure. Prepare a resident relocation notification and identification; bring your My Number card if you have one. Representatives need a letter of authorization and their own identification."
+        },
+        {
+          "heading": "Request a moving-out certificate by mail",
+          "text": "Mail the Citizen Services Division a document stating old and new addresses, head of household at the old address, name and date of birth of the person moving, move date and daytime contact details. Include a copy of identification and a stamped return envelope. Issuance is free. Some registration cards may need to be returned; check the city's postal guidance for required enclosures."
+        }
+      ],
+      "sources": [
+        "Towada City: temporary suspension of online applications through MyNa Portal",
+        "Towada City moving-out notifications: reception period and required documents",
+        "Towada City postal request and mailing destination for moving-out certificate"
+      ]
+    },
+    "ko": {
+      "category": "행정 절차",
+      "title": "도와다시 외 전출 신고 온라인 신청 일시 중단…창구와 우편 절차 안내",
+      "summary": "도와다시는 12월 25일 마이나포털의 일부 신청이 중단됐다고 알렸습니다. 시외로 이사하는 전출 절차도 대상입니다. 시청은 12월 29일부터 1월 3일까지 휴무입니다.",
+      "sections": [
+        {
+          "heading": "이미 신청했고 기한이 가까운 경우",
+          "text": "시 발표에 따르면 중단은 12월 19일 오후 11시 30분경부터이며 발표 당시 재개일은 미정입니다. 중단 전에 전송한 신청도 시가 내용을 확인하지 못할 수 있습니다. 기한이 가까우면 담당 부서에 접수 여부를 확인하세요."
+        },
+        {
+          "heading": "시청 본관 1층 시민과 방문",
+          "text": "전출 신고는 이사일 14일 전부터 가능합니다. 공휴일과 연말연시를 제외한 평일 오전 8시 30분부터 오후 5시 15분까지 접수합니다. 주민이동신고서와 본인확인 서류를 준비하며 마이넘버 카드를 갖고 있으면 지참하세요. 대리인은 위임장과 대리인 신분확인 서류가 필요합니다."
+        },
+        {
+          "heading": "우편으로 전출증명서 신청",
+          "text": "시민과 앞으로 신·구 주소, 이전 주소의 세대주, 전출자의 성명·생년월일, 전출일과 주간 연락처를 적은 용지를 보냅니다. 본인확인 서류 사본과 우표를 붙인 회신용 봉투를 동봉합니다. 증명서 발급은 무료입니다. 등록증 등 반환이 필요할 수도 있으므로 시 우편 안내에서 동봉할 서류를 확인하세요."
+        }
+      ],
+      "sources": [
+        "도와다시 마이나포털 온라인 신청 일시 중단 안내",
+        "도와다시 전출신고 접수 기간 및 필요 서류",
+        "도와다시 전출증명서 우편 신청 및 송부처"
+      ]
+    },
+    "zh-CN": {
+      "category": "行政手续",
+      "title": "十和田市公布迁出市外在线申报暂时停止，介绍柜台和邮寄手续",
+      "summary": "十和田市12月25日公告，个人编号门户MyNa Portal的部分申请服务暂停，包括迁往市外的迁出手续。市政府12月29日至1月3日休假。",
+      "sections": [
+        {
+          "heading": "已经申请且期限将至",
+          "text": "据市政府公告，暂停始于12月19日23:30左右，公告时恢复日期尚未确定。即使暂停前提交的申请，市政府也可能无法查阅内容。期限临近者请向主管部门确认受理情况。"
+        },
+        {
+          "heading": "前往市政府本馆1楼市民课",
+          "text": "迁出申报可自搬家日14天前提交。受理时间为节假日及年末年初休假以外工作日8:30至17:15。准备居民变动申报表和身份证明；有个人编号卡者请携带。代理办理须备委托书及代理人身份证明。"
+        },
+        {
+          "heading": "如何邮寄申请迁出证明",
+          "text": "向市民课邮寄注明新旧地址、旧地址户主、迁出人姓名及出生日期、迁出日和日间联系方式的纸张。附身份证明复印件及贴好邮票的回邮信封。证明免费签发。可能需要退还登记证等，请查看市邮寄指南确认附件。"
+        }
+      ],
+      "sources": [
+        "十和田市MyNa Portal在线申请暂时停止公告",
+        "十和田市迁出申报受理期间及所需文件",
+        "十和田市迁出证明邮寄申请及寄送地址"
+      ]
+    },
+    "zh-TW": {
+      "category": "行政手續",
+      "title": "十和田市公布遷出市外線上申報暫停，介紹臨櫃及郵寄手續",
+      "summary": "十和田市12月25日公告，個人編號入口網站MyNa Portal的部分申請服務暫停，包括搬往市外的遷出手續。市府12月29日至1月3日休假。",
+      "sections": [
+        {
+          "heading": "已申請且期限將屆時",
+          "text": "據市府公告，暫停始於12月19日23:30左右，公告時恢復日期尚未確定。即使暫停前提交的申請，市府也可能無法查閱內容。期限將屆者請向主管部門確認受理情況。"
+        },
+        {
+          "heading": "前往市府本館1樓市民課臨櫃",
+          "text": "遷出申報可自搬家日14天前提交。受理時間為國定假日及年末年初休假以外的工作日8:30至17:15。準備居民異動申報表及身分證明；持有個人編號卡者請攜帶。代理人須備委任書及代理人身分證明。"
+        },
+        {
+          "heading": "如何郵寄申請遷出證明",
+          "text": "向市民課郵寄註明新舊地址、舊地址戶長、遷出者姓名及出生日期、遷出日和日間聯絡方式的紙張。附上身分證明影本及貼好郵票的回郵信封。證明免費核發。可能須退還登記證等，請查看市府郵寄指南確認附件。"
+        }
+      ],
+      "sources": [
+        "十和田市MyNa Portal線上申請暫停公告",
+        "十和田市遷出申報受理期間及所需文件",
+        "十和田市遷出證明郵寄申請及寄送地址"
+      ]
+    },
+    "th": {
+      "category": "ขั้นตอนราชการ",
+      "title": "เมืองโทวาดะแจ้งระงับการแจ้งย้ายออกนอกเมืองออนไลน์ชั่วคราว พร้อมวิธียื่นที่เคาน์เตอร์และไปรษณีย์",
+      "summary": "วันที่ 25 ธันวาคม เมืองโทวาดะแจ้งว่าบริการสมัครบางส่วนบน MyNa Portal หยุดชั่วคราว รวมถึงขั้นตอนย้ายถิ่นที่อยู่ออกนอกเมือง ศาลากลางปิดทำการ 29 ธันวาคม–3 มกราคม",
+      "sections": [
+        {
+          "heading": "กรณีสมัครแล้วและใกล้ครบกำหนด",
+          "text": "ตามประกาศเมือง การระงับเริ่มประมาณ 23.30 น. วันที่ 19 ธันวาคม และยังไม่กำหนดวันกลับมาใช้บริการ ณ เวลาที่ประกาศ แม้ส่งใบสมัครก่อนระงับ เมืองอาจตรวจสอบเนื้อหาไม่ได้ หากใกล้กำหนดโปรดตรวจสอบสถานะรับเรื่องกับฝ่ายที่รับผิดชอบ"
+        },
+        {
+          "heading": "ยื่นที่ฝ่ายบริการประชาชน ชั้น 1 อาคารหลักศาลากลาง",
+          "text": "แจ้งย้ายออกได้ตั้งแต่ 14 วันก่อนวันย้าย เปิดรับวันทำการ 8.30–17.15 น. ยกเว้นวันหยุดราชการและช่วงสิ้นปี–ปีใหม่ เตรียมแบบแจ้งเปลี่ยนแปลงถิ่นที่อยู่และเอกสารยืนยันตัวตน หากมีบัตร My Number ให้นำมาด้วย กรณีผู้แทนต้องมีหนังสือมอบอำนาจและเอกสารยืนยันตัวตนของผู้แทน"
+        },
+        {
+          "heading": "ขอใบรับรองการย้ายออกทางไปรษณีย์",
+          "text": "ส่งเอกสารระบุที่อยู่เดิมและใหม่ หัวหน้าครัวเรือนของที่อยู่เดิม ชื่อและวันเกิดผู้ย้ายออก วันที่ย้ายและข้อมูลติดต่อเวลากลางวันถึงฝ่ายบริการประชาชน แนบสำเนาเอกสารยืนยันตัวตนและซองตอบกลับติดแสตมป์ ออกใบรับรองโดยไม่มีค่าใช้จ่าย อาจต้องส่งคืนบัตรทะเบียนหรือเอกสารอื่น โปรดตรวจสอบสิ่งที่ต้องแนบจากคู่มือไปรษณีย์ของเมือง"
+        }
+      ],
+      "sources": [
+        "เมืองโทวาดะ: ระงับการสมัครออนไลน์ผ่าน MyNa Portal ชั่วคราว",
+        "ระยะเวลารับแจ้งย้ายออกและเอกสารที่จำเป็นของเมืองโทวาดะ",
+        "เมืองโทวาดะ: การขอใบรับรองย้ายออกทางไปรษณีย์และที่อยู่จัดส่ง"
+      ]
+    }
+  }
+}

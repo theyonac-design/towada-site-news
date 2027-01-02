@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "koto-bridge-kitano-hachigo-202701",
+    "category": "交通",
+    "title": "甲東橋の撤去工事で市道北野八郷線の一部が終日通行止め　1月12日から3月5日までの予定",
+    "summary": "十和田市は甲東橋を撤去し、道路に造り替えます。工事区間は夜間も通れないため、通勤や送迎で利用する方は市の案内図で迂回する区間を確認してください。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "announced": "2027-01-01",
+    "sections": [
+      {
+        "heading": "規制は昼夜を通して実施",
+        "text": "規制予定期間は1月12日（火）から3月5日（金）までです。対象は市道北野八郷線のうち甲東橋を含む区間で、工事中は全面通行止めになります。"
+      },
+      {
+        "heading": "案内図は広報とわだの裏表紙に",
+        "text": "市の案内図には、国道102号、甲東中学校、西小学校と橋の位置が示されています。1月号最終ページの「通行止区間」と普段の経路を照らし合わせてください。工期や規制については都市整備課（0176-51-6731）が窓口です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市「広報とわだ」2027年1月号・24ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=13"
+      },
+      {
+        "name": "十和田市「広報とわだ」2027年1月号・目次",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/2027-0101-1503-247.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Transport",
+      "title": "Full-day closure of part of Kitano-Hachigo municipal road for Koto Bridge removal, expected January 12–March 5",
+      "summary": "Towada City will remove Koto Bridge and convert it into a road. The work zone will be impassable even at night; commuters and people dropping off or picking up passengers should check the city's map for the detour.",
+      "sections": [
+        {
+          "heading": "Closure applies day and night",
+          "text": "The planned closure runs from Tuesday, January 12 to Friday, March 5. The section of Kitano-Hachigo municipal road including Koto Bridge will be fully closed during construction."
+        },
+        {
+          "heading": "Map on the back cover of the city bulletin",
+          "text": "The city map shows National Route 102, Koto Junior High School, Nishi Elementary School and the bridge. Compare the marked closed section on the final page of the January bulletin with your usual route. Contact the Urban Development Division at 0176-51-6731 about the schedule and restrictions."
+        }
+      ],
+      "sources": [
+        "Towada city bulletin, January 2027, p. 24",
+        "Towada city bulletin, January 2027, contents"
+      ]
+    },
+    "ko": {
+      "category": "교통",
+      "title": "고토교 철거 공사로 시도 기타노하치고선 일부 종일 통행금지…1월 12일~3월 5일 예정",
+      "summary": "도와다시는 고토교를 철거해 도로로 바꿉니다. 공사 구간은 야간에도 통행할 수 없으므로 통근이나 배웅·마중 시 시의 안내도로 우회 구간을 확인하세요.",
+      "sections": [
+        {
+          "heading": "낮과 밤 모두 통행 제한",
+          "text": "규제 예정 기간은 1월 12일(화)부터 3월 5일(금)까지입니다. 시도 기타노하치고선 중 고토교를 포함한 구간은 공사 중 전면 통행금지입니다."
+        },
+        {
+          "heading": "시 홍보지 뒤표지에 안내도",
+          "text": "시의 안내도에는 국도 102호선, 고토중학교, 니시초등학교와 다리 위치가 표시되어 있습니다. 1월호 마지막 쪽의 통행금지 구간을 평소 경로와 대조하세요. 공사 기간 및 규제 문의는 도시정비과 0176-51-6731입니다."
+        }
+      ],
+      "sources": [
+        "도와다시 홍보지 2027년 1월호 24쪽",
+        "도와다시 홍보지 2027년 1월호 목차"
+      ]
+    },
+    "zh-CN": {
+      "category": "交通",
+      "title": "甲东桥拆除施工期间，市道北野八乡线部分路段全天封闭，预计1月12日至3月5日",
+      "summary": "十和田市将拆除甲东桥并改建为道路。施工路段夜间也不能通行，通勤及接送人员请查看市政府示意图确认绕行路段。",
+      "sections": [
+        {
+          "heading": "昼夜实施交通管制",
+          "text": "计划管制时间为1月12日（星期二）至3月5日（星期五）。市道北野八乡线含甲东桥的路段施工期间将全面封闭。"
+        },
+        {
+          "heading": "示意图刊于市政府公告封底",
+          "text": "示意图标注了国道102号、甲东中学、西小学及桥梁位置。请将1月号最后一页的封闭路段与日常路线对照。工期及管制请咨询城市整备课0176-51-6731。"
+        }
+      ],
+      "sources": [
+        "十和田市《广报十和田》2027年1月号第24页",
+        "十和田市2027年1月号公告目录"
+      ]
+    },
+    "zh-TW": {
+      "category": "交通",
+      "title": "甲東橋拆除施工期間，市道北野八鄉線部分路段全天封閉，預計1月12日至3月5日",
+      "summary": "十和田市將拆除甲東橋並改建為道路。施工路段夜間亦無法通行，通勤及接送者請查看市府示意圖確認繞道路段。",
+      "sections": [
+        {
+          "heading": "日夜實施交通管制",
+          "text": "計畫管制期間為1月12日（星期二）至3月5日（星期五）。市道北野八鄉線含甲東橋的路段施工期間將全面封閉。"
+        },
+        {
+          "heading": "示意圖刊於市府公告封底",
+          "text": "示意圖標示國道102號、甲東中學、西小學及橋梁位置。請將1月號最後一頁的封閉路段與日常路線對照。工期及管制請洽都市整備課0176-51-6731。"
+        }
+      ],
+      "sources": [
+        "十和田市《廣報十和田》2027年1月號第24頁",
+        "十和田市2027年1月號公告目錄"
+      ]
+    },
+    "th": {
+      "category": "การเดินทาง",
+      "title": "ปิดถนนเทศบาลคิตาโนะ–ฮาจิโงะบางช่วงตลอดวันเพื่อรื้อสะพานโคโตะ คาดว่า 12 ม.ค.–5 มี.ค.",
+      "summary": "เมืองโทวาดะจะรื้อสะพานโคโตะและเปลี่ยนเป็นถนน ช่วงก่อสร้างผ่านไม่ได้แม้เวลากลางคืน ผู้ที่เดินทางไปทำงานหรือรับส่งบุคคลโปรดตรวจสอบเส้นทางเลี่ยงจากแผนที่ของเมือง",
+      "sections": [
+        {
+          "heading": "ปิดการจราจรทั้งกลางวันและกลางคืน",
+          "text": "กำหนดปิดตั้งแต่วันอังคารที่ 12 มกราคม ถึงวันศุกร์ที่ 5 มีนาคม ช่วงถนนเทศบาลคิตาโนะ–ฮาจิโงะที่รวมสะพานโคโตะจะปิดทั้งหมดระหว่างก่อสร้าง"
+        },
+        {
+          "heading": "แผนที่อยู่ปกหลังจดหมายข่าวเมือง",
+          "text": "แผนที่ระบุทางหลวงหมายเลข 102 โรงเรียนมัธยมต้นโคโตะ โรงเรียนประถมนิชิ และตำแหน่งสะพาน โปรดเทียบช่วงปิดถนนในหน้าสุดท้ายของฉบับมกราคมกับเส้นทางประจำ สอบถามระยะเวลาก่อสร้างและข้อจำกัดที่ฝ่ายพัฒนาเมือง โทร. 0176-51-6731"
+        }
+      ],
+      "sources": [
+        "จดหมายข่าวเมืองโทวาดะ ฉบับมกราคม 2027 หน้า 24",
+        "สารบัญจดหมายข่าวเมืองโทวาดะ ฉบับมกราคม 2027"
+      ]
+    }
+  }
+}

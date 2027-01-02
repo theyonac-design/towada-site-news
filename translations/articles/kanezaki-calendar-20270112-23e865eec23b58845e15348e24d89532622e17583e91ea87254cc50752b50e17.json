@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "kanezaki-calendar-20270112",
+    "category": "子育て",
+    "title": "子どもの写真で2027年のカレンダー作り　白菊かねざき保育園で1月12日、2組募集",
+    "summary": "親子でこの一年のカレンダーを作ります。2回目は火曜日に開きます。7日の回と違い、定員は2組です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "hours": "10:30～12:00",
+    "venue": "白菊かねざき保育園 地域子育て支援センター",
+    "address": "青森県十和田市西二十二番町28-15",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要予約、2組。",
+    "sections": [
+      {
+        "heading": "火曜日の回は2組で制作",
+        "text": "当日はカレンダーに使う子どもの写真を持参します。この日の活動は10時30分から正午まで。その後の午後の談話室を利用する場合には、当日9時30分までに申し込みが必要です。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "白菊かねざき保育園の電話予約は9時～15時30分。園の1月号にある二次元コードからLINEでも予約・キャンセルができます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Make a 2027 calendar with your child’s photos at Shiragiku Kanezaki Nursery on 1/12: 2 groups",
+      "summary": "Parents and children make a calendar for the year together. The second session is on Tuesday. Unlike the January 7 session, this one is limited to two groups.",
+      "hours": "10:30–12:00",
+      "venue": "Shiragiku Kanezaki Nursery, community parenting support centre",
+      "address": "28-15 Nishi-nijunibancho, Towada, Aomori, Japan",
+      "fee": "The centre is free to use. Ask about material fees when booking.",
+      "booking": "Reservation required; 2 groups.",
+      "sections": [
+        {
+          "heading": "Tuesday session for two groups",
+          "text": "Bring your child’s photographs for the calendar. The activity runs from 10:30 to noon. If you also want to use the afternoon lounge afterward, sign up by 09:30 that day."
+        },
+        {
+          "heading": "Before attending and contact information",
+          "text": "Shiragiku Kanezaki Nursery accepts telephone reservations from 09:00 to 15:30. Reservations and cancellations are also possible via LINE using the QR code in the nursery’s January newsletter."
+        }
+      ],
+      "sources": [
+        "Shiragiku Kanezaki Nursery parenting support centre January schedule (city-hosted PDF)",
+        "Towada City: community parenting support centre locations and information"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "아이 사진으로 2027년 달력 만들기: 시라기쿠 가네자키 보육원 1월 12일, 2팀 모집",
+      "summary": "부모와 아이가 함께 올해 달력을 만듭니다. 두 번째 회차는 화요일입니다. 7일 회차와 달리 정원은 2팀입니다.",
+      "hours": "10:30–12:00",
+      "venue": "시라기쿠 가네자키 보육원 지역 육아지원센터",
+      "address": "일본 아오모리현 도와다시 니시니주니반초 28-15",
+      "fee": "센터 이용은 무료입니다. 재료비 등의 유무는 예약 시 확인하세요.",
+      "booking": "예약 필수, 2팀.",
+      "sections": [
+        {
+          "heading": "화요일 회차는 2팀",
+          "text": "달력에 사용할 아이 사진을 지참하세요. 활동은 10:30부터 정오까지입니다. 이후 오후 담화실을 이용하려면 당일 09:30까지 신청해야 합니다."
+        },
+        {
+          "heading": "참가 전 확인 사항 및 연락처",
+          "text": "시라기쿠 가네자키 보육원의 전화 예약은 09:00~15:30입니다. 원의 1월호에 있는 QR 코드로 LINE 예약 및 취소도 가능합니다."
+        }
+      ],
+      "sources": [
+        "시라기쿠 가네자키 보육원 육아지원센터 1월 일정(시 공개 PDF)",
+        "도와다시 지역 육아지원센터 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "用孩子的照片制作2027年日历：白菊金崎保育园1月12日招募2组",
+      "summary": "亲子共同制作全年的日历。第二场在周二举行，与7日场不同，仅限2组。",
+      "hours": "10:30–12:00",
+      "venue": "白菊金崎保育园地区育儿支援中心",
+      "address": "日本青森县十和田市西二十二番町28-15",
+      "fee": "中心免费使用。预约时请确认是否需要材料费。",
+      "booking": "须预约，限2组。",
+      "sections": [
+        {
+          "heading": "周二场为2组",
+          "text": "当天请携带用于日历的孩子照片。活动为10:30至中午。若还要使用下午的交流室，须在当天9:30前报名。"
+        },
+        {
+          "heading": "参加前的确认事项及联系方式",
+          "text": "白菊金崎保育园电话预约时间为9:00至15:30。也可扫描园方1月刊中的二维码通过LINE预约或取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎保育园育儿支援中心1月日程（市政府发布PDF）",
+        "十和田市：地区育儿支援中心地址与使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "用孩子的照片製作2027年日曆：白菊金崎保育園1月12日招募2組",
+      "summary": "親子共同製作全年的日曆。第二場在週二舉行，與7日場不同，僅限2組。",
+      "hours": "10:30–12:00",
+      "venue": "白菊金崎保育園地區育兒支援中心",
+      "address": "日本青森縣十和田市西二十二番町28-15",
+      "fee": "中心免費使用。預約時請確認是否需材料費。",
+      "booking": "須預約，限2組。",
+      "sections": [
+        {
+          "heading": "週二場為2組",
+          "text": "當天請攜帶用於日曆的孩子照片。活動為10:30至中午。若還要使用下午的交流室，須於當天9:30前報名。"
+        },
+        {
+          "heading": "參加前的確認事項及聯絡方式",
+          "text": "白菊金崎保育園電話預約時間為9:00至15:30。亦可掃描園方1月刊中的QR Code透過LINE預約或取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎保育園育兒支援中心1月日程（市政府發布PDF）",
+        "十和田市：地區育兒支援中心地址與使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "ทำปฏิทินปี 2027 จากรูปเด็กที่เนิร์สเซอรีชิรางิคุ คาเนซากิ วันที่ 12/1 รับ 2 กลุ่ม",
+      "summary": "ผู้ปกครองกับเด็กทำปฏิทินปีนี้ด้วยกัน รอบที่สองวันอังคาร ต่างจากรอบวันที่ 7 โดยรับเพียง 2 กลุ่ม",
+      "hours": "10:30–12:00",
+      "venue": "ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน เนิร์สเซอรีชิรางิคุ คาเนซากิ",
+      "address": "28-15 นิชินิจูนิบันโจ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "ใช้บริการศูนย์ฟรี โปรดสอบถามค่าอุปกรณ์เมื่อจอง",
+      "booking": "ต้องจอง รับ 2 กลุ่ม",
+      "sections": [
+        {
+          "heading": "รอบวันอังคารรับ 2 กลุ่ม",
+          "text": "นำรูปเด็กสำหรับทำปฏิทินมาด้วย กิจกรรมจัด 10:30 น. ถึงเที่ยง หากต้องการใช้ห้องพูดคุยช่วงบ่ายต่อ ให้สมัครภายใน 09:30 น. ของวันนั้น"
+        },
+        {
+          "heading": "สิ่งที่ควรตรวจสอบก่อนเข้าร่วมและการติดต่อ",
+          "text": "เนิร์สเซอรีชิรางิคุ คาเนซากิรับจองทางโทรศัพท์เวลา 09:00–15:30 น. สามารถจองหรือยกเลิกผ่าน LINE โดยใช้คิวอาร์โค้ดในจดหมายข่าวเดือนมกราคมของโรงเรียนได้"
+        }
+      ],
+      "sources": [
+        "ตารางเดือนมกราคมของศูนย์เลี้ยงดูเด็กชิรางิคุ คาเนซากิ (PDF ของเมือง)",
+        "เมืองโทวาดะ: ที่ตั้งและข้อมูลการใช้ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน"
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "nishi-sanbancho-traffic-signal-2027",
+    "category": "交通",
+    "title": "十和田市西三番町付近の信号、1月中に常時点滅へ　南北は黄、東西は赤",
+    "summary": "十和田警察署は2027年1月中に、十和田市西三番町付近の交差点1カ所で信号を常時点滅に切り替える予定です。信号機の撤去を検討している交差点で、先に運用を変えます。",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "announced": "2026-12-25",
+    "sections": [
+      {
+        "heading": "市野球場と警察署を結ぶ道路が黄色の点滅に",
+        "text": "対象は十和田市野球場と十和田警察署を結ぶ道路で、切田通りから野球場側に進んだ先にある交差点です。警察署の案内図では、角にある「サンミッシェル」が目印です。切り替え後、この道路を南北に走る車は、黄色の点滅信号で周囲の交通に注意しながら徐行してください。"
+      },
+      {
+        "heading": "東西から交差点に入る車は一時停止",
+        "text": "交差する東西の道路では、両方向とも赤色の点滅になります。車は停止線の手前でいったん止まり、安全を確かめてから進みます。12月25日時点で具体的な切り替え日は公表されていません。問い合わせ先は十和田警察署交通課（0176-23-3195）です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市が掲載した十和田警察署の信号変更案内",
+        "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/kotsuanzen_bohan/2026-1225-1105-100.html"
+      },
+      {
+        "name": "十和田市西三番町付近の対象交差点と点滅方向の地図（PDF）",
+        "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/kotsuanzen_bohan/files/senkouunnyounisi3.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Transport",
+      "title": "Traffic signal near Towada's Nishi 3-bancho to flash continuously in January: amber north–south, red east–west",
+      "summary": "Towada Police Station plans to switch one intersection near Nishi 3-bancho to continuously flashing signals during January 2027. Removal of the signals is under consideration; operation will change first.",
+      "sections": [
+        {
+          "heading": "Road between municipal baseball field and police station to flash amber",
+          "text": "The intersection is along the road linking Towada City Baseball Field and Towada Police Station, past Kirita-dori toward the field. The police map identifies the corner building Saint Michel (サンミッシェル). After the change, vehicles traveling north–south should proceed slowly at the flashing amber signal, observing other traffic."
+        },
+        {
+          "heading": "Vehicles approaching from east or west must stop",
+          "text": "Signals on the intersecting east–west road will flash red in both directions. Stop before the stop line and proceed after confirming safety. As of December 25, no exact switch date had been announced. Contact Towada Police Traffic Division at 0176-23-3195."
+        }
+      ],
+      "sources": [
+        "Towada Police signal-change notice published by Towada City",
+        "Map of affected Nishi 3-bancho intersection and flashing directions (PDF)"
+      ]
+    },
+    "ko": {
+      "category": "교통",
+      "title": "도와다시 니시산반초 인근 신호 1월 중 상시 점멸로 변경…남북 황색, 동서 적색",
+      "summary": "도와다경찰서는 2027년 1월 중 니시산반초 인근 교차로 한 곳의 신호를 상시 점멸 방식으로 바꿀 예정입니다. 신호기 철거를 검토하는 교차로로 먼저 운영 방식을 변경합니다.",
+      "sections": [
+        {
+          "heading": "시 야구장과 경찰서를 잇는 도로는 황색 점멸",
+          "text": "대상은 도와다시 야구장과 경찰서를 잇는 도로로, 기리타 거리에서 야구장 쪽으로 진행한 교차로입니다. 경찰 안내도에서 모퉁이의 산미셸(サンミッシェル)이 표시되어 있습니다. 전환 후 남북으로 달리는 차량은 황색 점멸에서 주변 교통에 주의하며 서행하세요."
+        },
+        {
+          "heading": "동서 방향 차량은 일시 정지",
+          "text": "교차하는 동서 도로는 양방향 모두 적색 점멸로 바뀝니다. 차량은 정지선 앞에 정지하고 안전을 확인한 뒤 진행합니다. 12월 25일 기준 구체적인 변경일은 공개되지 않았습니다. 문의는 도와다경찰서 교통과 0176-23-3195입니다."
+        }
+      ],
+      "sources": [
+        "도와다시 게재 도와다경찰서 신호 변경 안내",
+        "니시산반초 대상 교차로 및 점멸 방향 지도(PDF)"
+      ]
+    },
+    "zh-CN": {
+      "category": "交通",
+      "title": "十和田市西三番町附近信号灯1月内改为持续闪烁，南北黄灯、东西红灯",
+      "summary": "十和田警察署计划在2027年1月内将西三番町附近一处路口信号灯改为持续闪烁。该路口正在考虑拆除信号灯，将先改变运行方式。",
+      "sections": [
+        {
+          "heading": "连接市棒球场与警察署的道路为黄灯闪烁",
+          "text": "对象为连接十和田市棒球场和十和田警察署的道路，从切田通往棒球场方向前行的路口。警方示意图以街角的“サンミッシェル”为标志。变更后，南北行驶车辆遇黄灯闪烁时须注意周围交通并减速慢行。"
+        },
+        {
+          "heading": "从东西方向进入路口的车辆须停车",
+          "text": "交叉的东西道路双向均为红灯闪烁。车辆须在停止线前停车，确认安全后再行驶。截至12月25日未公布具体变更日期。咨询十和田警察署交通课0176-23-3195。"
+        }
+      ],
+      "sources": [
+        "十和田市发布的十和田警察署信号灯变更通知",
+        "西三番町附近路口及闪烁方向地图（PDF）"
+      ]
+    },
+    "zh-TW": {
+      "category": "交通",
+      "title": "十和田市西三番町附近號誌1月內改為持續閃爍，南北黃燈、東西紅燈",
+      "summary": "十和田警察署計畫於2027年1月內將西三番町附近一處路口號誌改為持續閃爍。該路口正在評估拆除號誌，將先調整運作方式。",
+      "sections": [
+        {
+          "heading": "連接市棒球場與警察署的道路改為黃燈閃爍",
+          "text": "對象為連接十和田市棒球場及十和田警察署的道路，從切田通往棒球場方向前行的路口。警方示意圖以街角的「サンミッシェル」為地標。變更後南北行駛車輛遇黃燈閃爍時須留意周邊交通並減速慢行。"
+        },
+        {
+          "heading": "東西方向車輛須暫停",
+          "text": "交叉的東西向道路雙向均為紅燈閃爍。車輛須於停止線前停車，確認安全後再行駛。截至12月25日未公布確切變更日期。洽詢十和田警察署交通課0176-23-3195。"
+        }
+      ],
+      "sources": [
+        "十和田市刊載的十和田警察署號誌變更公告",
+        "西三番町附近路口及閃爍方向地圖（PDF）"
+      ]
+    },
+    "th": {
+      "category": "การเดินทาง",
+      "title": "สัญญาณไฟใกล้นิชิซันบังโจ เมืองโทวาดะ จะเปลี่ยนเป็นไฟกะพริบตลอดเวลาในเดือนมกราคม เหนือ–ใต้สีเหลือง ตะวันออก–ตะวันตกสีแดง",
+      "summary": "สถานีตำรวจโทวาดะวางแผนเปลี่ยนสัญญาณไฟที่ทางแยกหนึ่งใกล้นิชิซันบังโจให้กะพริบตลอดเวลาในเดือนมกราคม 2027 ทางแยกนี้อยู่ระหว่างพิจารณารื้อสัญญาณไฟ โดยจะปรับการทำงานก่อน",
+      "sections": [
+        {
+          "heading": "ถนนเชื่อมสนามเบสบอลเมืองกับสถานีตำรวจจะกะพริบสีเหลือง",
+          "text": "เป็นทางแยกบนถนนเชื่อมสนามเบสบอลเมืองโทวาดะและสถานีตำรวจ จากถนนคิริตะไปทางสนามเบสบอล แผนที่ตำรวจใช้ร้าน サンミッシェル ที่หัวมุมเป็นจุดสังเกต หลังเปลี่ยนแล้วรถที่วิ่งเหนือ–ใต้เมื่อพบไฟเหลืองกะพริบให้ชะลอและระวังการจราจรรอบข้าง"
+        },
+        {
+          "heading": "รถจากตะวันออกและตะวันตกต้องหยุดก่อน",
+          "text": "ถนนตัดกันแนวตะวันออก–ตะวันตกจะมีไฟแดงกะพริบทั้งสองทิศ รถต้องหยุดก่อนเส้นหยุดแล้วตรวจสอบความปลอดภัยก่อนเคลื่อนต่อ ณ วันที่ 25 ธันวาคมยังไม่ประกาศวันเปลี่ยนที่แน่นอน สอบถามฝ่ายจราจรสถานีตำรวจโทวาดะ 0176-23-3195"
+        }
+      ],
+      "sources": [
+        "ประกาศเปลี่ยนสัญญาณไฟของสถานีตำรวจโทวาดะที่เมืองเผยแพร่",
+        "แผนที่ทางแยกใกล้นิชิซันบังโจและทิศทางไฟกะพริบ (PDF)"
+      ]
+    }
+  }
+}

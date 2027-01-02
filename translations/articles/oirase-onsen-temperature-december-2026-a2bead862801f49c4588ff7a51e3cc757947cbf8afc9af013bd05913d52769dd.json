@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "oirase-onsen-temperature-december-2026",
+    "category": "観光",
+    "title": "奥入瀬渓流温泉の湯温がおおむね安定　十和田市が日ごとの公表を終了",
+    "summary": "十和田市は12月28日、焼山地区の奥入瀬渓流温泉に供給する湯の温度がおおむね例年並みに戻ったとして、日ごとの測定値の公表を終えました。今後、湯温が急に変わった場合は改めて知らせます。",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "announced": "2026-12-28",
+    "sections": [
+      {
+        "heading": "12月1日に27.5度まで下がった中継槽は53.4度に",
+        "text": "市は猿倉温泉付近の源泉から、約17キロの管で焼山地区へ湯を送っています。谷地温泉付近の第2中継槽で午前9時に測った湯温は、12月1日の27.5度から28日には53.4度になりました。これは各施設に届く前の湯の温度です。低下の原因は特定できておらず、市は雪解け後に設備を調べる予定です。"
+      },
+      {
+        "heading": "日帰り入浴の市民の家は大みそかと元日が休館",
+        "text": "焼山の十和田市市民の家は12月31日と1月1日が休館日です。通常の入浴受付は午後8時30分までで、湯温の低下による臨時休館の可能性もあります。営業状況は施設の電話（0176-74-2007）で確認できます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市による奥入瀬渓流温泉の湯温の推移と今後の対応",
+        "url": "https://www.city.towada.lg.jp/kanko/spot/2026-12-oirasekeiryu-onsen.html"
+      },
+      {
+        "name": "十和田市市民の家の開館時間と休館日",
+        "url": "https://www.city.towada.lg.jp/kanko/spot/shiminnoie.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Travel",
+      "title": "Oirase Gorge hot spring supply temperature largely stabilizes; Towada City ends daily publication",
+      "summary": "On December 28, Towada City ended daily measurement updates, saying water supplied to Oirase Gorge hot springs in Yakeyama had largely returned to typical annual levels. It will announce any sudden temperature changes.",
+      "sections": [
+        {
+          "heading": "Relay tank temperature recovered from 27.5°C on December 1 to 53.4°C",
+          "text": "The city pipes water about 17 km from the source near Sarukura Onsen to Yakeyama. At the second relay tank near Yachi Onsen, the 9 a.m. reading rose from 27.5°C on December 1 to 53.4°C on December 28. These readings are for water before it reaches individual facilities. The cause of the drop remains unidentified; the city plans to inspect equipment after the snow melts."
+        },
+        {
+          "heading": "Shimin no Ie day-use baths closed New Year's Eve and New Year's Day",
+          "text": "Towada City's Shimin no Ie in Yakeyama is closed December 31 and January 1. Bath admission normally closes at 8:30 p.m.; temporary closures due to low water temperatures are possible. Check opening status at 0176-74-2007."
+        }
+      ],
+      "sources": [
+        "Towada City: Oirase Gorge hot spring temperature trends and next steps",
+        "Towada City Shimin no Ie opening times and closing days"
+      ]
+    },
+    "ko": {
+      "category": "관광",
+      "title": "오이라세 계류 온천 수온 대체로 안정…도와다시 일별 공표 종료",
+      "summary": "도와다시는 12월 28일 야케야마 지구 오이라세 계류 온천에 공급되는 물의 온도가 대체로 예년 수준으로 돌아왔다며 일별 측정값 공개를 종료했습니다. 급격한 수온 변화가 생기면 다시 알립니다.",
+      "sections": [
+        {
+          "heading": "12월 1일 27.5도였던 중계조 53.4도로 회복",
+          "text": "시는 사루쿠라온천 인근 원천에서 약 17km의 관으로 야케야마 지구에 온천수를 보냅니다. 야치온천 인근 제2중계조에서 오전 9시에 측정한 수온은 12월 1일 27.5도에서 28일 53.4도로 상승했습니다. 각 시설에 도착하기 전 물의 온도입니다. 하락 원인은 아직 밝혀지지 않아 시는 눈이 녹은 후 설비를 조사할 계획입니다."
+        },
+        {
+          "heading": "당일 입욕 시설 시민의 집은 12월 31일과 1월 1일 휴관",
+          "text": "야케야마 도와다시 시민의 집은 12월 31일과 1월 1일 휴관합니다. 평소 입욕 접수는 오후 8시 30분까지이며 수온 저하로 임시 휴관할 수 있습니다. 운영 여부는 0176-74-2007로 확인하세요."
+        }
+      ],
+      "sources": [
+        "도와다시 오이라세 계류 온천 수온 추이 및 향후 대응",
+        "도와다시 시민의 집 운영시간 및 휴관일"
+      ]
+    },
+    "zh-CN": {
+      "category": "旅游",
+      "title": "奥入濑溪流温泉供水温度基本稳定，十和田市结束每日公布",
+      "summary": "十和田市12月28日表示，供应烧山地区奥入濑溪流温泉的水温已基本恢复至往年水平，因此停止公布每日测量值。今后若水温骤变将另行通知。",
+      "sections": [
+        {
+          "heading": "12月1日降至27.5℃的中转槽回升至53.4℃",
+          "text": "市政府从猿仓温泉附近的源泉经约17公里管道向烧山地区输送温泉水。谷地温泉附近第二中转槽上午9时测得的温度从12月1日27.5℃升至28日53.4℃。这是水到达各设施前的温度。降温原因尚未查明，市政府计划化雪后检查设备。"
+        },
+        {
+          "heading": "日间温泉设施市民之家除夕和元旦休馆",
+          "text": "烧山的十和田市市民之家于12月31日和1月1日休馆。通常泡汤受理至20:30，也可能因水温下降临时休馆。可拨打0176-74-2007确认营业情况。"
+        }
+      ],
+      "sources": [
+        "十和田市奥入濑溪流温泉水温变化及后续措施",
+        "十和田市市民之家开放时间及休馆日"
+      ]
+    },
+    "zh-TW": {
+      "category": "旅遊",
+      "title": "奧入瀨溪流溫泉供水溫度大致穩定，十和田市結束每日公布",
+      "summary": "十和田市12月28日表示，供應燒山地區奧入瀨溪流溫泉的水溫已大致回到往年水準，因此停止公布每日測量值。日後若水溫突然變化將另行通知。",
+      "sections": [
+        {
+          "heading": "12月1日降至27.5°C的中繼槽回升至53.4°C",
+          "text": "市府從猿倉溫泉附近的源泉經約17公里管線向燒山地區輸送溫泉水。谷地溫泉附近第二中繼槽上午9時測得溫度由12月1日27.5°C升至28日53.4°C。此為水抵達各設施前的溫度。降溫原因尚未查明，市府計畫融雪後檢查設備。"
+        },
+        {
+          "heading": "日歸泡湯設施市民之家除夕及元旦休館",
+          "text": "燒山的十和田市市民之家於12月31日及1月1日休館。通常泡湯受理至20:30，亦可能因水溫下降臨時休館。營業情況可致電0176-74-2007確認。"
+        }
+      ],
+      "sources": [
+        "十和田市奧入瀨溪流溫泉水溫變化及後續措施",
+        "十和田市市民之家開放時間及休館日"
+      ]
+    },
+    "th": {
+      "category": "ท่องเที่ยว",
+      "title": "อุณหภูมิน้ำพุร้อนโออิราเสะค่อนข้างคงที่ เมืองโทวาดะยุติการเผยแพร่ค่ารายวัน",
+      "summary": "วันที่ 28 ธันวาคม เมืองโทวาดะยุติการเผยแพร่ค่าที่วัดรายวัน หลังระบุว่าอุณหภูมิน้ำที่ส่งไปยังน้ำพุร้อนโออิราเสะในเขตยาเคยามะกลับมาใกล้ระดับปกติของทุกปี หากเปลี่ยนแปลงฉับพลันจะแจ้งอีกครั้ง",
+      "sections": [
+        {
+          "heading": "อุณหภูมิถังพักจาก 27.5°C วันที่ 1 ธ.ค. ขึ้นเป็น 53.4°C",
+          "text": "เมืองส่งน้ำจากต้นน้ำใกล้ซารุกุระออนเซ็นผ่านท่อยาวประมาณ 17 กม. ไปยาเคยามะ ค่าที่วัดเวลา 9.00 น. ที่ถังพักหมายเลข 2 ใกล้ยาจิออนเซ็นเพิ่มจาก 27.5°C วันที่ 1 ธันวาคม เป็น 53.4°C วันที่ 28 ธันวาคม เป็นอุณหภูมิก่อนน้ำถึงแต่ละสถานที่ ยังไม่ทราบสาเหตุที่ลดลงและเมืองจะตรวจสอบอุปกรณ์หลังหิมะละลาย"
+        },
+        {
+          "heading": "สถานอาบน้ำแบบไปกลับ Shimin no Ie ปิดวันสิ้นปีและวันปีใหม่",
+          "text": "Shimin no Ie ของเมืองโทวาดะในยาเคยามะปิดวันที่ 31 ธันวาคมและ 1 มกราคม ปกติรับผู้ใช้อาบน้ำถึง 20.30 น. และอาจปิดชั่วคราวหากอุณหภูมิน้ำลดลง สอบถามสถานะเปิดให้บริการที่ 0176-74-2007"
+        }
+      ],
+      "sources": [
+        "เมืองโทวาดะ: แนวโน้มอุณหภูมิน้ำพุร้อนโออิราเสะและมาตรการถัดไป",
+        "เวลาเปิดและวันหยุดของ Shimin no Ie เมืองโทวาดะ"
+      ]
+    }
+  }
+}

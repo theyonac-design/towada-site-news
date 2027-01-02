@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "toyogaoka-album-20270120",
+    "category": "子育て",
+    "title": "豊ヶ岡保育所でアルバム制作と身体測定　1月20日のひまわりクラブ",
+    "summary": "0歳から就学前の子どもと保護者が参加できます。1月13日と20日に同じ内容を予定しており、都合の良い水曜日を選べます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "hours": "活動の開始時刻はセンターへご確認ください。",
+    "venue": "豊ヶ岡保育所 地域子育て支援センター",
+    "address": "青森県十和田市八斗沢字家ノ下465",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要申し込み。",
+    "sections": [
+      {
+        "heading": "1月最後のアルバム制作日",
+        "text": "前週13日の活動と同じため、どちらかの日を選びます。身長や体重の記録も残せる身体測定が予定されています。翌週27日は、写真を12枚使って成長記録時計を作る別の内容です。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "豊ヶ岡保育所（0176-27-6670）へ事前に申し込んでください。車は保育所の裏手にある空き地に止められます。通信の2ページ目に案内図があります。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "豊ヶ岡保育所・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_toyogaoka.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Album making and body measurements at Toyogaoka Nursery: Himawari Club on 1/20",
+      "summary": "Children from birth to preschool age and their guardians may participate. The same program is planned for January 13 and 20, so choose the Wednesday that suits you.",
+      "hours": "Ask the centre for the activity start time.",
+      "venue": "Toyogaoka Nursery, community parenting support centre",
+      "address": "465 Ienoshita, Hattosawa, Towada, Aomori, Japan",
+      "fee": "The centre is free to use. Ask about material fees when booking.",
+      "booking": "Application required.",
+      "sections": [
+        {
+          "heading": "The final album-making day in January",
+          "text": "The program is the same as on January 13, so choose either date. Body measurements are planned, allowing you to record height and weight. On January 27 the activity is different: make a growth-record clock with 12 photos."
+        },
+        {
+          "heading": "Before attending and contact information",
+          "text": "Apply beforehand to Toyogaoka Nursery (0176-27-6670). Cars may park in the vacant lot behind the nursery. A map is on page 2 of the newsletter."
+        }
+      ],
+      "sources": [
+        "Toyogaoka Nursery parenting support centre January schedule (city-hosted PDF)",
+        "Towada City: community parenting support centre locations and information"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "도요가오카 보육소 앨범 만들기와 신체 측정: 1월 20일 히마와리 클럽",
+      "summary": "0세부터 취학 전 어린이와 보호자가 참가할 수 있습니다. 1월 13일과 20일 같은 내용으로 예정되어 편한 수요일을 선택할 수 있습니다.",
+      "hours": "활동 시작 시각은 센터에 확인하세요.",
+      "venue": "도요가오카 보육소 지역 육아지원센터",
+      "address": "일본 아오모리현 도와다시 핫토사와 이에노시타 465",
+      "fee": "센터 이용은 무료입니다. 재료비 등의 유무는 예약 시 확인하세요.",
+      "booking": "신청 필요.",
+      "sections": [
+        {
+          "heading": "1월 마지막 앨범 만들기 날",
+          "text": "전 주 13일 활동과 같으므로 둘 중 하나를 선택합니다. 키와 몸무게를 기록할 수 있는 신체 측정이 예정되어 있습니다. 다음 주 27일은 사진 12장으로 성장 기록 시계를 만드는 다른 활동입니다."
+        },
+        {
+          "heading": "참가 전 확인 사항 및 연락처",
+          "text": "도요가오카 보육소(0176-27-6670)에 미리 신청하세요. 차는 보육소 뒤 빈터에 주차할 수 있습니다. 통신문 2쪽에 안내도가 있습니다."
+        }
+      ],
+      "sources": [
+        "도요가오카 보육소 육아지원센터 1월 일정(시 공개 PDF)",
+        "도와다시 지역 육아지원센터 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "丰冈保育所制作相册和身体测量：1月20日向日葵俱乐部",
+      "summary": "0岁至学龄前儿童及其监护人可参加。1月13日和20日计划相同内容，可选择方便的周三。",
+      "hours": "活动开始时间请向中心确认。",
+      "venue": "丰冈保育所地区育儿支援中心",
+      "address": "日本青森县十和田市八斗泽字家之下465",
+      "fee": "中心免费使用。预约时请确认是否需要材料费。",
+      "booking": "须报名。",
+      "sections": [
+        {
+          "heading": "1月最后一次相册制作日",
+          "text": "与上周13日活动相同，任选一天。计划身体测量，可记录身高和体重。下周27日为另一项活动，用12张照片制作成长记录时钟。"
+        },
+        {
+          "heading": "参加前的确认事项及联系方式",
+          "text": "请提前向丰冈保育所（0176-27-6670）报名。车辆可停在保育所后方的空地，通讯第2页有地图。"
+        }
+      ],
+      "sources": [
+        "丰冈保育所育儿支援中心1月日程（市政府发布PDF）",
+        "十和田市：地区育儿支援中心地址与使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "豐岡保育所製作相簿與身體測量：1月20日向日葵俱樂部",
+      "summary": "0歲至學齡前幼兒及其監護人可參加。1月13日與20日計畫相同內容，可選擇方便的週三。",
+      "hours": "活動開始時間請向中心確認。",
+      "venue": "豐岡保育所地區育兒支援中心",
+      "address": "日本青森縣十和田市八斗澤字家之下465",
+      "fee": "中心免費使用。預約時請確認是否需材料費。",
+      "booking": "須報名。",
+      "sections": [
+        {
+          "heading": "1月最後一次相簿製作日",
+          "text": "與上週13日活動相同，任選一天。計畫身體測量，可記錄身高與體重。下週27日為另一項活動，用12張照片製作成長紀錄時鐘。"
+        },
+        {
+          "heading": "參加前的確認事項及聯絡方式",
+          "text": "請提前向豐岡保育所（0176-27-6670）報名。車輛可停在保育所後方空地，通訊第2頁有地圖。"
+        }
+      ],
+      "sources": [
+        "豐岡保育所育兒支援中心1月日程（市政府發布PDF）",
+        "十和田市：地區育兒支援中心地址與使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "ทำอัลบั้มและวัดร่างกายที่สถานรับเลี้ยงเด็กโทโยงาโอกะ: Himawari Club วันที่ 20/1",
+      "summary": "เด็กแรกเกิดถึงก่อนวัยเรียนและผู้ปกครองเข้าร่วมได้ วันที่ 13 และ 20 มกราคมจัดกิจกรรมเหมือนกัน เลือกวันพุธที่สะดวกได้",
+      "hours": "สอบถามเวลาเริ่มกิจกรรมกับศูนย์",
+      "venue": "ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน สถานรับเลี้ยงเด็กโทโยงาโอกะ",
+      "address": "465 อิเอะโนะชิตะ ฮัตโตซาวะ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "ใช้บริการศูนย์ฟรี โปรดสอบถามค่าอุปกรณ์เมื่อจอง",
+      "booking": "ต้องสมัคร",
+      "sections": [
+        {
+          "heading": "วันทำอัลบั้มครั้งสุดท้ายในเดือนมกราคม",
+          "text": "กิจกรรมเหมือนวันที่ 13 สัปดาห์ก่อน เลือกวันใดวันหนึ่ง มีกำหนดวัดร่างกายเพื่อเก็บข้อมูลส่วนสูงและน้ำหนัก วันที่ 27 สัปดาห์ถัดไปเป็นอีกกิจกรรม คือทำนาฬิกาบันทึกการเติบโตด้วยรูป 12 รูป"
+        },
+        {
+          "heading": "สิ่งที่ควรตรวจสอบก่อนเข้าร่วมและการติดต่อ",
+          "text": "สมัครล่วงหน้ากับสถานรับเลี้ยงเด็กโทโยงาโอกะ (0176-27-6670) จอดรถได้ที่ลานว่างด้านหลังโรงเรียน มีแผนที่ในจดหมายข่าวหน้า 2"
+        }
+      ],
+      "sources": [
+        "ตารางเดือนมกราคมของศูนย์เลี้ยงดูเด็กโทโยงาโอกะ (PDF ของเมือง)",
+        "เมืองโทวาดะ: ที่ตั้งและข้อมูลการใช้ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน"
+      ]
+    }
+  }
+}

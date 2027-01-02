@@ -1,0 +1,183 @@
+{
+  "source": {
+    "slug": "oirase-autonomous-guide-20270116",
+    "category": "自然体験",
+    "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　1月16日・17日",
+    "summary": "1月16日・17日は公式運行日カレンダーに掲載されています。奥入瀬渓流館に集合し、午前便または午後便で冬の奥入瀬を巡る無料ガイドツアーです。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-16",
+    "end": "2027-01-17",
+    "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+    "venue": "奥入瀬渓流館（集合）",
+    "address": "青森県十和田市奥瀬栃久保183",
+    "fee": "無料（実証実験・アンケート協力）",
+    "booking": "事前予約推奨。公式サイトで同意書と空き状況を確認",
+    "sections": [
+      {
+        "heading": "運行日と予約",
+        "text": "1月18日は公式運行カレンダーの運行日に含まれていません。 午前・午後から希望する便を選び、公式案内の空席・同意書を確認して予約してください。"
+      },
+      {
+        "heading": "冬の渓流を訪ねる",
+        "text": "小型電気自動車を利用して石ケ戸から雲井の滝方面を巡ります。途中で車を降りて自然を見学し、体験後はアンケートに協力します。暖かい服装で参加し、天候による運行変更の有無は公式サイトでご確認ください。"
+      },
+      {
+        "heading": "日程について",
+        "text": "地域メディアの案内と日付の表記が異なる場合は、主催者の公式運行日カレンダーを優先しています。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+        "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+      },
+      {
+        "name": "参考・引用元：とわこみゅ（公式運行日程を優先）",
+        "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270116-0930/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Nature experience",
+      "title": "Winter Oirase autonomous nature guide tour: 1/16–1/17",
+      "summary": "1/16–1/17 is listed on the official operating calendar. Meet at Oirase Stream Museum and explore winter Oirase on a free morning or afternoon guided tour.",
+      "hours": "On operating days, 09:30–11:30 and 13:00–15:00",
+      "venue": "Oirase Stream Museum (meeting point)",
+      "address": "183 Tochikubo, Okuse, Towada, Aomori, Japan",
+      "fee": "Free (pilot trial; survey participation requested)",
+      "booking": "Advance reservation recommended. Check the official website for consent form and vacancies.",
+      "sections": [
+        {
+          "heading": "Operating dates and reservations",
+          "text": "January 18 is not an operating date on the official calendar. Choose the morning or afternoon departure, check availability and the consent form in the official information, then reserve."
+        },
+        {
+          "heading": "Visiting the winter stream",
+          "text": "A small electric vehicle travels from Ishigedo towards Kumoi Falls. You will get out along the way to observe nature and complete a survey after the experience. Dress warmly and check the official website for weather-related changes."
+        },
+        {
+          "heading": "About the schedule",
+          "text": "If regional media reports show different dates, this article follows the organiser’s official operating calendar."
+        }
+      ],
+      "sources": [
+        "WILLER official operating information (link to official schedule)",
+        "Reference: Towakomyu (official operating calendar takes precedence)"
+      ]
+    },
+    "ko": {
+      "category": "자연 체험",
+      "title": "겨울 오이라세 자율주행 네이처 가이드 투어: 1월 16일~1월 17일",
+      "summary": "1월 16일~1월 17일은 공식 운행일 달력에 게재되어 있습니다. 오이라세 계류관에서 집합해 오전 또는 오후 편으로 겨울 오이라세를 둘러보는 무료 가이드 투어입니다.",
+      "hours": "운행일마다 오전 09:30~11:30, 오후 13:00~15:00",
+      "venue": "오이라세 계류관(집합 장소)",
+      "address": "일본 아오모리현 도와다시 오쿠세 도치쿠보 183",
+      "fee": "무료(실증 실험·설문 협조)",
+      "booking": "사전 예약 권장. 공식 사이트에서 동의서와 잔여 좌석을 확인하세요.",
+      "sections": [
+        {
+          "heading": "운행일과 예약",
+          "text": "1월 18일은 공식 운행일 달력의 운행일에 포함되지 않습니다. 오전·오후 중 희망 편을 선택하고 공식 안내에서 잔여 좌석과 동의서를 확인해 예약하세요."
+        },
+        {
+          "heading": "겨울 계류 탐방",
+          "text": "소형 전기차로 이시게도에서 구모이 폭포 방면을 둘러봅니다. 도중에 내려 자연을 관찰하고 체험 후 설문에 협조합니다. 따뜻한 옷차림으로 참여하고 기상에 따른 운행 변경은 공식 사이트에서 확인하세요."
+        },
+        {
+          "heading": "일정 안내",
+          "text": "지역 매체 안내의 날짜가 다를 경우 주최자의 공식 운행일 달력을 우선합니다."
+        }
+      ],
+      "sources": [
+        "WILLER 공식 운행 안내(공식 일정표 링크 포함)",
+        "참고: 도와코뮤(공식 운행 일정 우선)"
+      ]
+    },
+    "zh-CN": {
+      "category": "自然体验",
+      "title": "冬季奥入濑自动驾驶自然导览：1月16日至1月17日",
+      "summary": "1月16日至1月17日已列入官方运行日历。在奥入濑溪流馆集合，参加上午或下午的免费冬季奥入濑导览。",
+      "hours": "每个运行日9:30–11:30及13:00–15:00",
+      "venue": "奥入濑溪流馆（集合地点）",
+      "address": "日本青森县十和田市奥濑栃久保183",
+      "fee": "免费（示范试验，需配合问卷）",
+      "booking": "建议提前预约。请在官网确认同意书及余位。",
+      "sections": [
+        {
+          "heading": "运行日期与预约",
+          "text": "1月18日不在官方运行日历的运行日内。 请选择上午或下午班次，在官方通知中确认余位及同意书后预约。"
+        },
+        {
+          "heading": "探访冬季溪流",
+          "text": "搭乘小型电动车从石户前往云井瀑布方向，中途下车观察自然，体验后配合问卷。请穿暖和衣物，并在官网确认天气导致的运行变更。"
+        },
+        {
+          "heading": "关于日程",
+          "text": "若当地媒体的日期与官方不同，以主办方官方运行日历为准。"
+        }
+      ],
+      "sources": [
+        "WILLER 官方运行通知（附官方日程链接）",
+        "参考：Towakomyu（以官方运行日程为准）"
+      ]
+    },
+    "zh-TW": {
+      "category": "自然體驗",
+      "title": "冬季奧入瀨自動駕駛自然導覽：1月16日至1月17日",
+      "summary": "1月16日至1月17日已列入官方運行日曆。在奧入瀨溪流館集合，參加上午或下午的免費冬季奧入瀨導覽。",
+      "hours": "每個運行日9:30–11:30及13:00–15:00",
+      "venue": "奧入瀨溪流館（集合地點）",
+      "address": "日本青森縣十和田市奧瀨栃久保183",
+      "fee": "免費（實證試驗，需配合問卷）",
+      "booking": "建議事先預約。請在官網確認同意書及空位。",
+      "sections": [
+        {
+          "heading": "運行日期與預約",
+          "text": "1月18日不在官方運行日曆的運行日內。 請選擇上午或下午班次，在官方公告中確認空位及同意書後預約。"
+        },
+        {
+          "heading": "探訪冬季溪流",
+          "text": "搭乘小型電動車從石戶前往雲井瀑布方向，中途下車觀察自然，體驗後配合問卷。請穿保暖衣物，並在官網確認天候造成的運行變更。"
+        },
+        {
+          "heading": "關於日程",
+          "text": "若地方媒體日期與官方不同，以主辦方官方運行日曆為準。"
+        }
+      ],
+      "sources": [
+        "WILLER 官方運行公告（附官方日程連結）",
+        "參考：Towakomyu（以官方運行日程為準）"
+      ]
+    },
+    "th": {
+      "category": "สัมผัสธรรมชาติ",
+      "title": "ทัวร์ธรรมชาติด้วยรถขับเคลื่อนอัตโนมัติในโออิราเสะฤดูหนาว 16/1–17/1",
+      "summary": "วันที่ 16/1–17/1 อยู่ในตารางเดินรถทางการ นัดพบที่พิพิธภัณฑ์ลำธารโออิราเสะ แล้วเที่ยวโออิราเสะฤดูหนาวกับไกด์ฟรีรอบเช้าหรือบ่าย",
+      "hours": "ทุกวันที่ให้บริการ 09:30–11:30 น. และ 13:00–15:00 น.",
+      "venue": "พิพิธภัณฑ์ลำธารโออิราเสะ (จุดนัดพบ)",
+      "address": "183 โทจิคุโบะ โอกุเซะ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "ฟรี (การทดลองสาธิตและขอความร่วมมือตอบแบบสอบถาม)",
+      "booking": "แนะนำให้จองล่วงหน้า ตรวจสอบหนังสือยินยอมและที่ว่างบนเว็บไซต์ทางการ",
+      "sections": [
+        {
+          "heading": "วันที่ให้บริการและการจอง",
+          "text": "วันที่ 18 มกราคมไม่อยู่ในตารางวันที่ให้บริการทางการ เลือกรอบเช้าหรือบ่าย ตรวจสอบที่นั่งว่างและหนังสือยินยอมในประกาศทางการแล้วจอง"
+        },
+        {
+          "heading": "เยือนลำธารในฤดูหนาว",
+          "text": "นั่งรถไฟฟ้าขนาดเล็กจากอิชิเงโดะไปทางน้ำตกคุโมอิ ระหว่างทางลงรถชมธรรมชาติ และตอบแบบสอบถามหลังจบกิจกรรม สวมเสื้อผ้าที่อบอุ่นและตรวจสอบเว็บไซต์ทางการว่ามีการเปลี่ยนแปลงการเดินรถเพราะสภาพอากาศหรือไม่"
+        },
+        {
+          "heading": "เกี่ยวกับกำหนดการ",
+          "text": "หากวันที่ในสื่อท้องถิ่นแตกต่างกัน ให้ยึดตารางเดินรถทางการของผู้จัดเป็นหลัก"
+        }
+      ],
+      "sources": [
+        "ข้อมูลการเดินรถทางการของ WILLER (มีลิงก์ตารางทางการ)",
+        "แหล่งอ้างอิง: Towakomyu (ยึดตารางเดินรถทางการเป็นหลัก)"
+      ]
+    }
+  }
+}

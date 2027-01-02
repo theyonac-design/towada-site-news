@@ -1,0 +1,159 @@
+{
+  "source": {
+    "slug": "oirase-autonomous-guide-20270206",
+    "category": "自然体験",
+    "title": "冬の奥入瀬 自動運転ネイチャーガイドツアー　2月6日～2月8日",
+    "summary": "2月6日～2月8日に奥入瀬渓流館を集合場所とする無料ツアーを実施予定。午前便と午後便で、ガイドと冬の渓流を体験します。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-02-06",
+    "end": "2027-02-08",
+    "hours": "運行日ごとに午前9:30～11:30、午後13:00～15:00",
+    "venue": "奥入瀬渓流館（集合）",
+    "address": "青森県十和田市奥瀬栃久保183",
+    "fee": "無料（実証実験・アンケート協力）",
+    "booking": "事前予約推奨。公式サイトで同意書と空き状況を確認",
+    "sections": [
+      {
+        "heading": "2月6日～2月8日の運行",
+        "text": "公式運行日カレンダーで指定日を確認しました。小型車両で冬の奥入瀬を巡り、途中でガイドと徒歩での見学も行います。午前・午後のどちらかを予約し、乗車後のアンケートに協力してください。"
+      },
+      {
+        "heading": "冬の渓流を安全に楽しむために",
+        "text": "積雪や気象条件により運行が変わる場合があります。防寒具と滑りにくい靴を用意し、試乗同意書と参加条件を必ず確認してください。空席は公式予約案内でご確認ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "WILLER・公式運行案内（公式日程表へのリンクあり）",
+        "url": "https://travel.willer.co.jp/maas/autonomousdriving-oirase/2026/"
+      },
+      {
+        "name": "引用元：とわこみゅ（開催回の個別案内）",
+        "url": "https://towakomyu.com/events/oirase-winter-autonomous-tour-20270206-0930/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Nature experience",
+      "title": "Winter Oirase autonomous nature guide tour: 2/6–2/8",
+      "summary": "Free tours are planned for 2/6–2/8, meeting at Oirase Stream Museum. Choose a morning or afternoon trip to discover the winter stream with a guide.",
+      "hours": "On operating days, 09:30–11:30 and 13:00–15:00",
+      "venue": "Oirase Stream Museum (meeting point)",
+      "address": "183 Tochikubo, Okuse, Towada, Aomori, Japan",
+      "fee": "Free (pilot trial; survey participation requested)",
+      "booking": "Advance reservation recommended. Check the official website for consent form and vacancies.",
+      "sections": [
+        {
+          "heading": "Service on 2/6–2/8",
+          "text": "The dates are confirmed on the official operating calendar. Travel around winter Oirase in a small vehicle, with a guided walk along the way. Reserve either the morning or afternoon trip and complete a survey after the ride."
+        },
+        {
+          "heading": "Enjoying the winter stream safely",
+          "text": "Operations may change due to snow or weather conditions. Bring warm clothing and non-slip footwear, and check the trial ride consent form and participation requirements. Check seat availability in the official booking information."
+        }
+      ],
+      "sources": [
+        "WILLER official operating information (link to official schedule)",
+        "Source: Towakomyu (individual event notice)"
+      ]
+    },
+    "ko": {
+      "category": "자연 체험",
+      "title": "겨울 오이라세 자율주행 네이처 가이드 투어: 2월 6일~2월 8일",
+      "summary": "2월 6일~2월 8일 오이라세 계류관에서 집합하는 무료 투어를 실시할 예정입니다. 오전·오후 편에서 가이드와 함께 겨울 계류를 체험합니다.",
+      "hours": "운행일마다 오전 09:30~11:30, 오후 13:00~15:00",
+      "venue": "오이라세 계류관(집합 장소)",
+      "address": "일본 아오모리현 도와다시 오쿠세 도치쿠보 183",
+      "fee": "무료(실증 실험·설문 협조)",
+      "booking": "사전 예약 권장. 공식 사이트에서 동의서와 잔여 좌석을 확인하세요.",
+      "sections": [
+        {
+          "heading": "2월 6일~2월 8일 운행",
+          "text": "공식 운행일 달력에서 지정일을 확인했습니다. 소형 차량으로 겨울 오이라세를 돌며 도중에 가이드와 도보 관람도 합니다. 오전·오후 중 한 편을 예약하고 승차 후 설문에 협조하세요."
+        },
+        {
+          "heading": "겨울 계류를 안전하게 즐기기",
+          "text": "적설이나 기상 조건에 따라 운행이 변경될 수 있습니다. 방한복과 미끄럽지 않은 신발을 준비하고 시승 동의서 및 참가 조건을 반드시 확인하세요. 공식 예약 안내에서 잔여 좌석을 확인하세요."
+        }
+      ],
+      "sources": [
+        "WILLER 공식 운행 안내(공식 일정표 링크 포함)",
+        "출처: 도와코뮤(개별 개최 안내)"
+      ]
+    },
+    "zh-CN": {
+      "category": "自然体验",
+      "title": "冬季奥入濑自动驾驶自然导览：2月6日至2月8日",
+      "summary": "2月6日至2月8日计划举行免费导览，在奥入濑溪流馆集合。上午及下午班次均可在向导陪同下体验冬季溪流。",
+      "hours": "每个运行日9:30–11:30及13:00–15:00",
+      "venue": "奥入濑溪流馆（集合地点）",
+      "address": "日本青森县十和田市奥濑栃久保183",
+      "fee": "免费（示范试验，需配合问卷）",
+      "booking": "建议提前预约。请在官网确认同意书及余位。",
+      "sections": [
+        {
+          "heading": "2月6日至2月8日运行",
+          "text": "已通过官方运行日历确认指定日期。乘坐小型车辆游览冬季奥入濑，中途与向导步行参观。预约上午或下午班次，并在乘车后配合问卷。"
+        },
+        {
+          "heading": "安全欣赏冬季溪流",
+          "text": "积雪或天气状况可能导致运行变更。请准备防寒衣物及防滑鞋，确认试乘同意书和参加条件，并在官方预约通知中确认余位。"
+        }
+      ],
+      "sources": [
+        "WILLER 官方运行通知（附官方日程链接）",
+        "引用来源：Towakomyu（单次活动通知）"
+      ]
+    },
+    "zh-TW": {
+      "category": "自然體驗",
+      "title": "冬季奧入瀨自動駕駛自然導覽：2月6日至2月8日",
+      "summary": "2月6日至2月8日計畫舉行免費導覽，在奧入瀨溪流館集合。上午及下午班次均可在導遊陪同下體驗冬季溪流。",
+      "hours": "每個運行日9:30–11:30及13:00–15:00",
+      "venue": "奧入瀨溪流館（集合地點）",
+      "address": "日本青森縣十和田市奧瀨栃久保183",
+      "fee": "免費（實證試驗，需配合問卷）",
+      "booking": "建議事先預約。請在官網確認同意書及空位。",
+      "sections": [
+        {
+          "heading": "2月6日至2月8日運行",
+          "text": "已透過官方運行日曆確認指定日期。搭乘小型車輛遊覽冬季奧入瀨，中途與導遊步行參觀。預約上午或下午班次，並在乘車後配合問卷。"
+        },
+        {
+          "heading": "安全欣賞冬季溪流",
+          "text": "積雪或天候狀況可能導致運行變更。請準備防寒衣物及防滑鞋，確認試乘同意書與參加條件，並在官方預約公告中確認空位。"
+        }
+      ],
+      "sources": [
+        "WILLER 官方運行公告（附官方日程連結）",
+        "引用來源：Towakomyu（單次活動公告）"
+      ]
+    },
+    "th": {
+      "category": "สัมผัสธรรมชาติ",
+      "title": "ทัวร์ธรรมชาติด้วยรถขับเคลื่อนอัตโนมัติในโออิราเสะฤดูหนาว 6/2–8/2",
+      "summary": "มีกำหนดจัดทัวร์ฟรีวันที่ 6/2–8/2 นัดพบที่พิพิธภัณฑ์ลำธารโออิราเสะ เลือกรอบเช้าหรือบ่ายเพื่อสัมผัสลำธารฤดูหนาวกับไกด์",
+      "hours": "ทุกวันที่ให้บริการ 09:30–11:30 น. และ 13:00–15:00 น.",
+      "venue": "พิพิธภัณฑ์ลำธารโออิราเสะ (จุดนัดพบ)",
+      "address": "183 โทจิคุโบะ โอกุเซะ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "ฟรี (การทดลองสาธิตและขอความร่วมมือตอบแบบสอบถาม)",
+      "booking": "แนะนำให้จองล่วงหน้า ตรวจสอบหนังสือยินยอมและที่ว่างบนเว็บไซต์ทางการ",
+      "sections": [
+        {
+          "heading": "การเดินรถวันที่ 6/2–8/2",
+          "text": "ตรวจสอบวันที่กำหนดจากตารางเดินรถทางการแล้ว เที่ยวโออิราเสะฤดูหนาวด้วยรถขนาดเล็ก พร้อมเดินชมธรรมชาติกับไกด์ระหว่างทาง จองรอบเช้าหรือบ่ายและตอบแบบสอบถามหลังขึ้นรถ"
+        },
+        {
+          "heading": "สัมผัสลำธารฤดูหนาวอย่างปลอดภัย",
+          "text": "การเดินรถอาจเปลี่ยนแปลงตามหิมะและสภาพอากาศ เตรียมเครื่องกันหนาวและรองเท้ากันลื่น ตรวจสอบหนังสือยินยอมทดลองนั่งรถและเงื่อนไขเข้าร่วม และตรวจสอบที่นั่งว่างจากระบบจองทางการ"
+        }
+      ],
+      "sources": [
+        "ข้อมูลการเดินรถทางการของ WILLER (มีลิงก์ตารางทางการ)",
+        "แหล่งอ้างอิง: Towakomyu (ประกาศกิจกรรมแต่ละรอบ)"
+      ]
+    }
+  }
+}

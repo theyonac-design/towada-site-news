@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "towada-city-bus-new-year-2027",
+    "category": "交通",
+    "title": "十和田市街地循環バスと西・東地区シャトルバス、1月3日まで運休",
+    "summary": "年始に買い物や帰省先からの移動を予定している方へ。十和田市が案内した3つのバスの運休日には、1月2日（土）と3日（日）が含まれます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "announced": "2027-01-01",
+    "sections": [
+      {
+        "heading": "市街地と西・東地区の対象便",
+        "text": "市が1月号で案内した年始の運休期間は1月1日（金・祝）から3日（日）までです。市街地循環バス、西地区シャトルバス、東地区シャトルバスが対象です。"
+      },
+      {
+        "heading": "4日以降の利用は路線ごとの運行日を確認",
+        "text": "運休期間が明けても、乗りたい便がその曜日に走るかは別に確認が必要です。市の広報23ページにある運行情報の二次元コードから確認できます。問い合わせは市くらし環境課（0176-51-6735）へ。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市「広報とわだ」2027年1月号・23ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=12"
+      },
+      {
+        "name": "十和田市「声の広報とわだ」2027年1月号",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/voice/2027-0101-1501-247.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Transport",
+      "title": "Towada city loop bus and west/east district shuttles suspended through January 3",
+      "summary": "For anyone planning New Year shopping or travel from family visits, the city's announced suspension for three bus services includes Saturday, January 2 and Sunday, January 3.",
+      "sections": [
+        {
+          "heading": "Affected downtown and district services",
+          "text": "The January city bulletin states that New Year services are suspended from Friday, January 1 (public holiday) to Sunday, January 3. This applies to the city center loop bus and the west and east district shuttles."
+        },
+        {
+          "heading": "Check route-specific operating days from January 4",
+          "text": "After the suspension ends, check whether your intended service runs on that day of the week. Use the QR code for operating information on page 23 of the city bulletin. Contact the city's Living and Environment Division at 0176-51-6735."
+        }
+      ],
+      "sources": [
+        "Towada city bulletin, January 2027, p. 23",
+        "Towada audio city bulletin, January 2027"
+      ]
+    },
+    "ko": {
+      "category": "교통",
+      "title": "도와다 도심 순환버스와 서·동 지구 셔틀버스, 1월 3일까지 운휴",
+      "summary": "새해에 장을 보거나 귀성지에서 이동할 분께 안내합니다. 시가 발표한 세 버스의 운휴일에는 1월 2일(토)과 3일(일)이 포함됩니다.",
+      "sections": [
+        {
+          "heading": "도심과 서·동 지구 대상 노선",
+          "text": "시 홍보지 1월호에 따르면 연초 운휴 기간은 1월 1일(금·공휴일)부터 3일(일)까지입니다. 도심 순환버스와 서·동 지구 셔틀버스가 대상입니다."
+        },
+        {
+          "heading": "4일 이후는 노선별 운행일 확인",
+          "text": "운휴가 끝난 뒤에도 원하는 버스가 해당 요일에 운행하는지 확인해야 합니다. 시 홍보지 23쪽의 운행 정보 QR 코드로 확인할 수 있습니다. 문의는 시 생활환경과 0176-51-6735입니다."
+        }
+      ],
+      "sources": [
+        "도와다시 홍보지 2027년 1월호 23쪽",
+        "도와다시 음성 홍보지 2027년 1월호"
+      ]
+    },
+    "zh-CN": {
+      "category": "交通",
+      "title": "十和田市区环线巴士和西、东地区接驳巴士停运至1月3日",
+      "summary": "计划新年购物或探亲后出行的市民请注意。市政府公布的三条巴士线路停运日包括1月2日（周六）和3日（周日）。",
+      "sections": [
+        {
+          "heading": "涉及市区及西、东地区的线路",
+          "text": "市政府1月号公告指出，新年停运时间为1月1日（周五、节假日）至3日（周日），涉及市区环线巴士、西地区接驳巴士和东地区接驳巴士。"
+        },
+        {
+          "heading": "4日起按线路确认运行日",
+          "text": "停运期结束后，仍需核实所需班次是否在当天运行。可扫描市政府公告第23页的运行信息二维码查询。请咨询市生活环境课0176-51-6735。"
+        }
+      ],
+      "sources": [
+        "十和田市《广报十和田》2027年1月号第23页",
+        "十和田市2027年1月语音公告"
+      ]
+    },
+    "zh-TW": {
+      "category": "交通",
+      "title": "十和田市區循環巴士及西、東地區接駁巴士停駛至1月3日",
+      "summary": "計畫新年購物或探親後出行的民眾請注意。市府公布的三條巴士路線停駛日包括1月2日（週六）及3日（週日）。",
+      "sections": [
+        {
+          "heading": "涉及市區與西、東地區路線",
+          "text": "市府1月號公告指出，新年停駛期間為1月1日（週五、國定假日）至3日（週日），涉及市區循環巴士、西地區接駁巴士及東地區接駁巴士。"
+        },
+        {
+          "heading": "4日起依路線確認行駛日期",
+          "text": "停駛期結束後，仍須確認所需班次是否於該星期幾行駛。可掃描市府公告第23頁的行車資訊QR碼。請洽市生活環境課0176-51-6735。"
+        }
+      ],
+      "sources": [
+        "十和田市《廣報十和田》2027年1月號第23頁",
+        "十和田市2027年1月語音公告"
+      ]
+    },
+    "th": {
+      "category": "การเดินทาง",
+      "title": "รถบัสวงรอบใจกลางเมืองโทวาดะและรถรับส่งเขตตะวันตก–ตะวันออกหยุดถึง 3 ม.ค.",
+      "summary": "ผู้ที่วางแผนซื้อของหรือเดินทางหลังกลับบ้านช่วงปีใหม่ โปรดทราบว่ารถบัสสามบริการตามประกาศของเมืองหยุดให้บริการรวมถึงวันเสาร์ที่ 2 และวันอาทิตย์ที่ 3 มกราคม",
+      "sections": [
+        {
+          "heading": "บริการที่ได้รับผลกระทบในตัวเมืองและเขตต่าง ๆ",
+          "text": "จดหมายข่าวเมืองฉบับเดือนมกราคมระบุว่าหยุดให้บริการตั้งแต่วันศุกร์ที่ 1 มกราคม (วันหยุดราชการ) ถึงวันอาทิตย์ที่ 3 มกราคม ได้แก่ รถบัสวงรอบใจกลางเมืองและรถรับส่งเขตตะวันตกและตะวันออก"
+        },
+        {
+          "heading": "ตั้งแต่ 4 ม.ค. ตรวจสอบวันให้บริการแต่ละเส้นทาง",
+          "text": "หลังสิ้นสุดช่วงหยุด โปรดตรวจสอบว่ารถเที่ยวที่ต้องการให้บริการในวันนั้นหรือไม่ ดูข้อมูลได้จากคิวอาร์โค้ดหน้า 23 ของจดหมายข่าวเมือง สอบถามฝ่ายการดำรงชีวิตและสิ่งแวดล้อม โทร. 0176-51-6735"
+        }
+      ],
+      "sources": [
+        "จดหมายข่าวเมืองโทวาดะ ฉบับมกราคม 2027 หน้า 23",
+        "จดหมายข่าวเสียงเมืองโทวาดะ ฉบับมกราคม 2027"
+      ]
+    }
+  }
+}

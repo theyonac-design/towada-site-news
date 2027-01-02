@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "towada-library-new-year-books-2027",
+    "category": "図書館",
+    "title": "十和田市民図書館で1月5日から「本の福袋」　一般・児童向け各15袋を貸し出し",
+    "summary": "袋に書かれたテーマを手掛かりに、新年の読書のための2冊を選べます。袋の中の本は開けるまで分かりません。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "announced": "2027-01-01",
+    "sections": [
+      {
+        "heading": "テーマを選んで貸出カウンターへ",
+        "text": "幼児から大人までが対象です。気になるテーマの袋をカウンターに持っていくと、通常の本と同じように借りられます。一般向け、児童向けともに15袋ずつで、なくなり次第終了します。"
+      },
+      {
+        "heading": "読み終えたら期限までに返却",
+        "text": "福袋は図書館の本を貸し出す企画です。返却期限までにカウンターか返本ポストに返してください。市民図書館は西十三番町2-18にあり、問い合わせ先は0176-23-7808です。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市民図書館「広報とわだ」2027年1月号・20ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+      },
+      {
+        "name": "十和田市・公共施設の所在地一覧",
+        "url": "https://www.city.towada.lg.jp/shisei/shisetsu/files/towada.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Library",
+      "title": "Towada City Library to lend book lucky bags from January 5: 15 each for adults and children",
+      "summary": "Choose two books for New Year reading based on the theme printed on the bag. The titles remain a surprise until you open it.",
+      "sections": [
+        {
+          "heading": "Select a theme and take the bag to the lending counter",
+          "text": "Everyone from young children to adults can participate. Take a bag with an appealing theme to the counter and borrow it as you would ordinary books. There are 15 bags each for general readers and children, available while supplies last."
+        },
+        {
+          "heading": "Return the books by their due date",
+          "text": "The lucky bags contain library books on loan. Return them to the counter or book return box by the due date. Towada City Library is at 2-18 Nishi 13-bancho; call 0176-23-7808 for inquiries."
+        }
+      ],
+      "sources": [
+        "Towada City Library, January 2027 city bulletin, p. 20",
+        "Towada City list of public facility locations"
+      ]
+    },
+    "ko": {
+      "category": "도서관",
+      "title": "도와다시립도서관, 1월 5일부터 책 복주머니 일반·아동용 각 15개 대출",
+      "summary": "봉투에 적힌 주제를 보고 새해에 읽을 책 두 권을 고를 수 있습니다. 봉투를 열기 전까지 어떤 책인지 알 수 없습니다.",
+      "sections": [
+        {
+          "heading": "주제를 골라 대출 창구로",
+          "text": "유아부터 성인까지 이용할 수 있습니다. 관심 있는 주제의 봉투를 창구에 가져가면 일반 도서처럼 빌릴 수 있습니다. 일반용과 아동용 각각 15개이며 소진 시 종료됩니다."
+        },
+        {
+          "heading": "읽은 뒤 기한 내 반납",
+          "text": "복주머니는 도서관 책을 빌려주는 행사입니다. 반납 기한까지 창구나 반납함에 돌려주세요. 시립도서관은 니시주산반초 2-18에 있으며 문의는 0176-23-7808입니다."
+        }
+      ],
+      "sources": [
+        "도와다시립도서관 홍보지 2027년 1월호 20쪽",
+        "도와다시 공공시설 소재지 목록"
+      ]
+    },
+    "zh-CN": {
+      "category": "图书馆",
+      "title": "十和田市立图书馆1月5日起借出“图书福袋”，成人和儿童各15袋",
+      "summary": "可根据袋上标注的主题挑选两本新年读物。打开袋子前不会知道书名。",
+      "sections": [
+        {
+          "heading": "选择主题后前往借阅柜台",
+          "text": "从幼儿到成人均可参加。将感兴趣的主题福袋带到柜台，即可像普通图书一样借阅。成人和儿童各15袋，借完即结束。"
+        },
+        {
+          "heading": "阅读后按期归还",
+          "text": "福袋中的图书为图书馆借出书籍。请在归还期限前交至柜台或还书箱。图书馆地址为西十三番町2-18，咨询电话0176-23-7808。"
+        }
+      ],
+      "sources": [
+        "十和田市立图书馆《广报十和田》2027年1月号第20页",
+        "十和田市公共设施地址列表"
+      ]
+    },
+    "zh-TW": {
+      "category": "圖書館",
+      "title": "十和田市立圖書館1月5日起借出「圖書福袋」，成人與兒童各15袋",
+      "summary": "可依袋上標示的主題挑選兩本新年讀物。打開袋子前不會知道書名。",
+      "sections": [
+        {
+          "heading": "選擇主題後前往借閱櫃檯",
+          "text": "從幼兒到成人皆可參加。將感興趣的主題福袋帶到櫃檯，即可如一般圖書般借閱。成人與兒童各15袋，借完即結束。"
+        },
+        {
+          "heading": "閱讀後按期歸還",
+          "text": "福袋內的圖書是圖書館借出書籍。請於歸還期限前交至櫃檯或還書箱。圖書館地址為西十三番町2-18，洽詢電話0176-23-7808。"
+        }
+      ],
+      "sources": [
+        "十和田市立圖書館《廣報十和田》2027年1月號第20頁",
+        "十和田市公共設施地址一覽"
+      ]
+    },
+    "th": {
+      "category": "ห้องสมุด",
+      "title": "ห้องสมุดเมืองโทวาดะให้ยืมถุงโชคดีหนังสือตั้งแต่ 5 ม.ค. สำหรับผู้ใหญ่และเด็กอย่างละ 15 ถุง",
+      "summary": "เลือกหนังสือสองเล่มสำหรับอ่านปีใหม่จากหัวข้อบนถุง โดยจะทราบชื่อหนังสือเมื่อเปิดถุงแล้ว",
+      "sections": [
+        {
+          "heading": "เลือกหัวข้อแล้วนำถุงไปที่เคาน์เตอร์ยืม",
+          "text": "ร่วมกิจกรรมได้ตั้งแต่เด็กเล็กถึงผู้ใหญ่ นำถุงหัวข้อที่สนใจไปที่เคาน์เตอร์เพื่อยืมเช่นเดียวกับหนังสือทั่วไป มีถุงสำหรับผู้ใหญ่และเด็กอย่างละ 15 ถุง จนกว่าจะหมด"
+        },
+        {
+          "heading": "คืนหนังสือภายในกำหนดหลังอ่านจบ",
+          "text": "หนังสือในถุงเป็นหนังสือให้ยืมของห้องสมุด โปรดคืนที่เคาน์เตอร์หรือตู้รับคืนภายในกำหนด ห้องสมุดอยู่ที่ 2-18 นิชิจูซันบังโจ สอบถาม 0176-23-7808"
+        }
+      ],
+      "sources": [
+        "จดหมายข่าวเมืองโทวาดะ ฉบับมกราคม 2027 หน้า 20",
+        "รายชื่อที่ตั้งสถานที่สาธารณะของเมืองโทวาดะ"
+      ]
+    }
+  }
+}

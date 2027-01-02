@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "towada-rice-production-support-2027",
+    "category": "農業",
+    "title": "十和田市、主食用米の作付け10アール当たり1,000円を支援　申請は2月1日から",
+    "summary": "十和田市の「主食用米生産応援事業」は、2026年産の主食用米を作付けした市内在住の農業者が対象です。市が種子などの購入費の一部を支援します。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "announced": "2027-01-01",
+    "sections": [
+      {
+        "heading": "交付額の基準は作付面積",
+        "text": "収穫した米の重さではなく、主食用米を作付けした面積で交付額が決まります。市が示した単価は10アールにつき1,000円で、1ヘクタールに換算すると1万円です。"
+      },
+      {
+        "heading": "申請先は市農林畜産課",
+        "text": "申請期間は2月1日（月）から26日（金）までです。申請書に必要書類を添えて農林畜産課へ提出します。広報には添付書類の内訳がないため、準備の際は同課（0176-51-6741、0176-51-6742）に確認してください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市「広報とわだ」2027年1月号・17ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=9"
+      },
+      {
+        "name": "十和田市「広報とわだ」2027年1月号・目次",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/2027-0101-1503-247.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Agriculture",
+      "title": "Towada City to support staple-rice planting at ¥1,000 per 10 ares; applications from February 1",
+      "summary": "Towada's staple-rice production support program is for farmers residing in the city who planted rice for staple food for the 2026 crop. The city subsidizes part of the cost of seeds and other purchases.",
+      "sections": [
+        {
+          "heading": "Planting area determines grant amount",
+          "text": "The grant is based on the area planted with staple rice, not the weight harvested. The city's rate is ¥1,000 per 10 ares, equivalent to ¥10,000 per hectare."
+        },
+        {
+          "heading": "Apply to the city's Agriculture, Forestry and Livestock Division",
+          "text": "Applications run from Monday, February 1 to Friday, February 26. Submit the form and required documents to the division. The city bulletin does not list the attachments, so confirm with the division at 0176-51-6741 or 0176-51-6742."
+        }
+      ],
+      "sources": [
+        "Towada city bulletin, January 2027, p. 17",
+        "Towada city bulletin, January 2027, contents"
+      ]
+    },
+    "ko": {
+      "category": "농업",
+      "title": "도와다시 주식용 쌀 재배 10아르당 1,000엔 지원…2월 1일부터 신청",
+      "summary": "도와다시 주식용 쌀 생산 지원 사업은 2026년산 주식용 쌀을 재배한 시내 거주 농업인이 대상입니다. 시가 종자 등 구입비 일부를 지원합니다.",
+      "sections": [
+        {
+          "heading": "재배 면적 기준으로 지원금 산정",
+          "text": "수확량의 무게가 아니라 주식용 쌀 재배 면적을 기준으로 지원금이 정해집니다. 시의 단가는 10아르당 1,000엔으로 1헥타르당 1만 엔입니다."
+        },
+        {
+          "heading": "시 농림축산과에 신청",
+          "text": "신청 기간은 2월 1일(월)부터 26일(금)까지입니다. 신청서와 필요한 서류를 농림축산과에 제출합니다. 홍보지에 첨부서류의 세부 내역은 없으므로 0176-51-6741 또는 0176-51-6742에 문의하세요."
+        }
+      ],
+      "sources": [
+        "도와다시 홍보지 2027년 1월호 17쪽",
+        "도와다시 홍보지 2027년 1월호 목차"
+      ]
+    },
+    "zh-CN": {
+      "category": "农业",
+      "title": "十和田市按主食米种植面积每10公亩补助1,000日元，2月1日起申请",
+      "summary": "十和田市主食米生产扶持项目面向居住在市内并种植2026年产主食米的农户。市政府补贴种子等采购费用的一部分。",
+      "sections": [
+        {
+          "heading": "以种植面积计算补助",
+          "text": "补助金额取决于主食米种植面积，而非收获重量。市政府公布的标准为每10公亩1,000日元，相当于每公顷1万日元。"
+        },
+        {
+          "heading": "向市农林畜产课申请",
+          "text": "申请期间为2月1日（周一）至26日（周五）。将申请表和所需文件提交农林畜产课。市政府公告未列明附件清单，准备时请致电0176-51-6741或0176-51-6742确认。"
+        }
+      ],
+      "sources": [
+        "十和田市《广报十和田》2027年1月号第17页",
+        "十和田市2027年1月号公告目录"
+      ]
+    },
+    "zh-TW": {
+      "category": "農業",
+      "title": "十和田市按主食米種植面積每10公畝補助1,000日圓，2月1日起申請",
+      "summary": "十和田市主食米生產扶持計畫對象為居住在市內並種植2026年產主食米的農戶。市府補貼種子等採購費用的一部分。",
+      "sections": [
+        {
+          "heading": "依種植面積計算補助金額",
+          "text": "補助取決於主食米種植面積，而非收穫重量。市府公布的標準為每10公畝1,000日圓，相當於每公頃1萬日圓。"
+        },
+        {
+          "heading": "向市農林畜產課提出申請",
+          "text": "申請期間為2月1日（週一）至26日（週五）。將申請表及所需文件交至農林畜產課。市府公告未列明附件清單，準備時請致電0176-51-6741或0176-51-6742確認。"
+        }
+      ],
+      "sources": [
+        "十和田市《廣報十和田》2027年1月號第17頁",
+        "十和田市2027年1月號公告目錄"
+      ]
+    },
+    "th": {
+      "category": "เกษตรกรรม",
+      "title": "เมืองโทวาดะช่วยเหลือการปลูกข้าวสำหรับบริโภค 1,000 เยนต่อ 10 อาร์ เริ่มสมัคร 1 ก.พ.",
+      "summary": "โครงการสนับสนุนการผลิตข้าวสำหรับบริโภคของเมืองโทวาดะมีเป้าหมายที่เกษตรกรซึ่งอาศัยในเมืองและปลูกข้าวสำหรับบริโภคผลผลิตปี 2026 เมืองช่วยค่าเมล็ดพันธุ์และค่าใช้จ่ายในการซื้ออื่น ๆ บางส่วน",
+      "sections": [
+        {
+          "heading": "เงินสนับสนุนคำนวณตามพื้นที่ปลูก",
+          "text": "จำนวนเงินขึ้นกับพื้นที่ปลูกข้าวสำหรับบริโภค ไม่ใช่น้ำหนักผลผลิต อัตราที่เมืองกำหนดคือ 1,000 เยนต่อ 10 อาร์ เทียบเท่า 10,000 เยนต่อเฮกตาร์"
+        },
+        {
+          "heading": "สมัครกับฝ่ายเกษตร ป่าไม้ และปศุสัตว์ของเมือง",
+          "text": "รับสมัครตั้งแต่วันจันทร์ที่ 1 ถึงวันศุกร์ที่ 26 กุมภาพันธ์ ยื่นใบสมัครพร้อมเอกสารที่จำเป็นกับฝ่ายดังกล่าว จดหมายข่าวไม่ได้แจกแจงเอกสารแนบ โปรดสอบถามก่อนเตรียมที่ 0176-51-6741 หรือ 0176-51-6742"
+        }
+      ],
+      "sources": [
+        "จดหมายข่าวเมืองโทวาดะ ฉบับมกราคม 2027 หน้า 17",
+        "สารบัญจดหมายข่าวเมืองโทวาดะ ฉบับมกราคม 2027"
+      ]
+    }
+  }
+}

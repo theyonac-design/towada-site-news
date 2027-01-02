@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "towada-emergency-contact-sheet-2026",
+    "category": "暮らし",
+    "title": "救急隊に普段の体調を伝える「救急連絡シート」　十和田市が様式を公開、お薬手帳と一緒に保管を",
+    "summary": "十和田市は12月28日、救急搬送の際に家族などが救急隊員に渡せる用紙を案内しました。医療的ケアを受けている子どもや大人を想定した様式で、それ以外の方も使えます。",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "announced": "2026-12-28",
+    "sections": [
+      {
+        "heading": "普段の様子をあらかじめ記入",
+        "text": "市のページで印刷用のPDFと、パソコンで入力できるExcel版を選べます。緊急連絡先やかかりつけの医療機関に加え、いつもの体温や脈拍、普段からみられる症状、アレルギーなどを記す欄があります。緊急時に普段との違いを伝える手がかりになります。"
+      },
+      {
+        "heading": "急なときは記入より処置を優先",
+        "text": "記入した用紙はお薬手帳とまとめて保管し、救急車を呼んだときに隊員に手渡します。下段は症状が出たときの様子や処置の経過を書く欄です。市は、必要な処置を優先し、時間に余裕がある場合に記録するよう案内しています。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市「救急連絡シート」の使い方と様式（PDF・Excel）",
+        "url": "https://www.city.towada.lg.jp/fukushi/shougaisha/2026-1116-1705-102.html"
+      },
+      {
+        "name": "十和田市「救急連絡シート」記入用紙（PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/shougaisha/files/qq2026.12.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Daily life",
+      "title": "Towada City publishes emergency information sheet to share usual health status with ambulance crews; keep it with your medication record",
+      "summary": "On December 28, the city announced a form family members and others can hand to ambulance crews during emergency transport. Designed for children and adults receiving medical care, it can also be used by others.",
+      "sections": [
+        {
+          "heading": "Record usual health information in advance",
+          "text": "The city page offers a printable PDF and an Excel version for computer entry. Fields include emergency contacts, regular medical providers, usual body temperature and pulse, recurring symptoms and allergies. These help explain changes from the person's usual condition in an emergency."
+        },
+        {
+          "heading": "Prioritize treatment over completing the form in urgent situations",
+          "text": "Keep the completed sheet with the medication record and hand it to the ambulance crew when calling an ambulance. The bottom section records symptoms at onset and the course of care. The city advises prioritizing necessary care and recording information only if time permits."
+        }
+      ],
+      "sources": [
+        "Towada City emergency information sheet instructions and forms (PDF and Excel)",
+        "Towada City emergency information sheet (PDF)"
+      ]
+    },
+    "ko": {
+      "category": "생활",
+      "title": "도와다시, 구급대에 평소 건강 상태를 알리는 응급 연락 시트 공개…복약수첩과 함께 보관",
+      "summary": "도와다시는 12월 28일 응급 이송 때 가족 등이 구급대원에게 건넬 수 있는 양식을 안내했습니다. 의료적 돌봄을 받는 아동과 성인을 고려한 양식이며 다른 사람도 사용할 수 있습니다.",
+      "sections": [
+        {
+          "heading": "평소 건강 상태를 미리 기록",
+          "text": "시 홈페이지에서 인쇄용 PDF와 컴퓨터 입력용 Excel 파일을 선택할 수 있습니다. 긴급 연락처와 평소 이용 의료기관 외에 평상시 체온·맥박, 흔히 나타나는 증상과 알레르기 등을 기록하는 칸이 있습니다. 응급 시 평소와 다른 점을 전달하는 데 도움이 됩니다."
+        },
+        {
+          "heading": "긴급할 때에는 기록보다 처치를 우선",
+          "text": "작성한 양식을 복약수첩과 함께 보관하고 구급차를 호출했을 때 대원에게 전달합니다. 아래쪽에는 증상이 나타났을 때의 상태와 처치 경과를 적습니다. 시는 필요한 처치를 우선하고 여유가 있을 때 기록하라고 안내합니다."
+        }
+      ],
+      "sources": [
+        "도와다시 응급 연락 시트 사용법 및 양식(PDF·Excel)",
+        "도와다시 응급 연락 시트(PDF)"
+      ]
+    },
+    "zh-CN": {
+      "category": "生活",
+      "title": "十和田市公布向急救人员说明日常健康状况的“急救联络表”，请与用药手册一起保管",
+      "summary": "十和田市于12月28日公布一份表格，供家属等在紧急医疗转运时交给急救人员。该表面向接受医疗照护的儿童和成人，其他人也可使用。",
+      "sections": [
+        {
+          "heading": "提前填写日常健康状况",
+          "text": "可在市政府网页选择打印用PDF或电脑填写用Excel。除紧急联系人和常去医疗机构外，还设有日常体温、脉搏、常见症状、过敏等栏目，便于急救时说明与平日的不同。"
+        },
+        {
+          "heading": "紧急情况下优先处理病情而非填表",
+          "text": "填写好的表格请与用药手册一起保管，叫救护车时交给急救人员。下半部分用于记录症状出现时的情况及处置经过。市政府提示优先采取必要处置，有时间时再记录。"
+        }
+      ],
+      "sources": [
+        "十和田市急救联络表使用方法及表格（PDF、Excel）",
+        "十和田市急救联络表（PDF）"
+      ]
+    },
+    "zh-TW": {
+      "category": "生活資訊",
+      "title": "十和田市公布向救護人員說明日常健康狀況的「緊急聯絡表」，請與用藥手冊一同保管",
+      "summary": "十和田市於12月28日公布一份表格，供家屬等於緊急醫療運送時交給救護人員。表格以接受醫療照護的兒童和成人為對象，其他人也可使用。",
+      "sections": [
+        {
+          "heading": "事先填寫日常健康狀況",
+          "text": "可在市府網頁選擇列印用PDF或電腦填寫用Excel。除緊急聯絡人及常就醫機構外，還有日常體溫、脈搏、常見症狀及過敏等欄位，便於緊急時說明與平時的不同。"
+        },
+        {
+          "heading": "緊急時優先處置而非填表",
+          "text": "填妥的表格請與用藥手冊一同保管，呼叫救護車時交給救護人員。下半部可記錄症狀出現時的狀況及處置經過。市府提醒應優先進行必要處置，有時間再記錄。"
+        }
+      ],
+      "sources": [
+        "十和田市緊急聯絡表使用方式及表格（PDF、Excel）",
+        "十和田市緊急聯絡表（PDF）"
+      ]
+    },
+    "th": {
+      "category": "การใช้ชีวิต",
+      "title": "เมืองโทวาดะเผยแพร่แบบฟอร์มข้อมูลฉุกเฉินสำหรับแจ้งสภาพสุขภาพปกติแก่เจ้าหน้าที่รถพยาบาล ควรเก็บพร้อมสมุดบันทึกยา",
+      "summary": "วันที่ 28 ธันวาคม เมืองแนะนำแบบฟอร์มที่ครอบครัวหรือผู้เกี่ยวข้องส่งให้เจ้าหน้าที่รถพยาบาลระหว่างการนำส่งฉุกเฉิน ออกแบบสำหรับเด็กและผู้ใหญ่ที่ได้รับการดูแลทางการแพทย์ แต่บุคคลอื่นก็ใช้ได้",
+      "sections": [
+        {
+          "heading": "บันทึกข้อมูลสุขภาพตามปกติไว้ล่วงหน้า",
+          "text": "เว็บไซต์เมืองมี PDF สำหรับพิมพ์และ Excel สำหรับกรอกบนคอมพิวเตอร์ มีช่องข้อมูลติดต่อฉุกเฉิน สถานพยาบาลที่ใช้ประจำ อุณหภูมิร่างกายและชีพจรตามปกติ อาการที่พบเป็นประจำ และการแพ้ เพื่อช่วยแจ้งความแตกต่างจากภาวะปกติในเหตุฉุกเฉิน"
+        },
+        {
+          "heading": "กรณีเร่งด่วนให้จัดการรักษาก่อนการกรอก",
+          "text": "เก็บแบบฟอร์มที่กรอกแล้วพร้อมสมุดบันทึกยาและมอบแก่เจ้าหน้าที่เมื่อเรียกรถพยาบาล ส่วนล่างใช้บันทึกอาการขณะเกิดเหตุและลำดับการดูแล เมืองแนะนำให้ดำเนินการที่จำเป็นก่อนและจดบันทึกเมื่อมีเวลา"
+        }
+      ],
+      "sources": [
+        "คู่มือและแบบฟอร์มข้อมูลฉุกเฉินเมืองโทวาดะ (PDF และ Excel)",
+        "แบบฟอร์มข้อมูลฉุกเฉินเมืองโทวาดะ (PDF)"
+      ]
+    }
+  }
+}

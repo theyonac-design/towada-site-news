@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "temae-miso-towada-20270120",
+    "category": "食文化",
+    "title": "手前味噌を1キロ持ち帰れる教室　1月20日（水）に東コミュニティセンターで",
+    "summary": "1月20日は午前9時から昼食を挟んで午後1時まで、自分の味噌を仕込みます。十和田発酵食文化協会が初めての方にも作り方を教えます。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "hours": "9:00～13:00",
+    "venue": "東コミュニティセンター",
+    "address": "青森県十和田市大字三本木字里ノ沢1-240",
+    "fee": "3,500円（昼食と味噌1キロの持ち帰り付き）",
+    "booking": "開催日の3日前まで。先着20人。",
+    "sections": [
+      {
+        "heading": "持ち帰り分は1キロ",
+        "text": "調理の支度には三角巾、エプロン、手拭きが必要です。作り方を記録する筆記用具も持って行きましょう。参加費には昼食が含まれています。"
+      },
+      {
+        "heading": "申込期限は1月17日",
+        "text": "広報とわだ1月号21ページの右上に、十和田発酵食文化協会の連絡先が載っています。1月16日と20日に同じ教室があるため、参加したい日付を明記して申し込んでください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田発酵食文化協会・市民の広場「広報とわだ」2027年1月号・21ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202701all.pdf#page=11"
+      },
+      {
+        "name": "十和田市・東コミュニティセンター",
+        "url": "https://www.city.towada.lg.jp/shisei/shisetsu/higashi-commu.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Food culture",
+      "title": "Make miso and take home 1 kg: 1/20 (Wednesday) at Higashi Community Centre",
+      "summary": "On January 20 from 09:00 to 13:00, with a lunch break, make your own miso. The Towada Fermented Food Culture Association teaches the method even to beginners.",
+      "hours": "09:00–13:00",
+      "venue": "Higashi Community Centre",
+      "address": "1-240 Satonosawa, Sanbongi, Towada, Aomori, Japan",
+      "fee": "¥3,500 (lunch and 1 kg of miso to take home)",
+      "booking": "Apply at least three days before the event; first 20 people.",
+      "sections": [
+        {
+          "heading": "Take home 1 kg",
+          "text": "For cooking, bring a triangular headscarf, apron and hand towel. Bring writing utensils to record the method. The participation fee includes lunch."
+        },
+        {
+          "heading": "Application deadline: 1/17",
+          "text": "The Towada Fermented Food Culture Association’s contact information is at the upper right of page 21 of the January Koho Towada issue. The same class is held on January 16 and 20, so specify the date when applying."
+        }
+      ],
+      "sources": [
+        "Towada Fermented Food Culture Association: Citizens’ Plaza, Koho Towada, January 2027, p. 21",
+        "Towada City: Higashi Community Centre"
+      ]
+    },
+    "ko": {
+      "category": "음식 문화",
+      "title": "직접 담근 된장 1kg을 가져가는 강좌: 1월 20일(수요일) 히가시 커뮤니티센터",
+      "summary": "1월 20일 오전 9시부터 점심을 사이에 두고 오후 1시까지 직접 된장을 담급니다. 도와다 발효식문화협회가 초보자에게도 만드는 방법을 가르칩니다.",
+      "hours": "09:00–13:00",
+      "venue": "히가시 커뮤니티센터",
+      "address": "일본 아오모리현 도와다시 산본기 사토노사와 1-240",
+      "fee": "3,500엔(점심 및 된장 1kg 포장 포함)",
+      "booking": "개최일 3일 전까지, 선착순 20명.",
+      "sections": [
+        {
+          "heading": "가져가는 양은 1kg",
+          "text": "조리 준비에는 삼각 두건, 앞치마, 손수건이 필요합니다. 만드는 방법을 기록할 필기구도 가져오세요. 참가비에 점심이 포함됩니다."
+        },
+        {
+          "heading": "신청 마감: 1월 17일",
+          "text": "홍보 도와다 1월호 21쪽 오른쪽 위에 도와다 발효식문화협회 연락처가 있습니다. 1월 16일과 20일 같은 강좌가 열리므로 희망 날짜를 명시해 신청하세요."
+        }
+      ],
+      "sources": [
+        "도와다 발효식문화협회: 시민의 광장 「홍보 도와다」 2027년 1월호 21쪽",
+        "도와다시 히가시 커뮤니티센터"
+      ]
+    },
+    "zh-CN": {
+      "category": "饮食文化",
+      "title": "自制味噌并带回1公斤：1月20日（周三）东社区中心",
+      "summary": "1月20日9:00至13:00（含午餐时间）亲手制作味噌。十和田发酵饮食文化协会也向初学者教授做法。",
+      "hours": "09:00–13:00",
+      "venue": "东社区中心",
+      "address": "日本青森县十和田市大字三本木字里之泽1-240",
+      "fee": "3,500日元（含午餐及带回1公斤味噌）",
+      "booking": "活动日前3天截止，先到先得20人。",
+      "sections": [
+        {
+          "heading": "带回1公斤",
+          "text": "烹饪需准备三角头巾、围裙和擦手巾。请携带记录做法的文具。参加费含午餐。"
+        },
+        {
+          "heading": "报名截止：1月17日",
+          "text": "《广报十和田》1月号第21页右上方有十和田发酵饮食文化协会联系方式。1月16日和20日举行相同课程，报名时请注明希望日期。"
+        }
+      ],
+      "sources": [
+        "十和田发酵饮食文化协会：市民广场《广报十和田》2027年1月号第21页",
+        "十和田市：东社区中心"
+      ]
+    },
+    "zh-TW": {
+      "category": "飲食文化",
+      "title": "自製味噌並帶回1公斤：1月20日（週三）東社區中心",
+      "summary": "1月20日9:00至13:00（含午餐時間）親手製作味噌。十和田發酵飲食文化協會亦向初學者教授做法。",
+      "hours": "09:00–13:00",
+      "venue": "東社區中心",
+      "address": "日本青森縣十和田市大字三本木字里之澤1-240",
+      "fee": "3,500日圓（含午餐及帶回1公斤味噌）",
+      "booking": "活動日前3天截止，先到先得20人。",
+      "sections": [
+        {
+          "heading": "帶回1公斤",
+          "text": "烹飪需準備三角頭巾、圍裙與擦手巾。請攜帶記錄做法的文具。參加費含午餐。"
+        },
+        {
+          "heading": "報名截止：1月17日",
+          "text": "《廣報十和田》1月號第21頁右上方有十和田發酵飲食文化協會聯絡方式。1月16日與20日舉辦相同課程，報名時請註明希望日期。"
+        }
+      ],
+      "sources": [
+        "十和田發酵飲食文化協會：市民廣場《廣報十和田》2027年1月號第21頁",
+        "十和田市：東社區中心"
+      ]
+    },
+    "th": {
+      "category": "วัฒนธรรมอาหาร",
+      "title": "เรียนทำมิโสะและนำกลับบ้าน 1 กก. วันที่ 20/1 (วันพุธ) ที่ศูนย์ชุมชนฮิงาชิ",
+      "summary": "วันที่ 20 มกราคม เวลา 09:00–13:00 น. พร้อมพักรับประทานอาหารกลางวัน ทำมิโสะด้วยตนเอง สมาคมวัฒนธรรมอาหารหมักโทวาดะสอนวิธีทำแม้ผู้เริ่มต้น",
+      "hours": "09:00–13:00",
+      "venue": "ศูนย์ชุมชนฮิงาชิ",
+      "address": "1-240 ซาโตโนะซาวะ ซันบงกิ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "3,500 เยน (รวมอาหารกลางวันและมิโสะ 1 กก. นำกลับบ้าน)",
+      "booking": "สมัครภายใน 3 วันก่อนวันจัดงาน รับ 20 คนแรก",
+      "sections": [
+        {
+          "heading": "นำกลับบ้าน 1 กก.",
+          "text": "เตรียมผ้าคลุมศีรษะสามเหลี่ยม ผ้ากันเปื้อน และผ้าเช็ดมือสำหรับปรุงอาหาร พร้อมเครื่องเขียนสำหรับจดวิธีทำ ค่าร่วมกิจกรรมรวมอาหารกลางวัน"
+        },
+        {
+          "heading": "ปิดรับสมัครวันที่ 17/1",
+          "text": "ข้อมูลติดต่อสมาคมวัฒนธรรมอาหารหมักโทวาดะอยู่มุมขวาบนของ Koho Towada ฉบับมกราคมหน้า 21 จัดชั้นเรียนเหมือนกันวันที่ 16 และ 20 มกราคม โปรดระบุวันที่ต้องการเมื่อสมัคร"
+        }
+      ],
+      "sources": [
+        "สมาคมวัฒนธรรมอาหารหมักโทวาดะ: ลานประชาชน Koho Towada ฉบับมกราคม 2027 หน้า 21",
+        "เมืองโทวาดะ: ศูนย์ชุมชนฮิงาชิ"
+      ]
+    }
+  }
+}

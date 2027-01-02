@@ -1,0 +1,170 @@
+{
+  "source": {
+    "published": "2027-01-01",
+    "updated": "2027-01-02",
+    "slug": "sukuranburu-winter-play-20270221",
+    "category": "親子・子ども",
+    "title": "すくらんぶる 冬の遊び場　2月21日は高清水地区館へ",
+    "summary": "中学生以下の子どもと保護者が屋内でおもちゃやテーブルゲームを楽しめるフリースペースです。2月21日は高清水地区館（高清水小学校敷地内）で開催されます。",
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "startTime": "10:00",
+    "endTime": "16:00",
+    "hours": "10:00～16:00",
+    "venue": "高清水地区館（高清水小学校敷地内）",
+    "address": "青森県十和田市相坂字高清水900",
+    "fee": "参加料金は広報の開催案内に記載なし",
+    "booking": "申込不要、直接会場へ",
+    "sections": [
+      {
+        "heading": "親子で過ごせる冬の遊び場",
+        "text": "2027年2月28日まで日曜日に開かれる遊び場です。第2日曜日だけ東コミュニティセンター、それ以外は高清水地区館が会場となります。今回は高清水地区館（高清水小学校敷地内）です。"
+      },
+      {
+        "heading": "参加対象",
+        "text": "中学生以下の子どもとその保護者が対象です。問い合わせ先は広報とわだの開催案内をご確認ください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市「広報とわだ」2026年11月号21ページ",
+        "url": "https://www.city.towada.lg.jp/shisei/koho/kohotowada/files/202611p-21.pdf#page=1"
+      },
+      {
+        "name": "とわこみゅ「すくらんぶる 冬の遊び場」",
+        "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027/"
+      },
+      {
+        "name": "引用元：とわこみゅ（イベント詳細）",
+        "url": "https://towakomyu.com/events/sukuranburu-fuyu-no-asobiba-2026-2027-20270221-1000/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Children and families",
+      "title": "Scramble winter play space — February 21 at Takashimizu District Hall (on the grounds of Takashimizu Elementary School)",
+      "summary": "A drop-in indoor space for children of junior high school age and younger and their parents or guardians to enjoy toys and tabletop games. The session takes place at Takashimizu District Hall (on the grounds of Takashimizu Elementary School) on February 21.",
+      "sections": [
+        {
+          "heading": "Winter play space for children and parents",
+          "text": "Open on Sundays through February 28, 2027. Only the second Sunday is at Higashi Community Center; other Sundays are at Takashimizu District Hall. This session is at Takashimizu District Hall (on the grounds of Takashimizu Elementary School)."
+        },
+        {
+          "heading": "Who can attend",
+          "text": "For children up to junior high school age and their parents or guardians. See the event notice in the city bulletin for inquiry details."
+        }
+      ],
+      "sources": [
+        "Towada city bulletin, November 2026, p. 21",
+        "Towakomyu: Scramble winter play space",
+        "Source: Towakomyu event details"
+      ],
+      "hours": "10:00–16:00",
+      "venue": "Takashimizu District Hall (on the grounds of Takashimizu Elementary School)",
+      "address": "900 Takashimizu, Aisaka, Towada, Aomori",
+      "fee": "Participation fee not stated in the city bulletin notice",
+      "booking": "No application required; go directly to the venue"
+    },
+    "ko": {
+      "category": "어린이·가족",
+      "title": "스크램블 겨울 놀이 공간 — 2월 21일 다카시미즈 지구관(다카시미즈초등학교 부지 내)",
+      "summary": "중학생 이하 자녀와 보호자가 실내에서 장난감과 테이블 게임을 즐기는 자유 공간입니다. 2월 21일에는 다카시미즈 지구관(다카시미즈초등학교 부지 내)에서 열립니다.",
+      "sections": [
+        {
+          "heading": "부모와 자녀가 함께 즐기는 겨울 놀이 공간",
+          "text": "2027년 2월 28일까지 일요일에 운영합니다. 둘째 일요일에만 히가시 커뮤니티센터, 그 외에는 다카시미즈 지구관에서 열립니다. 이번 장소는 다카시미즈 지구관(다카시미즈초등학교 부지 내)입니다."
+        },
+        {
+          "heading": "참가할 수 있는 사람",
+          "text": "중학생 이하 자녀와 보호자가 대상입니다. 문의처는 시 홍보지 행사 안내를 확인하세요."
+        }
+      ],
+      "sources": [
+        "도와다시 홍보지 2026년 11월호 21쪽",
+        "Towakomyu 스크램블 겨울 놀이 공간",
+        "출처: Towakomyu 행사 상세"
+      ],
+      "hours": "10:00~16:00",
+      "venue": "다카시미즈 지구관(다카시미즈초등학교 부지 내)",
+      "address": "아오모리현 도와다시 아이사카 아자 다카시미즈 900",
+      "fee": "시 홍보지 행사 안내에는 참가비 기재 없음",
+      "booking": "신청 불필요, 회장으로 직접 방문"
+    },
+    "zh-CN": {
+      "category": "亲子儿童",
+      "title": "Scramble冬季游乐空间：2月21日高清水地区馆（高清水小学校园内）",
+      "summary": "供初中生及以下儿童与监护人在室内自由玩玩具和桌游的空间。 2月21日在高清水地区馆（高清水小学校园内）举办。",
+      "sections": [
+        {
+          "heading": "亲子共度冬日的游乐空间",
+          "text": "每周日开放至2027年2月28日。仅每月第二个周日在东社区中心，其他周日在高清水地区馆。本次会场为高清水地区馆（高清水小学校园内）。"
+        },
+        {
+          "heading": "参加对象",
+          "text": "面向初中生及以下儿童和监护人。联系方式请查看市政府公告的活动指南。"
+        }
+      ],
+      "sources": [
+        "十和田市《广报十和田》2026年11月号第21页",
+        "Towakomyu：Scramble冬季游乐空间",
+        "来源：Towakomyu活动详情"
+      ],
+      "hours": "10:00至16:00",
+      "venue": "高清水地区馆（高清水小学校园内）",
+      "address": "青森县十和田市相坂字高清水900",
+      "fee": "市政府活动公告未注明参加费用",
+      "booking": "无需报名，直接前往会场"
+    },
+    "zh-TW": {
+      "category": "親子兒童",
+      "title": "Scramble冬季遊樂空間：2月21日高清水地區館（高清水小學校園內）",
+      "summary": "提供國中生及以下兒童與監護人在室內自由玩玩具及桌遊的空間。 2月21日於高清水地區館（高清水小學校園內）舉辦。",
+      "sections": [
+        {
+          "heading": "親子共度冬日的遊樂空間",
+          "text": "每週日開放至2027年2月28日。僅每月第二個週日在東社區中心，其餘週日在高清水地區館。本次場地為高清水地區館（高清水小學校園內）。"
+        },
+        {
+          "heading": "參加資格",
+          "text": "對象為國中生及以下兒童與監護人。聯絡方式請查看市府公告的活動資訊。"
+        }
+      ],
+      "sources": [
+        "十和田市《廣報十和田》2026年11月號第21頁",
+        "Towakomyu：Scramble冬季遊樂空間",
+        "來源：Towakomyu活動詳情"
+      ],
+      "hours": "10:00至16:00",
+      "venue": "高清水地區館（高清水小學校園內）",
+      "address": "青森縣十和田市相坂字高清水900",
+      "fee": "市府活動公告未註明參加費用",
+      "booking": "無需報名，直接前往會場"
+    },
+    "th": {
+      "category": "เด็กและครอบครัว",
+      "title": "Scramble พื้นที่เล่นฤดูหนาว 21 กุมภาพันธ์ ที่อาคารเขตทาคาชิมิซุ (ภายในบริเวณโรงเรียนประถมทาคาชิมิซุ)",
+      "summary": "พื้นที่ในร่มแบบเข้าร่วมได้ตามสะดวกสำหรับเด็กระดับมัธยมต้นลงมาและผู้ปกครอง เพื่อเล่นของเล่นและเกมบนโต๊ะ วันที่ 21 กุมภาพันธ์ จัดที่อาคารเขตทาคาชิมิซุ (ภายในบริเวณโรงเรียนประถมทาคาชิมิซุ)",
+      "sections": [
+        {
+          "heading": "พื้นที่เล่นฤดูหนาวสำหรับเด็กและผู้ปกครอง",
+          "text": "เปิดวันอาทิตย์จนถึง 28 กุมภาพันธ์ 2027 เฉพาะวันอาทิตย์ที่สองของเดือนจัดที่ศูนย์ชุมชนฮิงาชิ ส่วนวันอาทิตย์อื่นจัดที่อาคารเขตทาคาชิมิซุ ครั้งนี้จัดที่อาคารเขตทาคาชิมิซุ (ภายในบริเวณโรงเรียนประถมทาคาชิมิซุ)"
+        },
+        {
+          "heading": "ผู้ที่เข้าร่วมได้",
+          "text": "สำหรับเด็กระดับมัธยมต้นลงมาและผู้ปกครอง โปรดดูช่องทางสอบถามในประกาศกิจกรรมของเมือง"
+        }
+      ],
+      "sources": [
+        "จดหมายข่าวเมืองโทวาดะ ฉบับพฤศจิกายน 2026 หน้า 21",
+        "Towakomyu: Scramble พื้นที่เล่นฤดูหนาว",
+        "แหล่งข้อมูล: รายละเอียดกิจกรรม Towakomyu"
+      ],
+      "hours": "10.00–16.00 น.",
+      "venue": "อาคารเขตทาคาชิมิซุ (ภายในบริเวณโรงเรียนประถมทาคาชิมิซุ)",
+      "address": "900 ทาคาชิมิซุ เขตไอซากะ เมืองโทวาดะ จังหวัดอาโอโมริ",
+      "fee": "ประกาศกิจกรรมของเมืองไม่ได้ระบุค่าเข้าร่วม",
+      "booking": "ไม่ต้องสมัครล่วงหน้า ไปยังสถานที่ได้โดยตรง"
+    }
+  }
+}

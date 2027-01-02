@@ -1,0 +1,128 @@
+{
+  "source": {
+    "slug": "towada-snow-disposal-2026",
+    "category": "暮らし",
+    "title": "十和田市が今冬の雪捨て場5カ所を案内　赤沼下平と東十五番町は家庭専用",
+    "summary": "十和田市は今冬の除雪計画と、雪を持ち込める場所の地図を公開しました。赤沼下平と東十五番町の雪捨て場は家庭から出た雪に限り、午前8時30分から午後5時まで利用できます。",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "announced": "2026-12-28",
+    "sections": [
+      {
+        "heading": "相坂へ向かうときは入口に注意",
+        "text": "市が指定する雪捨て場は北平、沢田、赤沼下平、東十五番町、相坂の5カ所です。相坂は国道4号沿いにありますが、国道から直接は入れません。市の案内図で御幸橋側からの進入路を確認してください。どの雪捨て場でも、入口を空けて奥から順に雪を降ろします。"
+      },
+      {
+        "heading": "公園の雪寄せ場にはそりやスノーダンプで",
+        "text": "自宅の近くで雪を運ぶ場合は、元町公園やあけぼの公園など、市が地図で示した公園や保全地区も利用できます。こちらは車での搬入ができない「雪寄せ場」です。そりやスノーダンプを使い、土砂やごみが混ざらないようにしてください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "十和田市の雪捨て場・雪寄せ場案内図（PDF）",
+        "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/files/02_R8yukisuteba.pdf"
+      },
+      {
+        "name": "十和田市の除雪計画と冬季閉鎖路線図",
+        "url": "https://www.city.towada.lg.jp/kurashi/seikatsu/towadasizyosetuzigyounituite.html"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Daily life",
+      "title": "Towada City identifies five snow disposal sites this winter; Akanuma Shimotai and Higashi 15-bancho for household snow only",
+      "summary": "The city published its winter snow clearance plan and a map of places accepting snow. Akanuma Shimotai and Higashi 15-bancho accept only household snow from 8:30 a.m. to 5 p.m.",
+      "sections": [
+        {
+          "heading": "Check the entrance when heading to Aisaka",
+          "text": "The city designated five sites: Kitatai, Sawada, Akanuma Shimotai, Higashi 15-bancho and Aisaka. Aisaka is alongside National Route 4 but cannot be entered directly from the highway. Check the map for access from Miyukibashi. At each site leave the entrance clear and unload from the far end first."
+        },
+        {
+          "heading": "Use sleds or snow scoops at park snow collection areas",
+          "text": "For snow near home, the parks and conservation areas shown on the city map, including Motomachi Park and Akebono Park, may also be used. These collection areas do not allow vehicle deliveries. Use a sled or snow scoop and avoid mixing in soil or rubbish."
+        }
+      ],
+      "sources": [
+        "Towada City map of snow disposal and collection sites (PDF)",
+        "Towada City snow removal plan and winter road closure map"
+      ]
+    },
+    "ko": {
+      "category": "생활",
+      "title": "도와다시 이번 겨울 눈 처리장 5곳 안내…아카누마시모타이와 히가시주고반초는 가정용 전용",
+      "summary": "도와다시는 이번 겨울 제설 계획과 눈을 반입할 수 있는 장소의 지도를 공개했습니다. 아카누마시모타이와 히가시주고반초 처리장은 가정에서 나온 눈만 오전 8시 30분부터 오후 5시까지 반입할 수 있습니다.",
+      "sections": [
+        {
+          "heading": "아이사카의 입구 확인",
+          "text": "시 지정 눈 처리장은 기타타이, 사와다, 아카누마시모타이, 히가시주고반초, 아이사카 등 5곳입니다. 아이사카는 국도 4호선 옆에 있지만 국도에서 직접 들어갈 수 없습니다. 지도에서 미유키교 쪽 진입로를 확인하세요. 모든 처리장에서 입구를 비워 두고 안쪽부터 순서대로 눈을 내립니다."
+        },
+        {
+          "heading": "공원 눈 모으는 곳에는 썰매나 제설용 눈삽 이용",
+          "text": "집 근처에서 눈을 옮길 때는 모토마치공원, 아케보노공원 등 시가 지도에 표시한 공원 및 보전 구역도 이용할 수 있습니다. 이곳은 차량 반입이 불가능한 눈 모으는 장소입니다. 썰매나 제설용 눈삽을 쓰고 흙이나 쓰레기가 섞이지 않도록 하세요."
+        }
+      ],
+      "sources": [
+        "도와다시 눈 처리장·눈 집적장 안내도(PDF)",
+        "도와다시 제설 계획 및 겨울철 폐쇄 노선도"
+      ]
+    },
+    "zh-CN": {
+      "category": "生活",
+      "title": "十和田市公布今冬5处积雪倾倒点，赤沼下平和东十五番町仅供家庭使用",
+      "summary": "市政府公布了今冬除雪计划及可运入积雪的地点地图。赤沼下平和东十五番町倾倒点只接收家庭积雪，开放时间为8:30至17:00。",
+      "sections": [
+        {
+          "heading": "前往相坂时注意入口",
+          "text": "市政府指定北平、泽田、赤沼下平、东十五番町和相坂5处倾倒点。相坂位于国道4号沿线，但不能直接从国道进入。请查看地图上御幸桥方向入口。所有地点均须保持入口畅通，由内向外依次卸雪。"
+        },
+        {
+          "heading": "公园积雪集中点请使用雪橇或推雪铲",
+          "text": "在住宅附近运雪时，也可利用地图标出的元町公园、曙公园等公园及保全区域。这些为禁止车辆运入的积雪集中点。请使用雪橇或推雪铲，避免混入泥土或垃圾。"
+        }
+      ],
+      "sources": [
+        "十和田市积雪倾倒与集中点示意图（PDF）",
+        "十和田市除雪计划及冬季封闭道路地图"
+      ]
+    },
+    "zh-TW": {
+      "category": "生活資訊",
+      "title": "十和田市公布今冬5處積雪傾倒點，赤沼下平及東十五番町僅供家庭使用",
+      "summary": "市府公布今冬除雪計畫及可運入積雪的地點地圖。赤沼下平與東十五番町傾倒點僅收家庭積雪，開放時間為8:30至17:00。",
+      "sections": [
+        {
+          "heading": "前往相坂時請確認入口",
+          "text": "市府指定北平、澤田、赤沼下平、東十五番町與相坂5處傾倒點。相坂位於國道4號沿線，但無法直接從國道進入。請查看地圖上御幸橋方向的入口。各地點均須保持入口暢通，依序由內向外卸雪。"
+        },
+        {
+          "heading": "公園積雪集中處請使用雪橇或推雪鏟",
+          "text": "在住家附近搬運積雪時，亦可使用地圖標示的元町公園、曙公園等公園及保全區域。這些是禁止車輛運入的積雪集中處。請使用雪橇或推雪鏟，勿混入泥土或垃圾。"
+        }
+      ],
+      "sources": [
+        "十和田市積雪傾倒與集中地點示意圖（PDF）",
+        "十和田市除雪計畫及冬季道路封閉地圖"
+      ]
+    },
+    "th": {
+      "category": "การใช้ชีวิต",
+      "title": "เมืองโทวาดะแจ้งจุดทิ้งหิมะฤดูหนาว 5 แห่ง อากานุมะชิโมไตและฮิงาชิ 15 บังโจรับเฉพาะหิมะจากครัวเรือน",
+      "summary": "เมืองเผยแพร่แผนกำจัดหิมะฤดูหนาวและแผนที่สถานที่รับหิมะ จุดอากานุมะชิโมไตและฮิงาชิ 15 บังโจรับเฉพาะหิมะจากครัวเรือน เวลา 8.30–17.00 น.",
+      "sections": [
+        {
+          "heading": "ตรวจสอบทางเข้าก่อนไปไอซากะ",
+          "text": "จุดทิ้งหิมะที่เมืองกำหนด 5 แห่ง ได้แก่ คิตาไต ซาวาดะ อากานุมะชิโมไต ฮิงาชิ 15 บังโจ และไอซากะ ไอซากะอยู่ริมทางหลวงหมายเลข 4 แต่เข้าโดยตรงจากทางหลวงไม่ได้ โปรดดูทางเข้าจากฝั่งสะพานมิยูกิในแผนที่ ทุกจุดต้องเว้นทางเข้าให้โล่งและเริ่มเทหิมะจากด้านในก่อน"
+        },
+        {
+          "heading": "ใช้เลื่อนหรือตักดันหิมะที่จุดรวมในสวนสาธารณะ",
+          "text": "หากขนหิมะใกล้บ้าน สามารถใช้สวนและเขตอนุรักษ์ที่ระบุในแผนที่ เช่น สวนโมโตมาจิและสวนอาเคโบโนะ จุดเหล่านี้ห้ามใช้รถยนต์ขนหิมะเข้าไป ให้ใช้เลื่อนหรือที่ตักดันหิมะ โดยไม่ให้มีดินหรือขยะปะปน"
+        }
+      ],
+      "sources": [
+        "แผนที่จุดทิ้งและจุดรวมหิมะเมืองโทวาดะ (PDF)",
+        "แผนกำจัดหิมะและแผนที่ถนนปิดฤดูหนาวเมืองโทวาดะ"
+      ]
+    }
+  }
+}

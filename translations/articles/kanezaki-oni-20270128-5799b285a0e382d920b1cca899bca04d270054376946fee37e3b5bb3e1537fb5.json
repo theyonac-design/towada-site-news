@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "kanezaki-oni-20270128",
+    "category": "子育て",
+    "title": "牛乳パックで「パクパク鬼」作り　1月28日に白菊かねざき保育園で",
+    "summary": "節分を前に、アンパンマンのキャラクターから好きなものを選んで工作します。28日（木）は今月2回目の制作日です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "hours": "10:30～12:00",
+    "venue": "白菊かねざき保育園 地域子育て支援センター",
+    "address": "青森県十和田市西二十二番町28-15",
+    "fee": "センターの利用は無料。材料代などの有無は予約時にご確認ください。",
+    "booking": "要予約、7組。",
+    "sections": [
+      {
+        "heading": "材料の準備と参加日",
+        "text": "牛乳パックを使って動かして遊べる鬼を作ります。空きパックの持参が必要かは園にご確認ください。前の週に開かれる20日の回と同じく、今回も定員は7組です。"
+      },
+      {
+        "heading": "参加前の確認と連絡先",
+        "text": "白菊かねざき保育園の電話予約は9時～15時30分。園の1月号にある二次元コードからLINEでも予約・キャンセルができます。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "白菊かねざき保育園・子育て支援センター1月の予定（市掲載PDF）",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R9.1_kanezaki_.pdf"
+      },
+      {
+        "name": "十和田市・地域子育て支援センターの所在地と利用案内",
+        "url": "https://www.city.towada.lg.jp/fukushi/kosodate/jidou/files/R8ichiran.pdf"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Parenting",
+      "title": "Make a moving milk-carton oni at Shiragiku Kanezaki Nursery on 1/28",
+      "summary": "Ahead of Setsubun, choose a favourite Anpanman character for a craft project. This Thursday, 1/28, is the second craft session this month.",
+      "hours": "10:30–12:00",
+      "venue": "Shiragiku Kanezaki Nursery, community parenting support centre",
+      "address": "28-15 Nishi-nijunibancho, Towada, Aomori, Japan",
+      "fee": "The centre is free to use. Ask about material fees when booking.",
+      "booking": "Reservation required; 7 groups.",
+      "sections": [
+        {
+          "heading": "Materials and participation dates",
+          "text": "Use a milk carton to create an oni that can move while playing. Ask the nursery whether you need to bring an empty carton. Like the January 20 session the previous week, this session is limited to seven groups."
+        },
+        {
+          "heading": "Before attending and contact information",
+          "text": "Shiragiku Kanezaki Nursery accepts telephone reservations from 09:00 to 15:30. Reservations and cancellations are also possible via LINE using the QR code in the nursery’s January newsletter."
+        }
+      ],
+      "sources": [
+        "Shiragiku Kanezaki Nursery parenting support centre January schedule (city-hosted PDF)",
+        "Towada City: community parenting support centre locations and information"
+      ]
+    },
+    "ko": {
+      "category": "육아",
+      "title": "우유 팩으로 입을 움직이는 도깨비 만들기: 1월 28일 시라기쿠 가네자키 보육원",
+      "summary": "세쓰분을 앞두고 앙팡맨 캐릭터 중 좋아하는 것을 골라 만들기를 합니다. 1월 28일(목요일)은 이번 달 두 번째 제작일입니다.",
+      "hours": "10:30–12:00",
+      "venue": "시라기쿠 가네자키 보육원 지역 육아지원센터",
+      "address": "일본 아오모리현 도와다시 니시니주니반초 28-15",
+      "fee": "센터 이용은 무료입니다. 재료비 등의 유무는 예약 시 확인하세요.",
+      "booking": "예약 필수, 7팀.",
+      "sections": [
+        {
+          "heading": "재료 준비와 참가일",
+          "text": "우유 팩으로 움직이며 놀 수 있는 도깨비를 만듭니다. 빈 팩을 가져와야 하는지는 원에 확인하세요. 전 주 20일 회차와 마찬가지로 이번 회차도 정원은 7팀입니다."
+        },
+        {
+          "heading": "참가 전 확인 사항 및 연락처",
+          "text": "시라기쿠 가네자키 보육원의 전화 예약은 09:00~15:30입니다. 원의 1월호에 있는 QR 코드로 LINE 예약 및 취소도 가능합니다."
+        }
+      ],
+      "sources": [
+        "시라기쿠 가네자키 보육원 육아지원센터 1월 일정(시 공개 PDF)",
+        "도와다시 지역 육아지원센터 소재지와 이용 안내"
+      ]
+    },
+    "zh-CN": {
+      "category": "育儿",
+      "title": "用牛奶盒制作张嘴小鬼：1月28日白菊金崎保育园",
+      "summary": "节分前从面包超人角色中选择喜欢的一个进行手工制作。1月28日（周四）是本月第2次制作日。",
+      "hours": "10:30–12:00",
+      "venue": "白菊金崎保育园地区育儿支援中心",
+      "address": "日本青森县十和田市西二十二番町28-15",
+      "fee": "中心免费使用。预约时请确认是否需要材料费。",
+      "booking": "须预约，限7组。",
+      "sections": [
+        {
+          "heading": "材料准备与参加日期",
+          "text": "使用牛奶盒制作可以活动玩耍的小鬼。请向园方确认是否需携带空盒。与上周20日场相同，本场也限7组。"
+        },
+        {
+          "heading": "参加前的确认事项及联系方式",
+          "text": "白菊金崎保育园电话预约时间为9:00至15:30。也可扫描园方1月刊中的二维码通过LINE预约或取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎保育园育儿支援中心1月日程（市政府发布PDF）",
+        "十和田市：地区育儿支援中心地址与使用指南"
+      ]
+    },
+    "zh-TW": {
+      "category": "育兒",
+      "title": "用牛奶盒製作張嘴小鬼：1月28日白菊金崎保育園",
+      "summary": "節分前從麵包超人角色中選擇喜愛的一個進行手工製作。1月28日（週四）是本月第2次製作日。",
+      "hours": "10:30–12:00",
+      "venue": "白菊金崎保育園地區育兒支援中心",
+      "address": "日本青森縣十和田市西二十二番町28-15",
+      "fee": "中心免費使用。預約時請確認是否需材料費。",
+      "booking": "須預約，限7組。",
+      "sections": [
+        {
+          "heading": "材料準備與參加日期",
+          "text": "使用牛奶盒製作可以活動玩耍的小鬼。請向園方確認是否需攜帶空盒。與上週20日場相同，本場也限7組。"
+        },
+        {
+          "heading": "參加前的確認事項及聯絡方式",
+          "text": "白菊金崎保育園電話預約時間為9:00至15:30。亦可掃描園方1月刊中的QR Code透過LINE預約或取消。"
+        }
+      ],
+      "sources": [
+        "白菊金崎保育園育兒支援中心1月日程（市政府發布PDF）",
+        "十和田市：地區育兒支援中心地址與使用指南"
+      ]
+    },
+    "th": {
+      "category": "การเลี้ยงดูเด็ก",
+      "title": "ทำยักษ์ขยับปากจากกล่องนม วันที่ 28/1 ที่เนิร์สเซอรีชิรางิคุ คาเนซากิ",
+      "summary": "ก่อนเทศกาลเซ็ตสึบุน เลือกตัวละครอันปังแมนที่ชอบมาทำงานประดิษฐ์ วันที่ 28/1 (วันพฤหัสบดี) เป็นรอบที่ 2 ของเดือนนี้",
+      "hours": "10:30–12:00",
+      "venue": "ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน เนิร์สเซอรีชิรางิคุ คาเนซากิ",
+      "address": "28-15 นิชินิจูนิบันโจ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "ใช้บริการศูนย์ฟรี โปรดสอบถามค่าอุปกรณ์เมื่อจอง",
+      "booking": "ต้องจอง รับ 7 กลุ่ม",
+      "sections": [
+        {
+          "heading": "การเตรียมวัสดุและวันที่เข้าร่วม",
+          "text": "ใช้กล่องนมทำยักษ์ที่ขยับเล่นได้ สอบถามโรงเรียนว่าต้องนำกล่องเปล่ามาหรือไม่ เช่นเดียวกับรอบวันที่ 20 สัปดาห์ก่อน รอบนี้รับ 7 กลุ่ม"
+        },
+        {
+          "heading": "สิ่งที่ควรตรวจสอบก่อนเข้าร่วมและการติดต่อ",
+          "text": "เนิร์สเซอรีชิรางิคุ คาเนซากิรับจองทางโทรศัพท์เวลา 09:00–15:30 น. สามารถจองหรือยกเลิกผ่าน LINE โดยใช้คิวอาร์โค้ดในจดหมายข่าวเดือนมกราคมของโรงเรียนได้"
+        }
+      ],
+      "sources": [
+        "ตารางเดือนมกราคมของศูนย์เลี้ยงดูเด็กชิรางิคุ คาเนซากิ (PDF ของเมือง)",
+        "เมืองโทวาดะ: ที่ตั้งและข้อมูลการใช้ศูนย์สนับสนุนการเลี้ยงดูเด็กชุมชน"
+      ]
+    }
+  }
+}

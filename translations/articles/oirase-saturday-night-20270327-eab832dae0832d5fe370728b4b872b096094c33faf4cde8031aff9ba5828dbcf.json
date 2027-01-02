@@ -1,0 +1,161 @@
+{
+  "source": {
+    "slug": "oirase-saturday-night-20270327",
+    "category": "グルメ",
+    "title": "奥入瀬サタデーナイト　3月27日の特別夜営業",
+    "summary": "3月27日（土）18時から20時30分まで、奥入瀬の醸造所直営レストランが夜営業。市街地からの無料送迎バスは予約制です。",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "start": "2027-03-27",
+    "end": "2027-03-27",
+    "startTime": "18:00",
+    "endTime": "20:30",
+    "hours": "18:00～20:30",
+    "venue": "OIRASE BEER Brewery & Restaurant",
+    "address": "青森県十和田市奥瀬堰道39-1",
+    "fee": "飲食代は別途。メニュー・最新料金は公式案内で確認",
+    "booking": "店舗・送迎の予約方法は公式案内を確認。無料シャトルバスは事前予約制",
+    "sections": [
+      {
+        "heading": "3月27日の夜営業",
+        "text": "通常の昼の利用とは別に、指定の土曜日に夜営業を実施しています。3月27日は公式年間日程表に掲載されている開催日です。食事や飲み物の提供内容は店舗の当日の案内をご確認ください。"
+      },
+      {
+        "heading": "市街地から会場まで",
+        "text": "無料送迎は市民文化センター付近を17時50分に出発、市役所付近を18時に出発し、18時20分到着予定です。帰りは20時40分に会場を出ます。利用前に予約と空席を確認し、飲酒運転はしないでください。"
+      }
+    ],
+    "sources": [
+      {
+        "name": "OIRASE BEER 主催施設の公式日程",
+        "url": "https://oirase.beer/saturday-night/"
+      },
+      {
+        "name": "引用元：とわこみゅ（開催回の個別案内）",
+        "url": "https://towakomyu.com/events/oirase-saturday-night-20270327-1800/"
+      }
+    ]
+  },
+  "translations": {
+    "en": {
+      "category": "Food & drink",
+      "title": "Oirase Saturday Night: special evening opening on 3/27",
+      "summary": "On Saturday 3/27, the brewery-run restaurant in Oirase opens from 18:00 to 20:30. The free shuttle from central Towada requires a reservation.",
+      "hours": "18:00–20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "address": "39-1 Sekimichi, Okuse, Towada, Aomori, Japan",
+      "fee": "Food and drinks charged separately. Check the official notice for menus and current prices.",
+      "booking": "See the official notice for restaurant and shuttle reservations. Free shuttle requires advance booking.",
+      "sections": [
+        {
+          "heading": "Evening opening on 3/27",
+          "text": "In addition to regular daytime service, the restaurant opens on selected Saturday evenings. 3/27 is listed on the official annual schedule. Check the restaurant’s notice on the day for the food and drinks available."
+        },
+        {
+          "heading": "Getting there from the city centre",
+          "text": "The free shuttle departs near the Civic Cultural Centre at 17:50 and near City Hall at 18:00, with arrival expected at 18:20. The return bus leaves at 20:40. Confirm reservations and seat availability before use; do not drink and drive."
+        }
+      ],
+      "sources": [
+        "OIRASE BEER official venue schedule",
+        "Source: Towakomyu (individual event notice)"
+      ]
+    },
+    "ko": {
+      "category": "음식·음료",
+      "title": "오이라세 새터데이 나이트: 3월 27일 특별 저녁 영업",
+      "summary": "3월 27일(토) 18:00~20:30, 오이라세의 양조장 직영 레스토랑이 저녁 영업을 합니다. 시내에서 출발하는 무료 셔틀버스는 예약제입니다.",
+      "hours": "18:00–20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "address": "일본 아오모리현 도와다시 오쿠세 세키미치 39-1",
+      "fee": "음식·음료 비용 별도. 메뉴와 최신 가격은 공식 안내에서 확인하세요.",
+      "booking": "매장 및 셔틀 예약 방법은 공식 안내를 확인하세요. 무료 셔틀버스는 사전 예약제입니다.",
+      "sections": [
+        {
+          "heading": "3월 27일 저녁 영업",
+          "text": "평소 주간 영업 외에 지정된 토요일에 저녁 영업을 합니다. 3월 27일은 공식 연간 일정표에 있는 개최일입니다. 음식과 음료는 당일 매장 안내를 확인하세요."
+        },
+        {
+          "heading": "시내에서 행사장까지",
+          "text": "무료 셔틀은 시민문화센터 부근에서 17:50, 시청 부근에서 18:00에 출발해 18:20 도착 예정입니다. 돌아오는 버스는 20:40에 출발합니다. 예약과 잔여 좌석을 확인하고 음주 운전은 하지 마세요."
+        }
+      ],
+      "sources": [
+        "OIRASE BEER 주최 시설 공식 일정",
+        "출처: 도와코뮤(개별 개최 안내)"
+      ]
+    },
+    "zh-CN": {
+      "category": "美食",
+      "title": "奥入濑周六之夜：3月27日特别晚间营业",
+      "summary": "3月27日（周六）18:00至20:30，奥入濑酿酒厂直营餐厅晚间营业。市区免费接驳巴士须预约。",
+      "hours": "18:00–20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "address": "日本青森县十和田市奥濑堰道39-1",
+      "fee": "餐饮费用另计。菜单及最新价格请查看官方通知。",
+      "booking": "餐厅和接驳巴士预约方法请查看官方通知。免费接驳巴士须提前预约。",
+      "sections": [
+        {
+          "heading": "3月27日晚间营业",
+          "text": "除日常白天营业外，餐厅还在指定周六晚间营业。3月27日列入官方全年日程。餐饮供应内容请查看店内当天通知。"
+        },
+        {
+          "heading": "从市区前往会场",
+          "text": "免费接驳车17:50从市民文化中心附近出发，18:00从市役所附近出发，预计18:20抵达。回程20:40发车。乘车前请确认预约和余座，切勿酒后驾车。"
+        }
+      ],
+      "sources": [
+        "OIRASE BEER 主办场所官方日程",
+        "引用来源：Towakomyu（单次活动通知）"
+      ]
+    },
+    "zh-TW": {
+      "category": "美食",
+      "title": "奧入瀨週六之夜：3月27日特別晚間營業",
+      "summary": "3月27日（週六）18:00至20:30，奧入瀨釀酒廠直營餐廳晚間營業。市區免費接駁巴士須預約。",
+      "hours": "18:00–20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "address": "日本青森縣十和田市奧瀨堰道39-1",
+      "fee": "餐飲費用另計。菜單及最新價格請查看官方公告。",
+      "booking": "餐廳與接駁巴士預約方式請查看官方公告。免費接駁巴士須事先預約。",
+      "sections": [
+        {
+          "heading": "3月27日晚間營業",
+          "text": "除平日白天營業外，餐廳亦在指定週六晚間營業。3月27日列入官方全年日程。餐飲供應內容請查看店家當日公告。"
+        },
+        {
+          "heading": "從市區前往會場",
+          "text": "免費接駁車17:50從市民文化中心附近出發，18:00從市役所附近出發，預計18:20抵達。回程20:40發車。乘車前請確認預約與空位，切勿酒後駕車。"
+        }
+      ],
+      "sources": [
+        "OIRASE BEER 主辦場地官方日程",
+        "引用來源：Towakomyu（單次活動公告）"
+      ]
+    },
+    "th": {
+      "category": "อาหารและเครื่องดื่ม",
+      "title": "Oirase Saturday Night: เปิดบริการช่วงเย็นพิเศษวันที่ 27/3",
+      "summary": "วันเสาร์ที่ 27/3 เวลา 18:00–20:30 น. ร้านอาหารของโรงเบียร์ในโออิราเสะเปิดช่วงเย็น รถรับส่งฟรีจากตัวเมืองต้องจองล่วงหน้า",
+      "hours": "18:00–20:30",
+      "venue": "OIRASE BEER Brewery & Restaurant",
+      "address": "39-1 เซกิมิจิ โอกุเซะ เมืองโทวาดะ จังหวัดอาโอโมริ ญี่ปุ่น",
+      "fee": "ค่าอาหารและเครื่องดื่มแยกต่างหาก ตรวจสอบเมนูและราคาล่าสุดจากประกาศทางการ",
+      "booking": "ดูวิธีจองร้านอาหารและรถรับส่งจากประกาศทางการ รถรับส่งฟรีต้องจองล่วงหน้า",
+      "sections": [
+        {
+          "heading": "เปิดช่วงเย็นวันที่ 27/3",
+          "text": "นอกจากบริการตามปกติช่วงกลางวัน ร้านเปิดช่วงเย็นในวันเสาร์ที่กำหนด วันที่ 27/3 อยู่ในตารางประจำปีทางการ โปรดตรวจสอบรายการอาหารและเครื่องดื่มจากประกาศของร้านในวันนั้น"
+        },
+        {
+          "heading": "การเดินทางจากตัวเมือง",
+          "text": "รถรับส่งฟรีออกจากบริเวณศูนย์วัฒนธรรมประชาชนเวลา 17:50 น. และบริเวณศาลาว่าการเมืองเวลา 18:00 น. คาดว่าจะถึง 18:20 น. รถขากลับออกเวลา 20:40 น. โปรดยืนยันการจองและที่นั่งก่อนใช้บริการ ห้ามเมาแล้วขับ"
+        }
+      ],
+      "sources": [
+        "ตารางทางการของสถานที่จัด OIRASE BEER",
+        "แหล่งอ้างอิง: Towakomyu (ประกาศกิจกรรมแต่ละรอบ)"
+      ]
+    }
+  }
+}
